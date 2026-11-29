@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.6-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.6 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-319_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-364_cases-111111)](../README_ko.md#menu)
 [![Try GPT Image 2.6 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.6-on_APIKO-4F46E5)](https://apiko.app/ko/models/gpt-image-2.6-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=model_try)
 [![GPT Image 2.6 API docs](https://img.shields.io/badge/GPT_Image_2.6-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2.6-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=docs)
 
@@ -11,12 +11,13 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](posters-typography_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](posters-typography_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-Current-111111)](posters-typography_ko.md)
+[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](posters-typography_ja.md)
 
 </div>
 
 # 🔤 포스터와 타이포그래피 · Awesome GPT Image 2.6 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 31개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 37개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
 > 문구가 정확히 들어가야 하는 포스터, 카드, 빌보드, 로고.
 
@@ -51,9 +52,15 @@
 - [빈티지 책 표지, 강한 키 라이트](#posters-typography-35)
 - [리소그래프 공연 포스터, 무디한 로우키 조명](#posters-typography-37)
 - [굵은 타이포 영화 포스터, 균일한 스튜디오 조명](#posters-typography-38)
+- [대형 알파벳과 랜드마크 이중 노출 포스터](#posters-typography-39)
+- [초현실적 중첩 아치 랜드마크 여행 포스터](#posters-typography-40)
+- [손그림 블랙 잉크 드로잉 빈티지 도시 여행 포스터](#posters-typography-41)
+- [파스텔 수채화 도시 랜드마크 미니멀 여행 엽서](#posters-typography-42)
+- [조형적 페이퍼 컷아웃 하이엔드 뷰티 매거진 커버](#posters-typography-43)
+- [빈티지 찢어진 종이 믹스드 미디어 콜라주 포스터](#posters-typography-44)
 
 <a id="posters-typography-02"></a>
-### 65. 문구를 정확히 넣은 스트리트웨어 광고
+### 69. 문구를 정확히 넣은 스트리트웨어 광고
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#render-exact-text) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-02#posters-typography-02)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#render-exact-text)
 
@@ -73,7 +80,7 @@ No extra text, no watermarks, no unrelated logos.
 ```
 
 <a id="posters-typography-03"></a>
-### 66. 투명 배경 PNG 베이커리 로고
+### 70. 투명 배경 PNG 베이커리 로고
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#design-a-reusable-logo) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-03#posters-typography-03)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#design-a-reusable-logo)
 
@@ -91,7 +98,7 @@ Fully transparent background. Deliver a single centered logo with generous paddi
 ```
 
 <a id="posters-typography-04"></a>
-### 67. 노을 진 고속도로의 샴푸 빌보드
+### 71. 노을 진 고속도로의 샴푸 빌보드
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#create-the-starting-image) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-04#posters-typography-04)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#create-the-starting-image)
 
@@ -111,7 +118,7 @@ No watermarks, no logos.
 ```
 
 <a id="posters-typography-05"></a>
-### 68. 낡은 테디베어 크리스마스 카드
+### 72. 낡은 테디베어 크리스마스 카드
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#design-a-holiday-card) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-05#posters-typography-05)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#design-a-holiday-card)
 
@@ -146,7 +153,7 @@ Include ONLY this card text (verbatim):
 ```
 
 <a id="posters-typography-06"></a>
-### 69. 사진을 바로크 액자 갤러리 포스터로
+### 73. 사진을 바로크 액자 갤러리 포스터로
 
 작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-06#posters-typography-06)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2118193088128745875)
 
@@ -171,7 +178,7 @@ COMPOSITION & QUALITY: The entire poster must appear as one continuous image. No
 ```
 
 <a id="posters-typography-07"></a>
-### 70. 종이학과 여인, 동양풍 미니멀 포스터
+### 74. 종이학과 여인, 동양풍 미니멀 포스터
 
 작성자 [@liyue_ai](https://x.com/liyue_ai) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-07#posters-typography-07)** · [원본 게시물](https://x.com/liyue_ai/status/2118229801660264527)
 
@@ -193,7 +200,7 @@ COMPOSITION & QUALITY: The entire poster must appear as one continuous image. No
 ```
 
 <a id="posters-typography-08"></a>
-### 71. 사진을 확장한 서정적 프린트 포스터
+### 75. 사진을 확장한 서정적 프린트 포스터
 
 작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-08#posters-typography-08)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2118690776637161759)
 
@@ -257,7 +264,7 @@ No additional titles, watermarks, unnecessary text, or unrelated decorative elem
 ```
 
 <a id="posters-typography-09"></a>
-### 72. 스위스 스타일 아웃도어 매거진 포스터
+### 76. 스위스 스타일 아웃도어 매거진 포스터
 
 작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-09#posters-typography-09)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2119083132691615772)
 
@@ -302,7 +309,7 @@ IMPORTANT: The design must feel like a professionally art-directed magazine cove
 ```
 
 <a id="posters-typography-10"></a>
-### 73. 스트리트 광고 포스터 템플릿
+### 77. 스트리트 광고 포스터 템플릿
 
 작성자 [@MrLarus](https://x.com/MrLarus) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-10#posters-typography-10)** · [원본 게시물](https://x.com/MrLarus/status/2119096833293402157)
 
@@ -345,7 +352,7 @@ The final image should feel like a professionally art-directed streetwear or lif
 ```
 
 <a id="posters-typography-12"></a>
-### 74. 리소그래프 공연 포스터, 골든아워 역광
+### 78. 리소그래프 공연 포스터, 골든아워 역광
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-12#posters-typography-12)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-58)
 
@@ -358,7 +365,7 @@ risograph concert poster, golden hour backlight, wide angle, architectural compo
 ```
 
 <a id="posters-typography-13"></a>
-### 75. 굵은 타이포 영화 포스터, 무디한 로우키 조명
+### 79. 굵은 타이포 영화 포스터, 무디한 로우키 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-13#posters-typography-13)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-59)
 
@@ -371,7 +378,7 @@ bold typographic movie key art, moody low-key lighting, isometric 3D render look
 ```
 
 <a id="posters-typography-14"></a>
-### 76. 미니멀 여행 포스터, 균일한 스튜디오 조명
+### 80. 미니멀 여행 포스터, 균일한 스튜디오 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-14#posters-typography-14)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-60)
 
@@ -384,7 +391,7 @@ minimal travel poster, even diffused studio light, top-down flat lay, 16:9 compo
 ```
 
 <a id="posters-typography-15"></a>
-### 77. 빈티지 책 표지, 안개와 림 라이트
+### 81. 빈티지 책 표지, 안개와 림 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-15#posters-typography-15)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-61)
 
@@ -397,7 +404,7 @@ vintage book cover, volumetric fog with rim light, wide angle, architectural com
 ```
 
 <a id="posters-typography-17"></a>
-### 78. 리소그래프 공연 포스터, 강한 키 라이트
+### 82. 리소그래프 공연 포스터, 강한 키 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-17#posters-typography-17)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-63)
 
@@ -410,7 +417,7 @@ risograph concert poster, hard directional key light with subtle fill, 85mm lens
 ```
 
 <a id="posters-typography-18"></a>
-### 79. 굵은 타이포 영화 포스터, 골든아워 역광
+### 83. 굵은 타이포 영화 포스터, 골든아워 역광
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-18#posters-typography-18)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-64)
 
@@ -423,7 +430,7 @@ bold typographic movie key art, golden hour backlight, wide angle, architectural
 ```
 
 <a id="posters-typography-19"></a>
-### 80. 미니멀 여행 포스터, 무디한 로우키 조명
+### 84. 미니멀 여행 포스터, 무디한 로우키 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-19#posters-typography-19)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-65)
 
@@ -436,7 +443,7 @@ minimal travel poster, moody low-key lighting, 100mm macro, commercial product p
 ```
 
 <a id="posters-typography-20"></a>
-### 81. 빈티지 책 표지, 균일한 스튜디오 조명
+### 85. 빈티지 책 표지, 균일한 스튜디오 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-20#posters-typography-20)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-66)
 
@@ -449,7 +456,7 @@ vintage book cover, even diffused studio light, 85mm lens, shallow depth of fiel
 ```
 
 <a id="posters-typography-22"></a>
-### 82. 리소그래프 공연 포스터, 부드러운 창문 빛
+### 86. 리소그래프 공연 포스터, 부드러운 창문 빛
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-22#posters-typography-22)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-68)
 
@@ -462,7 +469,7 @@ risograph concert poster, soft window light, isometric 3D render look, 1:1 compo
 ```
 
 <a id="posters-typography-23"></a>
-### 83. 굵은 타이포 영화 포스터, 강한 키 라이트
+### 87. 굵은 타이포 영화 포스터, 강한 키 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-23#posters-typography-23)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-69)
 
@@ -475,7 +482,7 @@ bold typographic movie key art, hard directional key light with subtle fill, 85m
 ```
 
 <a id="posters-typography-24"></a>
-### 84. 미니멀 여행 포스터, 골든아워 역광
+### 88. 미니멀 여행 포스터, 골든아워 역광
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-24#posters-typography-24)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-70)
 
@@ -488,7 +495,7 @@ minimal travel poster, golden hour backlight, film grain, analog color science, 
 ```
 
 <a id="posters-typography-25"></a>
-### 85. 빈티지 책 표지, 무디한 로우키 조명
+### 89. 빈티지 책 표지, 무디한 로우키 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-25#posters-typography-25)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-71)
 
@@ -501,7 +508,7 @@ vintage book cover, moody low-key lighting, isometric 3D render look, 2:3 compos
 ```
 
 <a id="posters-typography-27"></a>
-### 86. 리소그래프 공연 포스터, 안개와 림 라이트
+### 90. 리소그래프 공연 포스터, 안개와 림 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-27#posters-typography-27)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-73)
 
@@ -514,7 +521,7 @@ risograph concert poster, volumetric fog with rim light, wide angle, architectur
 ```
 
 <a id="posters-typography-28"></a>
-### 87. 굵은 타이포 영화 포스터, 부드러운 창문 빛
+### 91. 굵은 타이포 영화 포스터, 부드러운 창문 빛
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-28#posters-typography-28)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-74)
 
@@ -527,7 +534,7 @@ bold typographic movie key art, soft window light, isometric 3D render look, 1:1
 ```
 
 <a id="posters-typography-29"></a>
-### 88. 미니멀 여행 포스터, 강한 키 라이트
+### 92. 미니멀 여행 포스터, 강한 키 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-29#posters-typography-29)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-75)
 
@@ -540,7 +547,7 @@ minimal travel poster, hard directional key light with subtle fill, top-down fla
 ```
 
 <a id="posters-typography-30"></a>
-### 89. 빈티지 책 표지, 골든아워 역광
+### 93. 빈티지 책 표지, 골든아워 역광
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-30#posters-typography-30)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-76)
 
@@ -553,7 +560,7 @@ vintage book cover, golden hour backlight, wide angle, architectural composition
 ```
 
 <a id="posters-typography-32"></a>
-### 90. 리소그래프 공연 포스터, 균일한 스튜디오 조명
+### 94. 리소그래프 공연 포스터, 균일한 스튜디오 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-32#posters-typography-32)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-78)
 
@@ -566,7 +573,7 @@ risograph concert poster, even diffused studio light, 85mm lens, shallow depth o
 ```
 
 <a id="posters-typography-33"></a>
-### 91. 굵은 타이포 영화 포스터, 안개와 림 라이트
+### 95. 굵은 타이포 영화 포스터, 안개와 림 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-33#posters-typography-33)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-79)
 
@@ -579,7 +586,7 @@ bold typographic movie key art, volumetric fog with rim light, wide angle, archi
 ```
 
 <a id="posters-typography-34"></a>
-### 92. 미니멀 여행 포스터, 부드러운 창문 빛
+### 96. 미니멀 여행 포스터, 부드러운 창문 빛
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-34#posters-typography-34)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-80)
 
@@ -592,7 +599,7 @@ minimal travel poster, soft window light, 100mm macro, commercial product photog
 ```
 
 <a id="posters-typography-35"></a>
-### 93. 빈티지 책 표지, 강한 키 라이트
+### 97. 빈티지 책 표지, 강한 키 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-35#posters-typography-35)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-81)
 
@@ -605,7 +612,7 @@ vintage book cover, hard directional key light with subtle fill, 85mm lens, shal
 ```
 
 <a id="posters-typography-37"></a>
-### 94. 리소그래프 공연 포스터, 무디한 로우키 조명
+### 98. 리소그래프 공연 포스터, 무디한 로우키 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-37#posters-typography-37)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-83)
 
@@ -618,7 +625,7 @@ risograph concert poster, moody low-key lighting, isometric 3D render look, 2:3 
 ```
 
 <a id="posters-typography-38"></a>
-### 95. 굵은 타이포 영화 포스터, 균일한 스튜디오 조명
+### 99. 굵은 타이포 영화 포스터, 균일한 스튜디오 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-38#posters-typography-38)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-84)
 
@@ -628,6 +635,262 @@ risograph concert poster, moody low-key lighting, isometric 3D render look, 2:3 
 
 ```text
 bold typographic movie key art, even diffused studio light, 85mm lens, shallow depth of field, 16:9 composition, highly detailed, professional quality
+```
+
+<a id="posters-typography-39"></a>
+### 100. 대형 알파벳과 랜드마크 이중 노출 포스터
+
+작성자 [@Aiwithkami](https://x.com/Aiwithkami) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-39#posters-typography-39)** · [원본 게시물](https://x.com/Aiwithkami/status/2125476933056217417)
+
+<a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-39#posters-typography-39"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/posters-typography-39.webp" width="320" alt="대형 알파벳과 랜드마크 이중 노출 포스터 – GPT Image 2.6"></a>
+
+**프롬프트:**
+
+```text
+Create an exceptionally sophisticated, contemporary architectural art poster featuring [LANDMARK NAME], [CITY], [COUNTRY].
+
+1. GIANT TYPOGRAPHIC COMPOSITION
+
+Feature one enormous, oversized uppercase letter associated with the destination name as the central graphic element.
+
+The letter should dominate the composition, extending almost across the entire poster.
+
+Use bold, elegant, geometric typography with distinctive curves and negative spaces.
+
+2. LANDMARK INTEGRATION
+
+Seamlessly integrate a highly detailed architectural photograph or realistic architectural illustration of [LANDMARK NAME] into and across the oversized letter.
+
+The landmark should appear to emerge from the typography, partially overlap its boundaries and interact naturally with its shape.
+
+Preserve the landmark’s authentic architectural details, proportions and recognisable silhouette.
+
+Create an artistic double-exposure effect where the architecture and typography become one unified visual composition.
+
+3. DISTINCTIVE COLOUR TREATMENT
+
+Choose a unique colour palette inspired by the destination’s cultural identity, national colours and architectural character.
+
+Use two or three contrasting colours within the oversized typography.
+
+Apply translucent colour overlays across selected sections of the landmark, creating a beautiful combination of architectural photography, coloured light and graphic shapes.
+
+Every new destination must receive a different colour combination. Never repeat palettes.
+
+4. TEXTURE & BACKGROUND
+
+Use a warm ivory, soft white or subtle textured paper background.
+
+Introduce delicate architectural sketch marks, distressed ink textures, faded photographic grain and subtle print imperfections around the central composition.
+
+Keep the surrounding space clean and uncluttered.
+
+5. EDITORIAL TYPOGRAPHY
+
+Include the following information:
+
+[LANDMARK NAME]
+
+[CITY NAME]
+
+[COUNTRY NAME]
+
+Add small vertical typography along one side, geographical coordinates and a subtle destination-inspired tagline.
+
+Use sophisticated editorial typography with carefully balanced spacing.
+
+6. ART DIRECTION
+
+Luxury architectural editorial design, experimental typography, architectural double exposure, contemporary Swiss graphic design, oversized letterforms, cinematic monochromatic photography, translucent colour blocking and minimalist gallery poster aesthetics.
+
+7. FINAL PRESENTATION
+
+Create a visually striking, intellectual and artistic collectible landmark poster.
+
+The architecture must remain recognisable while becoming an integral part of the oversized letter.
+
+Vertical 4:5 composition, premium art-print quality, exceptional visual balance and sophisticated negative space.
+
+Avoid ordinary travel-poster layouts, decorative clutter, excessive colours and generic typography.
+```
+
+<a id="posters-typography-40"></a>
+### 101. 초현실적 중첩 아치 랜드마크 여행 포스터
+
+작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-40#posters-typography-40)** · [원본 게시물](https://x.com/Naiknelofar788/status/2122546769049624715)
+
+<a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-40#posters-typography-40"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/posters-typography-40.webp" width="320" alt="초현실적 중첩 아치 랜드마크 여행 포스터 – GPT Image 2.6"></a>
+
+**프롬프트:**
+
+```text
+Create an exceptionally beautiful surrealist architectural travel artwork featuring LANDMARK NAME, CITY, COUNTRY.
+
+1. THE SIGNATURE COMPOSITION
+
+Create a monumental architectural arch or doorway as the dominant foreground frame.
+Inside the arch, reveal a breathtaking surreal landscape featuring the iconic landmark.
+Add a second, smaller nested arch in the centre, creating an illusion of infinite depth.
+Position the landmark naturally within this inner portal, preserving its recognisable architectural details.
+
+2. DREAMLIKE LANDSCAPE
+
+Surround the landmark with abstract rolling landscapes inspired by the destination.
+Add a tiny solitary traveller walking towards the inner arch.
+Create a delicate trail of footprints leading towards the landmark.
+Introduce a crescent moon or oversized sun in the distant sky.
+Use beautiful gradients, dramatic shadows and atmospheric lighting.
+
+3. COLOUR IDENTITY
+
+Every destination must have its own distinctive palette. Never repeat colours.
+
+4. ART DIRECTION
+
+Surrealist architectural photography.
+Minimalist geometric composition.
+Cinematic colour grading.
+Monumental arches and nested frames.
+Dreamlike scale and perspective.
+Rich textures and soft atmospheric gradients.
+Deep, sophisticated shadows.
+
+5. TYPOGRAPHY
+
+Add the country and landmark name in elegant minimal typography, with a tiny poetic tagline.
+
+No clutter, no unnecessary decorations, no random buildings. Premium collectible travel-art aesthetic. Vertical 4:5
+
+Keep the nested arches as the signature element in every poster, but change the landscape, lighting, colour palette and architectural details for every destination. That will make the collection instantly recognisable while keeping every artwork unique.
+```
+
+<a id="posters-typography-41"></a>
+### 102. 손그림 블랙 잉크 드로잉 빈티지 도시 여행 포스터
+
+작성자 [@Aiwithkami](https://x.com/Aiwithkami) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-41#posters-typography-41)** · [원본 게시물](https://x.com/Aiwithkami/status/2124401464932184540)
+
+<a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-41#posters-typography-41"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/posters-typography-41.webp" width="320" alt="손그림 블랙 잉크 드로잉 빈티지 도시 여행 포스터 – GPT Image 2.6"></a>
+
+**프롬프트:**
+
+```text
+INTERNATIONAL CITY TRAVEL ART PRINT COLLECTION
+
+Create a charming, vintage-inspired travel poster featuring [CITY / COUNTRY], illustrated in a distinctive hand-drawn architectural doodle style.
+
+Showcase the city's most iconic landmarks, buildings, monuments, towers, bridges, and recognizable architectural details, arranged together in a dense yet balanced artistic composition. Incorporate a recognizable local element, such as a vintage car, tram, taxi, bicycle, or public transport, in the foreground.
+
+Use bold black ink outlines, intricate hand-drawn details, playful geometric patterns, and slightly imperfect sketch-like textures. Add the city name prominently within the illustration using creative hand-lettered typography.
+
+Present the artwork inside a clean white poster border, surrounded by a vibrant solid-color background that complements the city's identity. Use a limited palette of black, warm white, and one or two bold accent colors.
+
+Overall aesthetic: Minimalist European travel illustration, retro souvenir poster, whimsical architectural line art, screen-print texture, playful composition, and premium collectible wall-art design.
+
+Keep the artwork visually cohesive, highly detailed, charming, and instantly recognizable as a celebration of the destination. Avoid photorealism, 3D effects, gradients, and unnecessary decorative elements.
+```
+
+<a id="posters-typography-42"></a>
+### 103. 파스텔 수채화 도시 랜드마크 미니멀 여행 엽서
+
+작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-42#posters-typography-42)** · [원본 게시물](https://x.com/Naiknelofar788/status/2124723328414048351)
+
+<a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-42#posters-typography-42"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/posters-typography-42.webp" width="480" alt="파스텔 수채화 도시 랜드마크 미니멀 여행 엽서 – GPT Image 2.6"></a>
+
+**프롬프트:**
+
+```text
+Create an exceptionally cute, charming and minimalist illustrated travel postcard featuring [CITY], [COUNTRY].
+ART STYLE & COMPOSITION
+A clean, bright white postcard background with a delicate hand-drawn illustration of 4–6 iconic landmarks arranged side by side along a simple horizontal baseline.
+Include the most recognisable architectural landmarks of the destination, illustrated in a playful, slightly imperfect sketch style with fine black outlines, soft pastel watercolour fills and charming architectural details.
+Keep the landmarks simple, recognisable, colourful and beautifully balanced, almost like a little illustrated travel diary.
+COLOUR PALETTE
+Use gentle, cheerful pastel shades inspired by the destination. Soft lavender, peach, butter yellow, powder blue, blush pink and muted coral. Every city should have its own distinctive colour combination.
+TYPOGRAPHY
+At the top, write:
+A LITTLE POSTCARD FROM
+At the bottom, feature the city name in beautiful flowing handwritten script.
+THE LITTLE THOUGHT — SIGNATURE DETAIL
+Place one tiny handwritten sentence in a bottom corner, almost like a personal travel journal note.
+
+Keep this thought small, subtle and intimate.
+FINAL LOOK
+Airy composition, generous white negative space, delicate imperfect ink lines, soft pastel illustrations, whimsical charm and a lovely handmade postcard aesthetic.
+Vertical 4:5 format. Elegant, cute, minimal, nostalgic and timeless.
+No realistic photography, no heavy backgrounds, no excessive decorations, no unnecessary flowers, no clutter, no 3D effects.
+Little thoughts for different destinations
+```
+
+<a id="posters-typography-43"></a>
+### 104. 조형적 페이퍼 컷아웃 하이엔드 뷰티 매거진 커버
+
+작성자 [@sipteaandcoffee](https://x.com/sipteaandcoffee) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-43#posters-typography-43)** · [원본 게시물](https://x.com/sipteaandcoffee/status/2124234296877809889)
+
+<a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-43#posters-typography-43"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/posters-typography-43.webp" width="320" alt="조형적 페이퍼 컷아웃 하이엔드 뷰티 매거진 커버 – GPT Image 2.6"></a>
+
+**프롬프트:**
+
+```text
+Create a luxury contemporary beauty magazine cover featuring [MAIN SUBJECT] alongside [SECONDARY SUBJECT], visually exploring [CONCEPT] through architectural elegance, sculptural minimalism, and avant-garde editorial art direction.
+
+Design an asymmetrical composition using oversized, overlapping matte [COLOR] paper surfaces with a sculptural crescent-shaped opening, revealing an intimate, photorealistic beauty portrait beneath. Selectively expose the subject's expressive eye, sculpted eyebrow, cheekbone, nose, and lips while concealing the remaining facial features behind the architectural layers.
+
+Include elegantly positioned hands interacting naturally with the paper edges, sophisticated [NAIL DESIGN], luxurious [MAKEUP], and carefully styled [HAIRSTYLE].
+
+Introduce the secondary subject within the lower portion of the opening, establishing a meaningful visual connection with the main subject. Preserve authentic anatomy, realistic textures, and natural proportions.
+
+Use soft directional studio lighting, realistic skin texture, luminous cosmetic highlights, atmospheric shadows, subtle physical depth, and premium editorial photography.
+
+Maintain a harmonious, restricted color palette of [COLOR PALETTE], with matte paper finishes, complementary cosmetic tones, and refined photographic contrast.
+
+TYPOGRAPHY & LAYOUT
+Left section: Oversized experimental headline "[HEADLINE]", combining thin condensed and extra-bold uppercase typography.
+Beneath the headline: Small category text "[CATEGORY]" and a sophisticated editorial description "[DESCRIPTION]".
+Upper right corner: Minimal publication information "[ISSUE]".
+Lower right section: Elegant editorial title "[TITLE]" and a poetic multiline statement "[TAGLINE]".
+Contemporary Swiss graphic design, sculptural paper layering, architectural negative space, precise typographic hierarchy, asymmetrical visual balance, subtle embossed print textures, and sophisticated collectible fashion-magazine aesthetics.
+
+No distorted anatomy, unnecessary decorations, random typography, artificial skin smoothing, or excessive visual effects.
+
+Vertical 3:4 composition, ultra-photorealistic, ultra-high-resolution, premium print-ready editorial quality.
+```
+
+<a id="posters-typography-44"></a>
+### 105. 빈티지 찢어진 종이 믹스드 미디어 콜라주 포스터
+
+작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-44#posters-typography-44)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2122624949466923407)
+
+<a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-44#posters-typography-44"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/posters-typography-44.webp" width="320" alt="빈티지 찢어진 종이 믹스드 미디어 콜라주 포스터 – GPT Image 2.6"></a>
+
+**프롬프트:**
+
+```text
+VINTAGE TORN-PAPER COLLAGE | PHOTOGRAPHIC ART EDITION
+
+REFERENCE: Use the uploaded photograph as the primary visual source.
+ASPECT RATIO: Vertical 3:4.
+
+Transform the photograph into an artistic mixed-media collage poster inspired by vintage travel magazines, handmade paper compositions, and traditional printmaking.
+
+1. Composition & Structure
+Preserve the original subject, natural lighting, perspective, horizon, and spatial relationships. Integrate the photograph into an irregular, organically torn-paper shape. Let the torn edges reveal a warm ivory, textured paper background. Make the paper openings asymmetrical, spontaneous, and naturally layered.
+
+2. Mixed-Media Treatment
+Combine realistic photography with hand-painted illustrations, simplified black-and-white silhouettes, subtle ink textures, and expressive color blocks. Let the hand-painted elements occupy approximately 30–35% of the composition while keeping the main subject recognizable and photographic.
+
+3. Visual Elements
+Extract meaningful details from the original scene, such as roads, trees, rivers, architecture, landscapes, or surrounding objects. Extend selected elements beyond the photographic boundaries using delicate illustrations, vintage cutouts, and contrasting paper fragments. Use a limited palette of warm beige, muted cream, deep charcoal, and one or two rich accent colors.
+
+4. Paper & Texture
+Create authentic overlapping paper layers, rough torn edges, subtle shadows, aged paper grain, screen-print imperfections, and slightly faded ink. The composition should feel physically assembled by hand rather than digitally arranged.
+
+5. Typography & Negative Space
+Maintain generous areas of empty paper. Add only a tiny, understated English typewriter-style caption if appropriate. Avoid oversized headlines, decorative logos, watermarks, or excessive text.
+
+6. Overall Aesthetic
+Achieve the visual character of an independent art magazine, vintage travel editorial, handmade scrapbook, and experimental screen-printed poster. Keep the composition sophisticated, atmospheric, tactile, and visually balanced.
+
+IMPORTANT: Avoid simply placing the original photograph inside a rectangular frame. The photograph must blend organically into the torn-paper composition, with irregular paper boundaries and illustrated elements creating a seamless visual transition. Preserve the identity and essential details of the original subject.
 ```
 
 [← README로 돌아가기](../README_ko.md)

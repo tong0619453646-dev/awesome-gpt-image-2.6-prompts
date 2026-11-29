@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.6-prompts"><img src="assets/banner.jpg" alt="Awesome GPT Image 2.6 提示词" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-319_cases-111111)](README_zh-CN.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-364_cases-111111)](README_zh-CN.md#menu)
 [![Try GPT Image 2.6 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.6-on_APIKO-4F46E5)](https://apiko.app/zh/models/gpt-image-2.6-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=model_try)
 [![GPT Image 2.6 API docs](https://img.shields.io/badge/GPT_Image_2.6-API_docs-111111)](https://apiko.app/zh/docs/api-manual/image-series/gpt-image-2.6-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=docs)
 
@@ -11,6 +11,7 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Current-111111)](README_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](README_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](README_ko.md)
+[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](README_ja.md)
 
 </div>
 
@@ -19,7 +20,7 @@
 <a id="introduction"></a>
 ## 🌟 简介
 
-**GPT Image 2.6 提示词：319 条可直接复制的示例，附效果图，涵盖循环 GIF、表情包、圈选编辑、海报和商品图。**
+**GPT Image 2.6 提示词：364 条可直接复制的示例，附效果图，涵盖循环 GIF、表情包、圈选编辑、海报和商品图。**
 
 每条 GPT Image 2.6 提示词都附上它生成的图片或 GIF：直接复制，或发送到试用台改几处细节再跑。 GIF 成品在 GitHub 页面上直接循环播放。
 
@@ -85,12 +86,12 @@ done
 
 - [⭐ 精选](#featured) (6)
 - [🔁 GIF 动图](prompts/gif-animation_zh-CN.md) (38) — 短循环动画：写一个动作，最后回到起始姿势，镜头保持不动。
-- [🧩 角色与表情包](prompts/characters-stickers_zh-CN.md) (12) — 表情包、动作帧和角色设定图，每一格都是同一个角色。
-- [✏️ 图片编辑与圈选](prompts/image-editing_zh-CN.md) (14) — 只改上传图片里的一处，常用圆圈标出位置，其余保持不变。
-- [🔤 海报与文字排版](prompts/posters-typography_zh-CN.md) (31) — 海报、贺卡、广告牌和 Logo，画面里的文字要一字不差。
-- [📷 人像与摄影](prompts/portrait-photography_zh-CN.md) (34) — 按拍摄需求写人物：镜头、光线、景别，以及皮肤或衣料的质感。
-- [🎨 插画与 3D](prompts/illustration-3d_zh-CN.md) (57) — 绘本、漫画分格、纸雕场景、黏土胸像和材质习作。
-- [📊 信息图与界面](prompts/infographics-ui_zh-CN.md) (24) — 图解、时间线、菜谱卡、幻灯片和 App 界面，标签都写明。
+- [🧩 角色与表情包](prompts/characters-stickers_zh-CN.md) (15) — 表情包、动作帧和角色设定图，每一格都是同一个角色。
+- [✏️ 图片编辑与圈选](prompts/image-editing_zh-CN.md) (15) — 只改上传图片里的一处，常用圆圈标出位置，其余保持不变。
+- [🔤 海报与文字排版](prompts/posters-typography_zh-CN.md) (37) — 海报、贺卡、广告牌和 Logo，画面里的文字要一字不差。
+- [📷 人像与摄影](prompts/portrait-photography_zh-CN.md) (40) — 按拍摄需求写人物：镜头、光线、景别，以及皮肤或衣料的质感。
+- [🎨 插画与 3D](prompts/illustration-3d_zh-CN.md) (62) — 绘本、漫画分格、纸雕场景、黏土胸像和材质习作。
+- [📊 信息图与界面](prompts/infographics-ui_zh-CN.md) (48) — 图解、时间线、菜谱卡、幻灯片和 App 界面，标签都写明。
 - [🍱 商品与美食](prompts/product-food_zh-CN.md) (52) — 瓶子、包装和菜品，按商业拍摄的方式打光。
 - [🏙️ 空间与风景](prompts/scenes-places_zh-CN.md) (57) — 室内、建筑、街道和自然风景，每张只配一种光线和一种镜头。
 - [❓ 常见问题](#faq)
@@ -178,12 +179,12 @@ Create an animated GIF of a robot dancing to Afrobeats on a busy Lagos street. M
 ```
 
 - **[🔁 查看「GIF 动图」全部 38 条](prompts/gif-animation_zh-CN.md)**
-- **[🧩 查看「角色与表情包」全部 12 条](prompts/characters-stickers_zh-CN.md)**
-- **[✏️ 查看「图片编辑与圈选」全部 14 条](prompts/image-editing_zh-CN.md)**
-- **[🔤 查看「海报与文字排版」全部 31 条](prompts/posters-typography_zh-CN.md)**
-- **[📷 查看「人像与摄影」全部 34 条](prompts/portrait-photography_zh-CN.md)**
-- **[🎨 查看「插画与 3D」全部 57 条](prompts/illustration-3d_zh-CN.md)**
-- **[📊 查看「信息图与界面」全部 24 条](prompts/infographics-ui_zh-CN.md)**
+- **[🧩 查看「角色与表情包」全部 15 条](prompts/characters-stickers_zh-CN.md)**
+- **[✏️ 查看「图片编辑与圈选」全部 15 条](prompts/image-editing_zh-CN.md)**
+- **[🔤 查看「海报与文字排版」全部 37 条](prompts/posters-typography_zh-CN.md)**
+- **[📷 查看「人像与摄影」全部 40 条](prompts/portrait-photography_zh-CN.md)**
+- **[🎨 查看「插画与 3D」全部 62 条](prompts/illustration-3d_zh-CN.md)**
+- **[📊 查看「信息图与界面」全部 48 条](prompts/infographics-ui_zh-CN.md)**
 - **[🍱 查看「商品与美食」全部 52 条](prompts/product-food_zh-CN.md)**
 - **[🏙️ 查看「空间与风景」全部 57 条](prompts/scenes-places_zh-CN.md)**
 

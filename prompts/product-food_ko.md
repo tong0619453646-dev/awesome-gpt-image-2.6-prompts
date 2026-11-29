@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.6-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.6 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-319_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-364_cases-111111)](../README_ko.md#menu)
 [![Try GPT Image 2.6 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.6-on_APIKO-4F46E5)](https://apiko.app/ko/models/gpt-image-2.6-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=model_try)
 [![GPT Image 2.6 API docs](https://img.shields.io/badge/GPT_Image_2.6-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2.6-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=docs)
 
@@ -11,6 +11,7 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](product-food_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](product-food_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-Current-111111)](product-food_ko.md)
+[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](product-food_ja.md)
 
 </div>
 
@@ -74,7 +75,7 @@
 - [투박한 사워도우, 강한 키 라이트](#product-food-58)
 
 <a id="product-food-01"></a>
-### 211. 샴푸 병 누끼, 투명 배경
+### 256. 샴푸 병 누끼, 투명 배경
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#create-a-transparent-product-cutout) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-01#product-food-01)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#create-a-transparent-product-cutout)
 
@@ -95,7 +96,7 @@ Do not restyle the product; remove the background and preserve clean alpha trans
 ```
 
 <a id="product-food-02"></a>
-### 212. 빈티지 프로펠러 비행기 컬렉터 패키지
+### 257. 빈티지 프로펠러 비행기 컬렉터 패키지
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#design-collectible-merchandise) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-02#product-food-02)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#design-collectible-merchandise)
 
@@ -129,7 +130,7 @@ Include ONLY this packaging text (verbatim):
 ```
 
 <a id="product-food-03"></a>
-### 213. 무광 세라믹 병, 골든아워 역광
+### 258. 무광 세라믹 병, 골든아워 역광
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-03#product-food-03)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-29)
 
@@ -142,7 +143,7 @@ matte ceramic bottle, golden hour backlight, wide angle, architectural compositi
 ```
 
 <a id="product-food-05"></a>
-### 214. 유리 향수병, 균일한 스튜디오 조명
+### 259. 유리 향수병, 균일한 스튜디오 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-05#product-food-05)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-31)
 
@@ -155,7 +156,7 @@ glass perfume flacon, even diffused studio light, 85mm lens, shallow depth of fi
 ```
 
 <a id="product-food-06"></a>
-### 215. 미니멀 스킨케어 세트, 안개와 림 라이트
+### 260. 미니멀 스킨케어 세트, 안개와 림 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-06#product-food-06)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-32)
 
@@ -168,7 +169,7 @@ minimal skincare set, volumetric fog with rim light, wide angle, architectural c
 ```
 
 <a id="product-food-07"></a>
-### 216. 프리미엄 커피 패키지, 부드러운 창문 빛
+### 261. 프리미엄 커피 패키지, 부드러운 창문 빛
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-07#product-food-07)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-33)
 
@@ -181,7 +182,7 @@ premium coffee packaging, soft window light, wide angle, architectural compositi
 ```
 
 <a id="product-food-08"></a>
-### 217. 무광 세라믹 병, 강한 키 라이트
+### 262. 무광 세라믹 병, 강한 키 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-08#product-food-08)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-34)
 
@@ -194,7 +195,7 @@ matte ceramic bottle, hard directional key light with subtle fill, 85mm lens, sh
 ```
 
 <a id="product-food-10"></a>
-### 218. 유리 향수병, 무디한 로우키 조명
+### 263. 유리 향수병, 무디한 로우키 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-10#product-food-10)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-36)
 
@@ -207,7 +208,7 @@ glass perfume flacon, moody low-key lighting, isometric 3D render look, 4:5 comp
 ```
 
 <a id="product-food-11"></a>
-### 219. 미니멀 스킨케어 세트, 균일한 스튜디오 조명
+### 264. 미니멀 스킨케어 세트, 균일한 스튜디오 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-11#product-food-11)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-37)
 
@@ -220,7 +221,7 @@ minimal skincare set, even diffused studio light, 85mm lens, shallow depth of fi
 ```
 
 <a id="product-food-12"></a>
-### 220. 프리미엄 커피 패키지, 안개와 림 라이트
+### 265. 프리미엄 커피 패키지, 안개와 림 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-12#product-food-12)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-38)
 
@@ -233,7 +234,7 @@ premium coffee packaging, volumetric fog with rim light, 85mm lens, shallow dept
 ```
 
 <a id="product-food-13"></a>
-### 221. 무광 세라믹 병, 부드러운 창문 빛
+### 266. 무광 세라믹 병, 부드러운 창문 빛
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-13#product-food-13)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-39)
 
@@ -246,7 +247,7 @@ matte ceramic bottle, soft window light, isometric 3D render look, 4:3 compositi
 ```
 
 <a id="product-food-15"></a>
-### 222. 유리 향수병, 골든아워 역광
+### 267. 유리 향수병, 골든아워 역광
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-15#product-food-15)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-41)
 
@@ -259,7 +260,7 @@ glass perfume flacon, golden hour backlight, wide angle, architectural compositi
 ```
 
 <a id="product-food-16"></a>
-### 223. 미니멀 스킨케어 세트, 무디한 로우키 조명
+### 268. 미니멀 스킨케어 세트, 무디한 로우키 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-16#product-food-16)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-42)
 
@@ -272,7 +273,7 @@ minimal skincare set, moody low-key lighting, isometric 3D render look, 4:5 comp
 ```
 
 <a id="product-food-17"></a>
-### 224. 프리미엄 커피 패키지, 균일한 스튜디오 조명
+### 269. 프리미엄 커피 패키지, 균일한 스튜디오 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-17#product-food-17)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-43)
 
@@ -285,7 +286,7 @@ premium coffee packaging, even diffused studio light, isometric 3D render look, 
 ```
 
 <a id="product-food-18"></a>
-### 225. 무광 세라믹 병, 안개와 림 라이트
+### 270. 무광 세라믹 병, 안개와 림 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-18#product-food-18)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-44)
 
@@ -298,7 +299,7 @@ matte ceramic bottle, volumetric fog with rim light, wide angle, architectural c
 ```
 
 <a id="product-food-20"></a>
-### 226. 유리 향수병, 강한 키 라이트
+### 271. 유리 향수병, 강한 키 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-20#product-food-20)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-46)
 
@@ -311,7 +312,7 @@ glass perfume flacon, hard directional key light with subtle fill, 85mm lens, sh
 ```
 
 <a id="product-food-21"></a>
-### 227. 미니멀 스킨케어 세트, 골든아워 역광
+### 272. 미니멀 스킨케어 세트, 골든아워 역광
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-21#product-food-21)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-47)
 
@@ -324,7 +325,7 @@ minimal skincare set, golden hour backlight, wide angle, architectural compositi
 ```
 
 <a id="product-food-22"></a>
-### 228. 프리미엄 커피 패키지, 무디한 로우키 조명
+### 273. 프리미엄 커피 패키지, 무디한 로우키 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-22#product-food-22)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-48)
 
@@ -337,7 +338,7 @@ premium coffee packaging, moody low-key lighting, wide angle, architectural comp
 ```
 
 <a id="product-food-23"></a>
-### 229. 무광 세라믹 병, 균일한 스튜디오 조명
+### 274. 무광 세라믹 병, 균일한 스튜디오 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-23#product-food-23)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-49)
 
@@ -350,7 +351,7 @@ matte ceramic bottle, even diffused studio light, 85mm lens, shallow depth of fi
 ```
 
 <a id="product-food-25"></a>
-### 230. 유리 향수병, 부드러운 창문 빛
+### 275. 유리 향수병, 부드러운 창문 빛
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-25#product-food-25)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-51)
 
@@ -363,7 +364,7 @@ glass perfume flacon, soft window light, isometric 3D render look, 4:3 compositi
 ```
 
 <a id="product-food-26"></a>
-### 231. 미니멀 스킨케어 세트, 강한 키 라이트
+### 276. 미니멀 스킨케어 세트, 강한 키 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-26#product-food-26)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-52)
 
@@ -376,7 +377,7 @@ minimal skincare set, hard directional key light with subtle fill, 85mm lens, sh
 ```
 
 <a id="product-food-27"></a>
-### 232. 프리미엄 커피 패키지, 골든아워 역광
+### 277. 프리미엄 커피 패키지, 골든아워 역광
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-27#product-food-27)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-53)
 
@@ -389,7 +390,7 @@ premium coffee packaging, golden hour backlight, 85mm lens, shallow depth of fie
 ```
 
 <a id="product-food-28"></a>
-### 233. 무광 세라믹 병, 무디한 로우키 조명
+### 278. 무광 세라믹 병, 무디한 로우키 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-28#product-food-28)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-54)
 
@@ -402,7 +403,7 @@ matte ceramic bottle, moody low-key lighting, isometric 3D render look, 4:5 comp
 ```
 
 <a id="product-food-30"></a>
-### 234. 유리 향수병, 안개와 림 라이트
+### 279. 유리 향수병, 안개와 림 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-30#product-food-30)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-56)
 
@@ -415,7 +416,7 @@ glass perfume flacon, volumetric fog with rim light, wide angle, architectural c
 ```
 
 <a id="product-food-31"></a>
-### 235. 위에서 본 라멘, 균일한 스튜디오 조명
+### 280. 위에서 본 라멘, 균일한 스튜디오 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-31#product-food-31)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-169)
 
@@ -428,7 +429,7 @@ overhead ramen bowl, even diffused studio light, 100mm macro, commercial product
 ```
 
 <a id="product-food-32"></a>
-### 236. 아침 커피 테이블, 안개와 림 라이트
+### 281. 아침 커피 테이블, 안개와 림 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-32#product-food-32)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-170)
 
@@ -441,7 +442,7 @@ morning coffee table, volumetric fog with rim light, isometric 3D render look, 4
 ```
 
 <a id="product-food-33"></a>
-### 237. 투박한 사워도우, 부드러운 창문 빛
+### 282. 투박한 사워도우, 부드러운 창문 빛
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-33#product-food-33)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-171)
 
@@ -454,7 +455,7 @@ rustic sourdough loaf, soft window light, 100mm macro, commercial product photog
 ```
 
 <a id="product-food-34"></a>
-### 238. 바 카운터 위 칵테일, 강한 키 라이트
+### 283. 바 카운터 위 칵테일, 강한 키 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-34#product-food-34)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-172)
 
@@ -467,7 +468,7 @@ cocktail on bar counter, hard directional key light with subtle fill, film grain
 ```
 
 <a id="product-food-35"></a>
-### 239. 여름 피크닉 한상, 골든아워 역광
+### 284. 여름 피크닉 한상, 골든아워 역광
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-35#product-food-35)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-173)
 
@@ -480,7 +481,7 @@ summer picnic spread, golden hour backlight, isometric 3D render look, 4:3 compo
 ```
 
 <a id="product-food-36"></a>
-### 240. 위에서 본 라멘, 무디한 로우키 조명
+### 285. 위에서 본 라멘, 무디한 로우키 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-36#product-food-36)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-174)
 
@@ -493,7 +494,7 @@ overhead ramen bowl, moody low-key lighting, film grain, analog color science, 1
 ```
 
 <a id="product-food-37"></a>
-### 241. 아침 커피 테이블, 균일한 스튜디오 조명
+### 286. 아침 커피 테이블, 균일한 스튜디오 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-37#product-food-37)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-175)
 
@@ -506,7 +507,7 @@ morning coffee table, even diffused studio light, wide angle, architectural comp
 ```
 
 <a id="product-food-38"></a>
-### 242. 투박한 사워도우, 안개와 림 라이트
+### 287. 투박한 사워도우, 안개와 림 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-38#product-food-38)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-176)
 
@@ -519,7 +520,7 @@ rustic sourdough loaf, volumetric fog with rim light, film grain, analog color s
 ```
 
 <a id="product-food-39"></a>
-### 243. 바 카운터 위 칵테일, 부드러운 창문 빛
+### 288. 바 카운터 위 칵테일, 부드러운 창문 빛
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-39#product-food-39)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-177)
 
@@ -532,7 +533,7 @@ cocktail on bar counter, soft window light, top-down flat lay, 2:3 composition, 
 ```
 
 <a id="product-food-40"></a>
-### 244. 여름 피크닉 한상, 강한 키 라이트
+### 289. 여름 피크닉 한상, 강한 키 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-40#product-food-40)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-178)
 
@@ -545,7 +546,7 @@ summer picnic spread, hard directional key light with subtle fill, wide angle, a
 ```
 
 <a id="product-food-41"></a>
-### 245. 위에서 본 라멘, 골든아워 역광
+### 290. 위에서 본 라멘, 골든아워 역광
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-41#product-food-41)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-179)
 
@@ -558,7 +559,7 @@ overhead ramen bowl, golden hour backlight, top-down flat lay, 4:3 composition, 
 ```
 
 <a id="product-food-42"></a>
-### 246. 아침 커피 테이블, 무디한 로우키 조명
+### 291. 아침 커피 테이블, 무디한 로우키 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-42#product-food-42)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-180)
 
@@ -571,7 +572,7 @@ morning coffee table, moody low-key lighting, 85mm lens, shallow depth of field,
 ```
 
 <a id="product-food-43"></a>
-### 247. 투박한 사워도우, 균일한 스튜디오 조명
+### 292. 투박한 사워도우, 균일한 스튜디오 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-43#product-food-43)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-181)
 
@@ -584,7 +585,7 @@ rustic sourdough loaf, even diffused studio light, top-down flat lay, 3:4 compos
 ```
 
 <a id="product-food-44"></a>
-### 248. 바 카운터 위 칵테일, 안개와 림 라이트
+### 293. 바 카운터 위 칵테일, 안개와 림 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-44#product-food-44)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-182)
 
@@ -597,7 +598,7 @@ cocktail on bar counter, volumetric fog with rim light, 100mm macro, commercial 
 ```
 
 <a id="product-food-45"></a>
-### 249. 여름 피크닉 한상, 부드러운 창문 빛
+### 294. 여름 피크닉 한상, 부드러운 창문 빛
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-45#product-food-45)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-183)
 
@@ -610,7 +611,7 @@ summer picnic spread, soft window light, 85mm lens, shallow depth of field, 2:3 
 ```
 
 <a id="product-food-46"></a>
-### 250. 위에서 본 라멘, 강한 키 라이트
+### 295. 위에서 본 라멘, 강한 키 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-46#product-food-46)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-184)
 
@@ -623,7 +624,7 @@ overhead ramen bowl, hard directional key light with subtle fill, 100mm macro, c
 ```
 
 <a id="product-food-47"></a>
-### 251. 아침 커피 테이블, 골든아워 역광
+### 296. 아침 커피 테이블, 골든아워 역광
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-47#product-food-47)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-185)
 
@@ -636,7 +637,7 @@ morning coffee table, golden hour backlight, isometric 3D render look, 4:3 compo
 ```
 
 <a id="product-food-48"></a>
-### 252. 투박한 사워도우, 무디한 로우키 조명
+### 297. 투박한 사워도우, 무디한 로우키 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-48#product-food-48)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-186)
 
@@ -649,7 +650,7 @@ rustic sourdough loaf, moody low-key lighting, 100mm macro, commercial product p
 ```
 
 <a id="product-food-49"></a>
-### 253. 바 카운터 위 칵테일, 균일한 스튜디오 조명
+### 298. 바 카운터 위 칵테일, 균일한 스튜디오 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-49#product-food-49)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-187)
 
@@ -662,7 +663,7 @@ cocktail on bar counter, even diffused studio light, film grain, analog color sc
 ```
 
 <a id="product-food-50"></a>
-### 254. 여름 피크닉 한상, 안개와 림 라이트
+### 299. 여름 피크닉 한상, 안개와 림 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-50#product-food-50)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-188)
 
@@ -675,7 +676,7 @@ summer picnic spread, volumetric fog with rim light, isometric 3D render look, 4
 ```
 
 <a id="product-food-51"></a>
-### 255. 위에서 본 라멘, 부드러운 창문 빛
+### 300. 위에서 본 라멘, 부드러운 창문 빛
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-51#product-food-51)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-189)
 
@@ -688,7 +689,7 @@ overhead ramen bowl, soft window light, film grain, analog color science, 2:3 co
 ```
 
 <a id="product-food-52"></a>
-### 256. 아침 커피 테이블, 강한 키 라이트
+### 301. 아침 커피 테이블, 강한 키 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-52#product-food-52)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-190)
 
@@ -701,7 +702,7 @@ morning coffee table, hard directional key light with subtle fill, wide angle, a
 ```
 
 <a id="product-food-53"></a>
-### 257. 투박한 사워도우, 골든아워 역광
+### 302. 투박한 사워도우, 골든아워 역광
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-53#product-food-53)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-191)
 
@@ -714,7 +715,7 @@ rustic sourdough loaf, golden hour backlight, film grain, analog color science, 
 ```
 
 <a id="product-food-54"></a>
-### 258. 바 카운터 위 칵테일, 무디한 로우키 조명
+### 303. 바 카운터 위 칵테일, 무디한 로우키 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-54#product-food-54)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-192)
 
@@ -727,7 +728,7 @@ cocktail on bar counter, moody low-key lighting, top-down flat lay, 1:1 composit
 ```
 
 <a id="product-food-55"></a>
-### 259. 여름 피크닉 한상, 균일한 스튜디오 조명
+### 304. 여름 피크닉 한상, 균일한 스튜디오 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-55#product-food-55)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-193)
 
@@ -740,7 +741,7 @@ summer picnic spread, even diffused studio light, wide angle, architectural comp
 ```
 
 <a id="product-food-56"></a>
-### 260. 위에서 본 라멘, 안개와 림 라이트
+### 305. 위에서 본 라멘, 안개와 림 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-56#product-food-56)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-194)
 
@@ -753,7 +754,7 @@ overhead ramen bowl, volumetric fog with rim light, top-down flat lay, 4:5 compo
 ```
 
 <a id="product-food-57"></a>
-### 261. 아침 커피 테이블, 부드러운 창문 빛
+### 306. 아침 커피 테이블, 부드러운 창문 빛
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-57#product-food-57)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-195)
 
@@ -766,7 +767,7 @@ morning coffee table, soft window light, 85mm lens, shallow depth of field, 2:3 
 ```
 
 <a id="product-food-58"></a>
-### 262. 투박한 사워도우, 강한 키 라이트
+### 307. 투박한 사워도우, 강한 키 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-58#product-food-58)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-196)
 

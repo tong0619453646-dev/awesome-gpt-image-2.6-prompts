@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.6-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.6 提示詞" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-319_cases-111111)](../README_zh-TW.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-364_cases-111111)](../README_zh-TW.md#menu)
 [![Try GPT Image 2.6 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.6-on_APIKO-4F46E5)](https://apiko.app/zh-tw/models/gpt-image-2.6-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=model_try)
 [![GPT Image 2.6 API docs](https://img.shields.io/badge/GPT_Image_2.6-API_docs-111111)](https://apiko.app/zh-tw/docs/api-manual/image-series/gpt-image-2.6-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=docs)
 
@@ -11,12 +11,13 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](infographics-ui_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-Current-111111)](infographics-ui_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](infographics-ui_ko.md)
+[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](infographics-ui_ja.md)
 
 </div>
 
 # 📊 資訊圖表與介面 · Awesome GPT Image 2.6 提示詞
 
-[← 回到 README](../README_zh-TW.md) · 本頁共 24 則。提示詞保持原文，未翻譯。
+[← 回到 README](../README_zh-TW.md) · 本頁共 48 則。提示詞保持原文，未翻譯。
 
 > 圖解、時間軸、食譜卡、簡報和 App 介面，標籤都寫清楚。
 
@@ -44,9 +45,33 @@
 - [圖示比較圖表·暗調氛圍光](#infographics-ui-29)
 - [三步驟食譜卡·霧氣輪廓光](#infographics-ui-31)
 - [時間軸資訊圖表·柔和窗光](#infographics-ui-32)
+- [卷積神經網路（CNN）架構示意圖](#infographics-ui-33)
+- [六步驟資料標註與品質檢查流程圖](#infographics-ui-34)
+- [連續流化學反應裝置科研插圖](#infographics-ui-35)
+- [Suzuki 交叉偶聯催化循環圖](#infographics-ui-36)
+- [碳捕捉與地質封存（CCS）剖面圖解](#infographics-ui-37)
+- [全球碳循環過程剖面示意圖](#infographics-ui-38)
+- [自駕車感知、決策與控制架構圖](#infographics-ui-39)
+- [斜張橋結構健康監測系統示意圖](#infographics-ui-40)
+- [小鼠腫瘤實驗：分組、給藥與採樣流程](#infographics-ui-41)
+- [16S rRNA 菌群定序流程圖](#infographics-ui-42)
+- [CAR-T 細胞靶向實體腫瘤機制圖解](#infographics-ui-43)
+- [ADC 抗體藥物複合體毒殺機制圖](#infographics-ui-44)
+- [骨修復 3D 列印組織工程支架圖解](#infographics-ui-45)
+- [六步驟鈕扣電池實驗室組裝流程圖](#infographics-ui-46)
+- [健康大腦與阿茲海默症大腦對比圖](#infographics-ui-47)
+- [肺泡與微血管氣體交換醫學插圖](#infographics-ui-48)
+- [C3 與 C4 植物葉片光合作用對比](#infographics-ui-49)
+- [隨機區集田間試驗小區配置圖](#infographics-ui-50)
+- [從實驗室到臨床的轉譯醫學路徑](#infographics-ui-51)
+- [回溯性病例對照研究設計示意圖](#infographics-ui-52)
+- [cGAS-STING 先天免疫路徑圖](#infographics-ui-53)
+- [細胞自噬調控與囊泡演化路徑圖](#infographics-ui-54)
+- [ADDIE 教學設計五階段循環模型](#infographics-ui-55)
+- [AI 賦能教育三層架構示意圖](#infographics-ui-56)
 
 <a id="infographics-ui-01"></a>
-### 187. 全自動咖啡機運作流程圖
+### 208. 全自動咖啡機運作流程圖
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#explain-a-process-visually) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-01#infographics-ui-01)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#explain-a-process-visually)
 
@@ -63,7 +88,7 @@ I'd like to understand technically and visually the flow.
 ```
 
 <a id="infographics-ui-02"></a>
-### 188. 農夫市集手機 App 介面
+### 209. 農夫市集手機 App 介面
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#create-an-interface-preview) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-02#infographics-ui-02)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#create-an-interface-preview)
 
@@ -82,7 +107,7 @@ Place the UI mockup in an iPhone frame.
 ```
 
 <a id="infographics-ui-03"></a>
-### 189. 高中生物：細胞呼吸圖解
+### 210. 高中生物：細胞呼吸圖解
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#create-scientific-and-educational-visuals) · 3:2 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-03#infographics-ui-03)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#create-scientific-and-educational-visuals)
 
@@ -103,7 +128,7 @@ Avoid tiny text, extra decoration, or anything that makes the diagram hard to un
 ```
 
 <a id="infographics-ui-04"></a>
-### 190. 募資簡報「市場機會」頁
+### 211. 募資簡報「市場機會」頁
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#build-slides-diagrams-and-charts) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-04#infographics-ui-04)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#build-slides-diagrams-and-charts)
 
@@ -134,7 +159,7 @@ Avoid clip art, stock photography, gradients, shadows, decorative elements, or a
 ```
 
 <a id="infographics-ui-06"></a>
-### 191. 三步驟食譜卡·均勻棚拍光
+### 212. 三步驟食譜卡·均勻棚拍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-06#infographics-ui-06)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-86)
 
@@ -147,7 +172,7 @@ three-step recipe card, even diffused studio light, 85mm lens, shallow depth of 
 ```
 
 <a id="infographics-ui-07"></a>
-### 192. 時間軸資訊圖表·霧氣輪廓光
+### 213. 時間軸資訊圖表·霧氣輪廓光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-07#infographics-ui-07)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-87)
 
@@ -160,7 +185,7 @@ timeline infographic, volumetric fog with rim light, 85mm lens, shallow depth of
 ```
 
 <a id="infographics-ui-08"></a>
-### 193. 科學剖面圖·柔和窗光
+### 214. 科學剖面圖·柔和窗光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-08#infographics-ui-08)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-88)
 
@@ -173,7 +198,7 @@ scientific cross-section, soft window light, 85mm lens, shallow depth of field, 
 ```
 
 <a id="infographics-ui-09"></a>
-### 194. 圖示比較圖表·硬調主光
+### 215. 圖示比較圖表·硬調主光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-09#infographics-ui-09)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-89)
 
@@ -186,7 +211,7 @@ comparison chart with icons, hard directional key light with subtle fill, film g
 ```
 
 <a id="infographics-ui-11"></a>
-### 195. 三步驟食譜卡·暗調氛圍光
+### 216. 三步驟食譜卡·暗調氛圍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-11#infographics-ui-11)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-91)
 
@@ -199,7 +224,7 @@ three-step recipe card, moody low-key lighting, isometric 3D render look, 3:4 co
 ```
 
 <a id="infographics-ui-12"></a>
-### 196. 時間軸資訊圖表·均勻棚拍光
+### 217. 時間軸資訊圖表·均勻棚拍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-12#infographics-ui-12)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-92)
 
@@ -212,7 +237,7 @@ timeline infographic, even diffused studio light, isometric 3D render look, 4:5 
 ```
 
 <a id="infographics-ui-13"></a>
-### 197. 科學剖面圖·霧氣輪廓光
+### 218. 科學剖面圖·霧氣輪廓光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-13#infographics-ui-13)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-93)
 
@@ -225,7 +250,7 @@ scientific cross-section, volumetric fog with rim light, isometric 3D render loo
 ```
 
 <a id="infographics-ui-14"></a>
-### 198. 圖示比較圖表·柔和窗光
+### 219. 圖示比較圖表·柔和窗光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-14#infographics-ui-14)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-94)
 
@@ -238,7 +263,7 @@ comparison chart with icons, soft window light, top-down flat lay, 16:9 composit
 ```
 
 <a id="infographics-ui-16"></a>
-### 199. 三步驟食譜卡·黃金時刻逆光
+### 220. 三步驟食譜卡·黃金時刻逆光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-16#infographics-ui-16)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-96)
 
@@ -251,7 +276,7 @@ three-step recipe card, golden hour backlight, wide angle, architectural composi
 ```
 
 <a id="infographics-ui-17"></a>
-### 200. 時間軸資訊圖表·暗調氛圍光
+### 221. 時間軸資訊圖表·暗調氛圍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-17#infographics-ui-17)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-97)
 
@@ -264,7 +289,7 @@ timeline infographic, moody low-key lighting, wide angle, architectural composit
 ```
 
 <a id="infographics-ui-18"></a>
-### 201. 科學剖面圖·均勻棚拍光
+### 222. 科學剖面圖·均勻棚拍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-18#infographics-ui-18)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-98)
 
@@ -277,7 +302,7 @@ scientific cross-section, even diffused studio light, wide angle, architectural 
 ```
 
 <a id="infographics-ui-21"></a>
-### 202. 三步驟食譜卡·硬調主光
+### 223. 三步驟食譜卡·硬調主光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-21#infographics-ui-21)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-101)
 
@@ -290,7 +315,7 @@ three-step recipe card, hard directional key light with subtle fill, 85mm lens, 
 ```
 
 <a id="infographics-ui-22"></a>
-### 203. 時間軸資訊圖表·黃金時刻逆光
+### 224. 時間軸資訊圖表·黃金時刻逆光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-22#infographics-ui-22)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-102)
 
@@ -303,7 +328,7 @@ timeline infographic, golden hour backlight, 85mm lens, shallow depth of field, 
 ```
 
 <a id="infographics-ui-23"></a>
-### 204. 科學剖面圖·暗調氛圍光
+### 225. 科學剖面圖·暗調氛圍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-23#infographics-ui-23)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-103)
 
@@ -316,7 +341,7 @@ scientific cross-section, moody low-key lighting, 85mm lens, shallow depth of fi
 ```
 
 <a id="infographics-ui-26"></a>
-### 205. 三步驟食譜卡·柔和窗光
+### 226. 三步驟食譜卡·柔和窗光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-26#infographics-ui-26)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-106)
 
@@ -329,7 +354,7 @@ three-step recipe card, soft window light, isometric 3D render look, 16:9 compos
 ```
 
 <a id="infographics-ui-27"></a>
-### 206. 時間軸資訊圖表·硬調主光
+### 227. 時間軸資訊圖表·硬調主光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-27#infographics-ui-27)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-107)
 
@@ -342,7 +367,7 @@ timeline infographic, hard directional key light with subtle fill, isometric 3D 
 ```
 
 <a id="infographics-ui-28"></a>
-### 207. 科學剖面圖·黃金時刻逆光
+### 228. 科學剖面圖·黃金時刻逆光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-28#infographics-ui-28)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-108)
 
@@ -355,7 +380,7 @@ scientific cross-section, golden hour backlight, isometric 3D render look, 1:1 c
 ```
 
 <a id="infographics-ui-29"></a>
-### 208. 圖示比較圖表·暗調氛圍光
+### 229. 圖示比較圖表·暗調氛圍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-29#infographics-ui-29)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-109)
 
@@ -368,7 +393,7 @@ comparison chart with icons, moody low-key lighting, top-down flat lay, 3:4 comp
 ```
 
 <a id="infographics-ui-31"></a>
-### 209. 三步驟食譜卡·霧氣輪廓光
+### 230. 三步驟食譜卡·霧氣輪廓光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-31#infographics-ui-31)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-111)
 
@@ -381,7 +406,7 @@ three-step recipe card, volumetric fog with rim light, wide angle, architectural
 ```
 
 <a id="infographics-ui-32"></a>
-### 210. 時間軸資訊圖表·柔和窗光
+### 231. 時間軸資訊圖表·柔和窗光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-32#infographics-ui-32)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-112)
 
@@ -391,6 +416,492 @@ three-step recipe card, volumetric fog with rim light, wide angle, architectural
 
 ```text
 timeline infographic, soft window light, wide angle, architectural composition, 16:9 composition, highly detailed, professional quality
+```
+
+<a id="infographics-ui-33"></a>
+### 232. 卷積神經網路（CNN）架構示意圖
+
+作者 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-33#infographics-ui-33)** · [原帖](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/ai-computing/cnn-architecture-en.jpg)
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-33#infographics-ui-33"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-33.webp" width="480" alt="卷積神經網路（CNN）架構示意圖 – GPT Image 2.6"></a>
+
+**提示詞:**
+
+```text
+Create an architecture diagram of 【a convolutional neural network】, read from left to right: an input image (a small cat photo icon) → a stack of feature maps from a convolution layer → a smaller stack after pooling → a second, smaller convolution and pooling pair drawn without labels → a column of circles for the fully connected layer → three output boxes for classes.
+Write each label only once in the whole figure.
+Labels, each used once, no other text: 【Input, Convolution, Pooling, Fully connected, Output】.
+
+Style: journal-style schematic diagram. Clean flat vector graphics on a white background. Modules are rounded rectangles or simple icons with their short names inside; light pastel panels group related layers. Only 3-4 muted colors, each with one fixed meaning. Thin, uniform arrows show the flow of data, energy, material or influence; dashed arrows for indirect or feedback links. Sans-serif English labels only, each label appears exactly once, spelled exactly as given. No 3D rendering, no shadows, no glow, no cyberpunk or tech-background decoration, no photorealism.
+```
+
+<a id="infographics-ui-34"></a>
+### 233. 六步驟資料標註與品質檢查流程圖
+
+作者 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-34#infographics-ui-34)** · [原帖](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/ai-computing/data-annotation-pipeline-en.jpg)
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-34#infographics-ui-34"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-34.webp" width="480" alt="六步驟資料標註與品質檢查流程圖 – GPT Image 2.6"></a>
+
+**提示詞:**
+
+```text
+Create a workflow figure for 【building a labeled dataset】, 6 steps from left to right:
+1. 【Raw data: a stack of images and documents】
+2. 【Annotation guideline: a document with a check list】
+3. 【Labeling: a person drawing a box on an image】
+4. 【Quality check: two people comparing labels】
+5. 【Dataset split: one block divided into three parts】
+6. 【Labeled dataset: a database icon with a tag】
+Do not write the numbered sentences in the figure.
+Step names, each used once, no other text: 【Raw data, Annotation guideline, Labeling, Quality check, Dataset split, Labeled dataset】.
+
+Style: journal-style experimental workflow figure. Clean flat vector icons on a white background, one light pastel rounded panel per step, thin gray arrows between panels. Only 3-4 muted colors. Each panel shows one simple scene with no text inside it; the only text in the whole figure is the step names given. Sans-serif English, each step name appears exactly once, spelled exactly as given. No legends, no captions, no extra labels, no 3D rendering, no shadows, no decorative background.
+```
+
+<a id="infographics-ui-35"></a>
+### 234. 連續流化學反應裝置科研插圖
+
+作者 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-35#infographics-ui-35)** · [原帖](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/chemistry-instruments/continuous-flow-chemistry-en.jpg)
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-35#infographics-ui-35"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-35.webp" width="480" alt="連續流化學反應裝置科研插圖 – GPT Image 2.6"></a>
+
+**提示詞:**
+
+```text
+Create a scientific illustration of 【a continuous flow chemistry setup】, read from left to right, with liquid moving through thin tubing in that direction:
+1. 【Two syringe pumps stacked on the left, one holding reagent A (blue) and one holding reagent B (yellow).】
+2. 【The two streams meet at a small T-shaped mixer and become green.】
+3. 【The mixed stream flows through a coiled tube reactor sitting in a heating block.】
+4. 【It then passes a back-pressure regulator and an in-line analysis cell (a small detector box clipped onto the tube).】
+5. 【The product drips into a collection flask on the right.】
+Use one label for both pumps.
+Write each label only once in the whole figure.
+Labels, each used once, no other text: 【Syringe pumps, Reagent A, Reagent B, Mixer, Coil reactor, Back-pressure regulator, In-line analysis, Product】.
+
+Style: journal-style scientific illustration. Clean semi-realistic vector illustration with gentle shading, using cross-sections or cutaways where they explain the structure, on a white background. Muted, harmonious palette with one accent color for the key process. Thin directional arrows for flows. Generous white space and a clear reading direction. Sans-serif English labels only, each label appears exactly once, spelled exactly as given. No cartoon style, no glossy CGI, no dark background, no stock-photo look, no decorative background.
+```
+
+<a id="infographics-ui-36"></a>
+### 235. Suzuki 交叉偶聯催化循環圖
+
+作者 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-36#infographics-ui-36)** · [原帖](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/chemistry-instruments/cross-coupling-cycle-en.jpg)
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-36#infographics-ui-36"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-36.webp" width="480" alt="Suzuki 交叉偶聯催化循環圖 – GPT Image 2.6"></a>
+
+**提示詞:**
+
+```text
+Create a catalytic cycle diagram of 【a palladium-catalyzed Suzuki cross-coupling】: Pd(0) at the top of a circle, with three steps placed clockwise around it. Draw molecules as short text formulas only, with no chemical structures. Draw each relationship exactly as listed and nothing more:
+1. 【Oxidative addition: Ar–X enters the cycle and Pd(0) becomes Ar–Pd–X.】
+2. 【Transmetalation: Ar'–B(OH)2 enters and the complex becomes Ar–Pd–Ar'.】
+3. 【Reductive elimination: the product Ar–Ar' leaves and Pd(0) returns to the top.】
+Do not write the numbered sentences in the figure.
+Labels, each used once, no other text: 【Pd(0), Oxidative addition, Transmetalation, Reductive elimination, Ar–X, Ar'–B(OH)2, Ar–Ar'】.
+
+Style: journal-style schematic diagram. Clean flat vector graphics on a white background. Modules are rounded rectangles or simple icons with their short names inside; light pastel panels group related layers. Only 3-4 muted colors, each with one fixed meaning. Thin, uniform arrows show the flow of data, energy, material or influence; dashed arrows for indirect or feedback links. Sans-serif English labels only, each label appears exactly once, spelled exactly as given. No 3D rendering, no shadows, no glow, no cyberpunk or tech-background decoration, no photorealism.
+```
+
+<a id="infographics-ui-37"></a>
+### 236. 碳捕捉與地質封存（CCS）剖面圖解
+
+作者 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-37#infographics-ui-37)** · [原帖](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/earth-environment/carbon-capture-storage-en.jpg)
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-37#infographics-ui-37"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-37.webp" width="480" alt="碳捕捉與地質封存（CCS）剖面圖解 – GPT Image 2.6"></a>
+
+**提示詞:**
+
+```text
+Create a scientific illustration of 【carbon capture and storage】: a landscape with a cutaway of the rock layers underground, read from left to right. Draw each relationship exactly as listed and nothing more:
+1. 【A power plant and a cement plant on the left send their flue gas to a capture unit, which separates out CO2.】
+2. 【Capture unit → compression station.】
+3. 【Compression station → a pipeline running across the land to an injection well on the right (arrows pointing from left to right along the pipe).】
+4. 【The injection well carries CO2 down through the rock layers into a deep porous sandstone layer filled with salty water (arrows pointing down): saline aquifer.】
+5. 【A dense, impermeable rock layer directly above the storage layer keeps the CO2 trapped: caprock.】
+6. 【A monitoring well beside the injection well reaches the storage layer to check for leaks.】
+There are no T-bars in this figure. Do not write the numbered sentences in the figure. Write each label only once in the whole figure.
+Labels, each used once, no other text: 【CO2 capture, Compression, Pipeline transport, Injection well, Caprock, Saline aquifer, Monitoring well】.
+
+Style: journal-style scientific illustration. Clean semi-realistic vector illustration with gentle shading, using cross-sections or cutaways where they explain the structure, on a white background. Muted, harmonious palette with one accent color for the key process. Thin directional arrows for flows. Generous white space and a clear reading direction. Sans-serif English labels only, each label appears exactly once, spelled exactly as given. No cartoon style, no glossy CGI, no dark background, no stock-photo look, no decorative background.
+```
+
+<a id="infographics-ui-38"></a>
+### 237. 全球碳循環過程剖面示意圖
+
+作者 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 4:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-38#infographics-ui-38)** · [原帖](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/earth-environment/carbon-cycle-en.jpg)
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-38#infographics-ui-38"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-38.webp" width="480" alt="全球碳循環過程剖面示意圖 – GPT Image 2.6"></a>
+
+**提示詞:**
+
+```text
+Create a landscape cross-section illustration of 【the global carbon cycle】: 【the atmosphere at the top; a forest and soil on the left; the ocean on the right; a power plant and buried fossil fuels at the bottom center】. Arrows show 【carbon dioxide taken up by trees (photosynthesis), released by plants and soil (respiration), absorbed by the ocean surface, and emitted by the power plant burning fossil fuels】. Use thicker arrows for larger flows.
+Labels, each used once, no other text: 【Atmosphere, Photosynthesis, Respiration, Ocean uptake, Fossil emissions】.
+
+Style: journal-style scientific illustration. Clean semi-realistic vector illustration with gentle shading, using cross-sections or cutaways where they explain the structure, on a white background. Muted, harmonious palette with one accent color for the key process. Thin directional arrows for flows. Generous white space and a clear reading direction. Sans-serif English labels only, each label appears exactly once, spelled exactly as given. No cartoon style, no glossy CGI, no dark background, no stock-photo look, no decorative background.
+```
+
+<a id="infographics-ui-39"></a>
+### 238. 自駕車感知、決策與控制架構圖
+
+作者 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-39#infographics-ui-39)** · [原帖](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/engineering-systems/autonomous-driving-stack-en.jpg)
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-39#infographics-ui-39"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-39.webp" width="480" alt="自駕車感知、決策與控制架構圖 – GPT Image 2.6"></a>
+
+**提示詞:**
+
+```text
+Create a system diagram of 【an autonomous driving software stack】, read from left to right. Draw each relationship exactly as listed and nothing more:
+1. 【Three sensors stacked on the left (camera, LiDAR, radar) feed into sensor fusion.】
+2. 【Sensor fusion → detection (a car with a bounding box) → planning (a curved path on a road) → control (a steering wheel).】
+Do not write the numbered sentences in the figure.
+Labels, each used once, no other text: 【Camera, LiDAR, Radar, Sensor fusion, Detection, Planning, Control】.
+
+Style: journal-style schematic diagram. Clean flat vector graphics on a white background. Modules are rounded rectangles or simple icons with their short names inside; light pastel panels group related layers. Only 3-4 muted colors, each with one fixed meaning. Thin, uniform arrows show the flow of data, energy, material or influence; dashed arrows for indirect or feedback links. Sans-serif English labels only, each label appears exactly once, spelled exactly as given. No 3D rendering, no shadows, no glow, no cyberpunk or tech-background decoration, no photorealism.
+```
+
+<a id="infographics-ui-40"></a>
+### 239. 斜張橋結構健康監測系統示意圖
+
+作者 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-40#infographics-ui-40)** · [原帖](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/engineering-systems/bridge-health-monitoring-en.jpg)
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-40#infographics-ui-40"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-40.webp" width="480" alt="斜張橋結構健康監測系統示意圖 – GPT Image 2.6"></a>
+
+**提示詞:**
+
+```text
+Create a scientific illustration of 【structural health monitoring of a cable-stayed bridge】:
+1. 【A cable-stayed bridge over a river, with small sensor icons placed along it: accelerometers on the deck, strain gauges on the girders, a GNSS antenna on top of the tower and an anemometer on the tower.】
+2. 【Data travels from the sensors to a data acquisition box at the base of the tower.】
+3. 【The box sends the data wirelessly to a cloud server, which sends it on to a monitoring center on the right: an engineer at a screen that shows only a 3D outline of the bridge, with no charts.】
+Draw several sensors of each type but label one of each type only.
+Write each label only once in the whole figure.
+If a component appears in more than one place or panel, write its label only at its first appearance; every other copy has no text. No label may appear twice anywhere in the figure. Spell every label exactly as given and add no titles. Data arrows run only from the sensors to the data center, never toward the sensors.
+Labels, each used once, no other text: 【Accelerometer, Strain gauge, GNSS, Anemometer, Data acquisition, Cloud server, Monitoring center】.
+
+Style: journal-style scientific illustration. Clean semi-realistic vector illustration with gentle shading, using cross-sections or cutaways where they explain the structure, on a white background. Muted, harmonious palette with one accent color for the key process. Thin directional arrows for flows. Generous white space and a clear reading direction. Sans-serif English labels only, each label appears exactly once, spelled exactly as given. No cartoon style, no glossy CGI, no dark background, no stock-photo look, no decorative background.
+```
+
+<a id="infographics-ui-41"></a>
+### 240. 小鼠腫瘤實驗：分組、給藥與採樣流程
+
+作者 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-41#infographics-ui-41)** · [原帖](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/experimental-workflow/mouse-model-dosing-en.jpg)
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-41#infographics-ui-41"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-41.webp" width="480" alt="小鼠腫瘤實驗：分組、給藥與採樣流程 – GPT Image 2.6"></a>
+
+**提示詞:**
+
+```text
+Create an experimental workflow figure for 【a mouse tumor treatment study】, in five steps from left to right. Each step is one light pastel rounded panel with its number and name at the top and one simple icon-style scene inside; thin arrows connect the panels.
+Step 1: 【mice randomly split into a control group and a treatment group】.
+Step 2: 【a tumor growing under the skin on the flank of a mouse】.
+Step 3: 【a syringe giving an intraperitoneal injection】.
+Step 4: 【a mouse on a small scale next to a caliper measuring the tumor】.
+Step 5: 【collected tumor, blood tube and organ samples in labeled tubes】.
+Labels, each used once, no other text: 【1 Grouping, 2 Model, 3 Dosing, 4 Monitoring, 5 Sampling】.
+
+Style: journal-style experimental workflow figure. Clean flat vector icons on a white background, one light pastel rounded panel per step, thin gray arrows between panels. Only 3-4 muted colors. Each panel shows one simple scene with no text inside it; the only text in the whole figure is the step names given. Sans-serif English, each step name appears exactly once, spelled exactly as given. No legends, no captions, no extra labels, no 3D rendering, no shadows, no decorative background.
+```
+
+<a id="infographics-ui-42"></a>
+### 241. 16S rRNA 菌群定序流程圖
+
+作者 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-42#infographics-ui-42)** · [原帖](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/experimental-workflow/16s-microbiome-en.jpg)
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-42#infographics-ui-42"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-42.webp" width="480" alt="16S rRNA 菌群定序流程圖 – GPT Image 2.6"></a>
+
+**提示詞:**
+
+```text
+Create a workflow figure for 【16S rRNA microbiome sequencing】, 6 steps from left to right:
+1. 【Sample collection: a stool sample tube】
+2. 【DNA extraction: a DNA strand in a tube】
+3. 【16S amplification: a highlighted gene segment being copied】
+4. 【Sequencing: a sequencer machine】
+5. 【ASV clustering: colored dots grouping together】
+6. 【Diversity analysis: bacteria of different shapes in groups】
+Step names, each used once, no other text: 【Sample collection, DNA extraction, 16S amplification, Sequencing, ASV clustering, Diversity analysis】.
+
+Style: journal-style experimental workflow figure. Clean flat vector icons on a white background, one light pastel rounded panel per step, thin gray arrows between panels. Only 3-4 muted colors. Each panel shows one simple scene with no text inside it; the only text in the whole figure is the step names given. Sans-serif English, each step name appears exactly once, spelled exactly as given. No legends, no captions, no extra labels, no 3D rendering, no shadows, no decorative background.
+```
+
+<a id="infographics-ui-43"></a>
+### 242. CAR-T 細胞靶向實體腫瘤機制圖解
+
+作者 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-43#infographics-ui-43)** · [原帖](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/graphical-abstract/car-t-solid-tumor-en.jpg)
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-43#infographics-ui-43"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-43.webp" width="480" alt="CAR-T 細胞靶向實體腫瘤機制圖解 – GPT Image 2.6"></a>
+
+**提示詞:**
+
+```text
+Create a graphical abstract about 【CAR-T cell therapy against a solid tumor】, told from left to right in three stages.
+Left: 【a patient's T cells engineered to carry a chimeric antigen receptor on their surface】.
+Center: 【CAR-T cells leave a blood vessel and push into dense tumor tissue】.
+Right: 【a CAR-T cell attacks a tumor cell, which breaks apart】. A circular magnified inset shows 【the receptor on the CAR-T cell binding an antigen on the tumor cell】.
+Labels, each used once, no other text: 【CAR-T cell, Tumor antigen, Infiltration, Tumor killing】.
+
+Style: journal graphical-abstract illustration. Soft semi-realistic medical illustration with gentle volume and subtle hand-painted texture, on a clean white background. Muted, harmonious palette with one accent color. Clear left-to-right narrative, generous white space. Sans-serif English labels only, each label appears exactly once, spelled exactly as given. No cartoon style, no glossy CGI, no dark background, no stock-photo look.
+```
+
+<a id="infographics-ui-44"></a>
+### 243. ADC 抗體藥物複合體毒殺機制圖
+
+作者 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-44#infographics-ui-44)** · [原帖](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/graphical-abstract/antibody-drug-conjugate-en.jpg)
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-44#infographics-ui-44"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-44.webp" width="480" alt="ADC 抗體藥物複合體毒殺機制圖 – GPT Image 2.6"></a>
+
+**提示詞:**
+
+```text
+Create a graphical abstract of 【how an antibody–drug conjugate kills a cancer cell】, read from left to right:
+1. Left: 【a Y-shaped antibody carrying small star-shaped payloads on short linkers】.
+2. 【The antibody binds a tumor antigen on the cancer cell surface and is taken in by endocytosis into an endosome.】
+3. 【The endosome fuses with a lysosome, where the linker is cut and the payload stars are released.】
+4. 【The released payload damages the cell, which shrinks and breaks apart (apoptosis); a few stars drift into a neighboring cancer cell (bystander effect).】
+Label each component only where it first appears; repeated copies keep the same shape and color without text.
+Write each label only once in the whole figure.
+Labels, each used once, no other text: 【Antibody, Linker, Payload, Tumor antigen, Endosome, Lysosome, Apoptosis, Bystander effect】.
+
+Style: journal graphical-abstract illustration. Soft semi-realistic medical illustration with gentle volume and subtle hand-painted texture, on a clean white background. Muted, harmonious palette with one accent color. Clear left-to-right narrative, generous white space. Sans-serif English labels only, each label appears exactly once, spelled exactly as given. No cartoon style, no glossy CGI, no dark background, no stock-photo look.
+```
+
+<a id="infographics-ui-45"></a>
+### 244. 骨修復 3D 列印組織工程支架圖解
+
+作者 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-45#infographics-ui-45)** · [原帖](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/materials-energy/3d-printed-scaffold-en.jpg)
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-45#infographics-ui-45"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-45.webp" width="480" alt="骨修復 3D 列印組織工程支架圖解 – GPT Image 2.6"></a>
+
+**提示詞:**
+
+```text
+Create a scientific illustration of 【a 3D-printed scaffold for bone repair】, read from left to right in three panels:
+1. 【A printing nozzle extruding a thin filament, building a lattice scaffold layer by layer, each layer of strands crossing the one below at a right angle.】
+2. 【A circular magnified view of the scaffold: open pores between the strands, with cells attaching and spreading along the strands.】
+3. 【The scaffold placed into a gap in a bone, with new tissue growing into the pores from both bone ends.】
+Write each label only once in the whole figure.
+If a component appears in more than one place or panel, write its label only at its first appearance; every other copy has no text. No label may appear twice anywhere in the figure. Spell every label exactly as given and add no titles.
+Labels, each used once, no other text: 【Printing nozzle, Scaffold, Pores, Cells, Bone defect, New tissue】.
+
+Style: journal-style scientific illustration. Clean semi-realistic vector illustration with gentle shading, using cross-sections or cutaways where they explain the structure, on a white background. Muted, harmonious palette with one accent color for the key process. Thin directional arrows for flows. Generous white space and a clear reading direction. Sans-serif English labels only, each label appears exactly once, spelled exactly as given. No cartoon style, no glossy CGI, no dark background, no stock-photo look, no decorative background.
+```
+
+<a id="infographics-ui-46"></a>
+### 245. 六步驟鈕扣電池實驗室組裝流程圖
+
+作者 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-46#infographics-ui-46)** · [原帖](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/materials-energy/coin-cell-assembly-en.jpg)
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-46#infographics-ui-46"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-46.webp" width="480" alt="六步驟鈕扣電池實驗室組裝流程圖 – GPT Image 2.6"></a>
+
+**提示詞:**
+
+```text
+Create a workflow figure for 【assembling a coin cell】, 6 steps from left to right:
+1. 【Slurry mixing: a beaker with a stirrer】
+2. 【Electrode coating: a blade spreading slurry on foil】
+3. 【Drying and punching: round discs cut from the foil】
+4. 【Glovebox: hands in gloves inside a sealed box】
+5. 【Stacking: discs stacked in a coin case】
+6. 【Crimping: a press sealing the coin cell】
+Do not write the numbered sentences in the figure.
+Step names, each used once, no other text: 【Slurry mixing, Electrode coating, Drying and punching, Glovebox, Stacking, Crimping】.
+
+Style: journal-style experimental workflow figure. Clean flat vector icons on a white background, one light pastel rounded panel per step, thin gray arrows between panels. Only 3-4 muted colors. Each panel shows one simple scene with no text inside it; the only text in the whole figure is the step names given. Sans-serif English, each step name appears exactly once, spelled exactly as given. No legends, no captions, no extra labels, no 3D rendering, no shadows, no decorative background.
+```
+
+<a id="infographics-ui-47"></a>
+### 246. 健康大腦與阿茲海默症大腦對比圖
+
+作者 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 4:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-47#infographics-ui-47)** · [原帖](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/medical-illustration/alzheimers-brain-en.jpg)
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-47#infographics-ui-47"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-47.webp" width="480" alt="健康大腦與阿茲海默症大腦對比圖 – GPT Image 2.6"></a>
+
+**提示詞:**
+
+```text
+Create a side-by-side medical illustration comparing 【a healthy brain and an Alzheimer's disease brain】, separated by a thin dashed vertical line.
+Left: 【a full-sized healthy brain; a circular magnified inset shows healthy neurons with intact connections】.
+Right: 【a shrunken brain with wider grooves; a circular magnified inset shows amyloid plaques between neurons and twisted tangles inside a neuron】.
+Labels, each used once, no other text: 【Healthy brain, Alzheimer's brain, Amyloid plaque, Tau tangles】.
+
+Style: journal graphical-abstract illustration. Soft semi-realistic medical illustration with gentle volume and subtle hand-painted texture, on a clean white background. Muted, harmonious palette with one accent color. Clear left-to-right narrative, generous white space. Sans-serif English labels only, each label appears exactly once, spelled exactly as given. No cartoon style, no glossy CGI, no dark background, no stock-photo look.
+```
+
+<a id="infographics-ui-48"></a>
+### 247. 肺泡與微血管氣體交換醫學插圖
+
+作者 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-48#infographics-ui-48)** · [原帖](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/medical-illustration/alveolar-gas-exchange-en.jpg)
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-48#infographics-ui-48"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-48.webp" width="480" alt="肺泡與微血管氣體交換醫學插圖 – GPT Image 2.6"></a>
+
+**提示詞:**
+
+```text
+Create a scientific illustration of 【gas exchange in the lung】: on the left, a bronchiole ending in a cluster of alveoli wrapped in capillaries. On the right, a circular magnified inset of one alveolus and one capillary: O2 diffuses from the alveolus into the red blood cells, and CO2 diffuses from the blood into the alveolus. Thin type I cells line the wall; one rounded type II cell sits in a corner.
+Write each label only once in the whole figure.
+Labels, each used once, no other text: 【Bronchiole, Alveolus, Capillary, O2, CO2, Type I cell, Type II cell】.
+
+Style: journal-style scientific illustration. Clean semi-realistic vector illustration with gentle shading, using cross-sections or cutaways where they explain the structure, on a white background. Muted, harmonious palette with one accent color for the key process. Thin directional arrows for flows. Generous white space and a clear reading direction. Sans-serif English labels only, each label appears exactly once, spelled exactly as given. No cartoon style, no glossy CGI, no dark background, no stock-photo look, no decorative background.
+```
+
+<a id="infographics-ui-49"></a>
+### 248. C3 與 C4 植物葉片光合作用對比
+
+作者 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-49#infographics-ui-49)** · [原帖](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/plant-agriculture/c3-vs-c4-photosynthesis-en.jpg)
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-49#infographics-ui-49"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-49.webp" width="480" alt="C3 與 C4 植物葉片光合作用對比 – GPT Image 2.6"></a>
+
+**提示詞:**
+
+```text
+Create a side-by-side scientific illustration comparing 【C3 and C4 photosynthesis】 in leaf cross-sections. In both panels, draw Rubisco as the same small green enzyme shape and the Calvin cycle as a small circular arrow without text.
+1. Left panel, C3 plant: 【loosely packed mesophyll cells; CO2 enters through a stoma and goes straight to Rubisco and the Calvin cycle in a mesophyll chloroplast; an O2 molecule also binds Rubisco, shown as a side arrow for photorespiration】.
+2. Right panel, C4 plant: 【Kranz anatomy, a ring of mesophyll cells around a ring of bundle sheath cells around a vein. In a mesophyll cell, PEP carboxylase fixes CO2 into malate; malate → a bundle sheath cell, where it releases CO2 to Rubisco and the Calvin cycle; a return arrow goes back to the mesophyll cell】.
+Write 'Rubisco' and 'Photorespiration' only in the left panel, and 'Mesophyll cell' and 'Bundle sheath cell' only in the right panel.
+Write each label only once in the whole figure.
+Labels, each used once, no other text: 【C3 plant, C4 plant, Rubisco, Photorespiration, PEP carboxylase, Malate, Mesophyll cell, Bundle sheath cell】.
+
+Style: journal-style scientific illustration. Clean semi-realistic vector illustration with gentle shading, using cross-sections or cutaways where they explain the structure, on a white background. Muted, harmonious palette with one accent color for the key process. Thin directional arrows for flows. Generous white space and a clear reading direction. Sans-serif English labels only, each label appears exactly once, spelled exactly as given. No cartoon style, no glossy CGI, no dark background, no stock-photo look, no decorative background.
+```
+
+<a id="infographics-ui-50"></a>
+### 249. 隨機區集田間試驗小區配置圖
+
+作者 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-50#infographics-ui-50)** · [原帖](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/plant-agriculture/field-trial-rcbd-en.jpg)
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-50#infographics-ui-50"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-50.webp" width="480" alt="隨機區集田間試驗小區配置圖 – GPT Image 2.6"></a>
+
+**提示詞:**
+
+```text
+Create a top-down layout of 【a field trial in a randomized complete block design】: a rectangular field divided into three horizontal blocks, each block split into four plots of crop rows. In each block, the four plots are filled with four different light colors in a different order. No two blocks use the same order of colors. A thin buffer strip surrounds the field. A small legend on the right maps the four colors to the treatments.
+Labels, each used once, no other text: 【Block 1, Block 2, Block 3, T1, T2, T3, T4, Buffer zone】.
+
+Style: journal-style schematic diagram. Clean flat vector graphics on a white background. Modules are rounded rectangles or simple icons with their short names inside; light pastel panels group related layers. Only 3-4 muted colors, each with one fixed meaning. Thin, uniform arrows show the flow of data, energy, material or influence; dashed arrows for indirect or feedback links. Sans-serif English labels only, each label appears exactly once, spelled exactly as given. No 3D rendering, no shadows, no glow, no cyberpunk or tech-background decoration, no photorealism.
+```
+
+<a id="infographics-ui-51"></a>
+### 250. 從實驗室到臨床的轉譯醫學路徑
+
+作者 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-51#infographics-ui-51)** · [原帖](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/research-design/bench-to-bedside-en.jpg)
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-51#infographics-ui-51"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-51.webp" width="480" alt="從實驗室到臨床的轉譯醫學路徑 – GPT Image 2.6"></a>
+
+**提示詞:**
+
+```text
+Create a translational research pathway for 【a new therapy】, read from left to right, each stage a rounded box with one icon. Draw each relationship exactly as listed and nothing more:
+1. 【Basic research (a microscope) → preclinical studies (a mouse) → clinical trials (a patient) → approval (a stamp) → clinical practice (a hospital).】
+2. 【A dashed arrow runs back from clinical practice to basic research.】
+Do not write the numbered sentences in the figure.
+Labels, each used once, no other text: 【Basic research, Preclinical studies, Clinical trials, Approval, Clinical practice】.
+
+Style: journal-style schematic diagram. Clean flat vector graphics on a white background. Modules are rounded rectangles or simple icons with their short names inside; light pastel panels group related layers. Only 3-4 muted colors, each with one fixed meaning. Thin, uniform arrows show the flow of data, energy, material or influence; dashed arrows for indirect or feedback links. Sans-serif English labels only, each label appears exactly once, spelled exactly as given. No 3D rendering, no shadows, no glow, no cyberpunk or tech-background decoration, no photorealism.
+```
+
+<a id="infographics-ui-52"></a>
+### 251. 回溯性病例對照研究設計示意圖
+
+作者 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-52#infographics-ui-52)** · [原帖](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/research-design/case-control-design-en.jpg)
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-52#infographics-ui-52"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-52.webp" width="480" alt="回溯性病例對照研究設計示意圖 – GPT Image 2.6"></a>
+
+**提示詞:**
+
+```text
+Create a study design diagram of 【a case-control study】: a time arrow along the bottom pointing from right to left, showing that the study looks back in time.
+1. On the right, two groups: cases (people icons with a red disease mark) and controls (people icons without it).
+2. From each group, a backward arrow leads to the left side, where each group splits into exposed (dark icons) and unexposed (light icons).
+Write each label only once in the whole figure.
+Labels, each used once, no other text: 【Cases, Controls, Exposed, Unexposed, Past, Present】.
+
+Style: journal-style schematic diagram. Clean flat vector graphics on a white background. Modules are rounded rectangles or simple icons with their short names inside; light pastel panels group related layers. Only 3-4 muted colors, each with one fixed meaning. Thin, uniform arrows show the flow of data, energy, material or influence; dashed arrows for indirect or feedback links. Sans-serif English labels only, each label appears exactly once, spelled exactly as given. No 3D rendering, no shadows, no glow, no cyberpunk or tech-background decoration, no photorealism.
+```
+
+<a id="infographics-ui-53"></a>
+### 252. cGAS-STING 先天免疫路徑圖
+
+作者 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 4:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-53#infographics-ui-53)** · [原帖](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/signaling-pathway/cgas-sting-en.jpg)
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-53#infographics-ui-53"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-53.webp" width="480" alt="cGAS-STING 先天免疫路徑圖 – GPT Image 2.6"></a>
+
+**提示詞:**
+
+```text
+Create a signaling pathway schematic of 【cGAS–STING DNA sensing】 inside one cell, read from top to bottom. Draw each relationship exactly as listed and nothing more:
+1. 【Double-stranded DNA in the cytoplasm binds cGAS.】
+2. 【cGAS produces cGAMP, a small molecule.】
+3. 【cGAMP activates STING, which sits on an ER membrane.】
+4. 【STING recruits TBK1.】
+5. 【TBK1 phosphorylates IRF3 (small 'P' circle).】
+6. 【IRF3 moves into the nucleus at the bottom and turns on Type I IFN genes.】
+All arrows are solid activation arrows.
+Labels, each used once, no other text: 【DNA, cGAS, cGAMP, STING, TBK1, IRF3, Type I IFN】.
+
+Style: journal-style scientific schematic. Clean flat vector illustration on a white background, light pastel rounded panels to separate regions. Only 3-4 muted colors, each with one fixed meaning; red only for inhibition or emphasis. Thin, uniform line weight. Proteins as rounded colored capsules with their names inside; membranes as lipid bilayers; activation as solid arrows, inhibition as T-bar lines, indirect effects as dashed arrows. Sans-serif English labels only, each label appears exactly once, spelled exactly as given. No 3D rendering, no shadows, no glow, no decorative background, no photorealism.
+```
+
+<a id="infographics-ui-54"></a>
+### 253. 細胞自噬調控與囊泡演化路徑圖
+
+作者 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-54#infographics-ui-54)** · [原帖](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/signaling-pathway/autophagy-en.jpg)
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-54#infographics-ui-54"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-54.webp" width="480" alt="細胞自噬調控與囊泡演化路徑圖 – GPT Image 2.6"></a>
+
+**提示詞:**
+
+```text
+Create a schematic of 【autophagy】 in one cell. Top row: regulation. Bottom row: the vesicle stages from left to right. Draw each relationship exactly as listed and nothing more:
+1. 【mTORC1 inhibits ULK1 (red T-bar).】
+2. 【AMPK activates ULK1.】
+3. 【ULK1 activates Beclin-1, which starts a cup-shaped membrane.】
+4. 【The membrane, marked with LC3-II dots, closes around a damaged mitochondrion to form an autophagosome.】
+5. 【The autophagosome fuses with a lysosome to form an autolysosome, where the contents are broken down.】
+Labels, each used once, no other text: 【mTORC1, AMPK, ULK1, Beclin-1, LC3-II, Autophagosome, Lysosome, Autolysosome】.
+
+Style: journal-style scientific schematic. Clean flat vector illustration on a white background, light pastel rounded panels to separate regions. Only 3-4 muted colors, each with one fixed meaning; red only for inhibition or emphasis. Thin, uniform line weight. Proteins as rounded colored capsules with their names inside; membranes as lipid bilayers; activation as solid arrows, inhibition as T-bar lines, indirect effects as dashed arrows. Sans-serif English labels only, each label appears exactly once, spelled exactly as given. No 3D rendering, no shadows, no glow, no decorative background, no photorealism.
+```
+
+<a id="infographics-ui-55"></a>
+### 254. ADDIE 教學設計五階段循環模型
+
+作者 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-55#infographics-ui-55)** · [原帖](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/social-science/addie-model-en.jpg)
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-55#infographics-ui-55"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-55.webp" width="480" alt="ADDIE 教學設計五階段循環模型 – GPT Image 2.6"></a>
+
+**提示詞:**
+
+```text
+Create a model diagram of 【the ADDIE instructional design model】 as a clean circle of boxes, each box with one icon. Draw each relationship exactly as listed and nothing more:
+1. 【Four phase boxes sit clockwise on a circle: analysis at the top (a magnifier), design at the right (a pencil and a blueprint), development at the bottom (a laptop and a toolbox), implementation at the left (a classroom).】
+2. 【Clockwise arrows: analysis → design → development → implementation → analysis.】
+3. 【Evaluation (a checklist) sits in the center and is joined to each of the four phases by a two-way dashed arrow.】
+There are no T-bars in this figure. Do not write the numbered sentences in the figure. Write each label only once in the whole figure.
+Labels, each used once, no other text: 【Analysis, Design, Development, Implementation, Evaluation】.
+
+Style: journal-style schematic diagram. Clean flat vector graphics on a white background. Modules are rounded rectangles or simple icons with their short names inside; light pastel panels group related layers. Only 3-4 muted colors, each with one fixed meaning. Thin, uniform arrows show the flow of data, energy, material or influence; dashed arrows for indirect or feedback links. Sans-serif English labels only, each label appears exactly once, spelled exactly as given. No 3D rendering, no shadows, no glow, no cyberpunk or tech-background decoration, no photorealism.
+```
+
+<a id="infographics-ui-56"></a>
+### 255. AI 賦能教育三層架構示意圖
+
+作者 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-56#infographics-ui-56)** · [原帖](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/social-science/ai-enabled-education-framework-en.jpg)
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-56#infographics-ui-56"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-56.webp" width="480" alt="AI 賦能教育三層架構示意圖 – GPT Image 2.6"></a>
+
+**提示詞:**
+
+```text
+Create a layered framework diagram of 【AI-enabled education】, with icons and short labels only:
+1. Bottom layer: 【learning data (a database fed by assignment, quiz and click icons)】.
+2. Middle layer, four boxes side by side: 【learner modeling (a person with a gauge icon), adaptive recommendation (a path splitting toward a star), automated feedback (a comment bubble with a check mark), AI tutor (a chat bubble with a robot)】.
+3. Top layer: 【students and teachers (two people icons)】.
+4. A tall bar along the right side spanning all three layers: 【ethics and privacy (a shield with a lock)】.
+Arrows: learning data → middle layer → students and teachers. A dashed arrow runs down the left side from students and teachers back to learning data, showing that new interactions become new data.
+Write each label only once in the whole figure.
+Labels, each used once, no other text: 【Learning data, Learner modeling, Adaptive recommendation, Automated feedback, AI tutor, Students and teachers, Ethics and privacy】.
+
+Style: journal-style schematic diagram. Clean flat vector graphics on a white background. Modules are rounded rectangles or simple icons with their short names inside; light pastel panels group related layers. Only 3-4 muted colors, each with one fixed meaning. Thin, uniform arrows show the flow of data, energy, material or influence; dashed arrows for indirect or feedback links. Sans-serif English labels only, each label appears exactly once, spelled exactly as given. No 3D rendering, no shadows, no glow, no cyberpunk or tech-background decoration, no photorealism.
 ```
 
 [← 回到 README](../README_zh-TW.md)

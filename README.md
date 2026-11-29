@@ -3,7 +3,7 @@
 <a href="https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.6-prompts"><img src="assets/banner.jpg" alt="Awesome GPT Image 2.6 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-319_cases-111111)](README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-364_cases-111111)](README.md#menu)
 [![Try GPT Image 2.6 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.6-on_APIKO-4F46E5)](https://apiko.app/models/gpt-image-2.6-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=model_try)
 [![GPT Image 2.6 API docs](https://img.shields.io/badge/GPT_Image_2.6-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2.6-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=docs)
 
@@ -11,6 +11,7 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](README_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](README_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](README_ko.md)
+[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](README_ja.md)
 
 </div>
 
@@ -19,7 +20,7 @@
 <a id="introduction"></a>
 ## 🌟 Introduction
 
-**GPT Image 2.6 prompts: 319 copy-ready examples with their results, from looping GIFs and sticker packs to markup edits, posters and product shots.**
+**GPT Image 2.6 prompts: 364 copy-ready examples with their results, from looping GIFs and sticker packs to markup edits, posters and product shots.**
 
 GPT Image 2.6 prompts with the image or GIF each one produced: copy one, or send it to the playground and change the details. The GIF results loop right here on GitHub.
 
@@ -85,12 +86,12 @@ Four structures that recur in the prompts on this page.
 
 - [⭐ Featured](#featured) (6)
 - [🔁 GIF animation](prompts/gif-animation.md) (38) — Short loops described as one motion that returns to its starting pose, with the camera held still.
-- [🧩 Characters and stickers](prompts/characters-stickers.md) (12) — Sticker sets, sprite frames and character sheets that keep one character the same in every cell.
-- [✏️ Image editing and markup](prompts/image-editing.md) (14) — Prompts that change one part of an uploaded image, often marked with a circle, and leave the rest alone.
-- [🔤 Posters and typography](prompts/posters-typography.md) (31) — Posters, cards, billboards and logos where the wording has to come out exactly.
-- [📷 Portraits and photography](prompts/portrait-photography.md) (34) — People written like a photo brief: lens, light, framing and skin or fabric texture.
-- [🎨 Illustration and 3D](prompts/illustration-3d.md) (57) — Picture books, manga panels, paper-cut scenes, clay busts and material studies.
-- [📊 Infographics and UI](prompts/infographics-ui.md) (24) — Diagrams, timelines, recipe cards, slides and app screens with their labels spelled out.
+- [🧩 Characters and stickers](prompts/characters-stickers.md) (15) — Sticker sets, sprite frames and character sheets that keep one character the same in every cell.
+- [✏️ Image editing and markup](prompts/image-editing.md) (15) — Prompts that change one part of an uploaded image, often marked with a circle, and leave the rest alone.
+- [🔤 Posters and typography](prompts/posters-typography.md) (37) — Posters, cards, billboards and logos where the wording has to come out exactly.
+- [📷 Portraits and photography](prompts/portrait-photography.md) (40) — People written like a photo brief: lens, light, framing and skin or fabric texture.
+- [🎨 Illustration and 3D](prompts/illustration-3d.md) (62) — Picture books, manga panels, paper-cut scenes, clay busts and material studies.
+- [📊 Infographics and UI](prompts/infographics-ui.md) (48) — Diagrams, timelines, recipe cards, slides and app screens with their labels spelled out.
 - [🍱 Products and food](prompts/product-food.md) (52) — Bottles, packaging and dishes lit like a commercial shoot.
 - [🏙️ Places and landscapes](prompts/scenes-places.md) (57) — Interiors, buildings, streets and landscapes, each tied to one light and one lens.
 - [❓ FAQ](#faq)
@@ -178,12 +179,12 @@ Create an animated GIF of a robot dancing to Afrobeats on a busy Lagos street. M
 ```
 
 - **[🔁 All 38 GIF animation cases](prompts/gif-animation.md)**
-- **[🧩 All 12 Characters and stickers cases](prompts/characters-stickers.md)**
-- **[✏️ All 14 Image editing and markup cases](prompts/image-editing.md)**
-- **[🔤 All 31 Posters and typography cases](prompts/posters-typography.md)**
-- **[📷 All 34 Portraits and photography cases](prompts/portrait-photography.md)**
-- **[🎨 All 57 Illustration and 3D cases](prompts/illustration-3d.md)**
-- **[📊 All 24 Infographics and UI cases](prompts/infographics-ui.md)**
+- **[🧩 All 15 Characters and stickers cases](prompts/characters-stickers.md)**
+- **[✏️ All 15 Image editing and markup cases](prompts/image-editing.md)**
+- **[🔤 All 37 Posters and typography cases](prompts/posters-typography.md)**
+- **[📷 All 40 Portraits and photography cases](prompts/portrait-photography.md)**
+- **[🎨 All 62 Illustration and 3D cases](prompts/illustration-3d.md)**
+- **[📊 All 48 Infographics and UI cases](prompts/infographics-ui.md)**
 - **[🍱 All 52 Products and food cases](prompts/product-food.md)**
 - **[🏙️ All 57 Places and landscapes cases](prompts/scenes-places.md)**
 

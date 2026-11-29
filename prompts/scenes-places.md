@@ -3,7 +3,7 @@
 <a href="https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.6-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.6 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-319_cases-111111)](../README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-364_cases-111111)](../README.md#menu)
 [![Try GPT Image 2.6 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.6-on_APIKO-4F46E5)](https://apiko.app/models/gpt-image-2.6-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=model_try)
 [![GPT Image 2.6 API docs](https://img.shields.io/badge/GPT_Image_2.6-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2.6-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=docs)
 
@@ -11,6 +11,7 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](scenes-places_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](scenes-places_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](scenes-places_ko.md)
+[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](scenes-places_ja.md)
 
 </div>
 
@@ -79,7 +80,7 @@
 - [Alpine lake reflection in moody low-key light](#scenes-places-57)
 
 <a id="scenes-places-01"></a>
-### 263. Landmark street shot with an old-Japan mood
+### 308. Landmark street shot with an old-Japan mood
 
 by [@Naiknelofar788](https://x.com/Naiknelofar788) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-01#scenes-places-01)** · [Original post](https://x.com/Naiknelofar788/status/2118968665769197976)
 
@@ -106,7 +107,7 @@ Vertical 4:5 composition. No artificial HDR, no exaggerated colours, no cartoon 
 ```
 
 <a id="scenes-places-02"></a>
-### 264. Brutalist atrium in fog with rim light
+### 309. Brutalist atrium in fog with rim light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-02#scenes-places-02)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-197)
 
@@ -119,7 +120,7 @@ brutalist atrium, volumetric fog with rim light, isometric 3D render look, 3:4 c
 ```
 
 <a id="scenes-places-03"></a>
-### 265. Japandi living room in soft window light
+### 310. Japandi living room in soft window light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-03#scenes-places-03)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-198)
 
@@ -132,7 +133,7 @@ japandi living room, soft window light, top-down flat lay, 4:5 composition, high
 ```
 
 <a id="scenes-places-04"></a>
-### 266. Rain-soaked city street under a hard key light
+### 311. Rain-soaked city street under a hard key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-04#scenes-places-04)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-199)
 
@@ -145,7 +146,7 @@ rain-soaked city street, hard directional key light with subtle fill, top-down f
 ```
 
 <a id="scenes-places-05"></a>
-### 267. Desert pavilion in golden-hour backlight
+### 312. Desert pavilion in golden-hour backlight
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-05#scenes-places-05)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-200)
 
@@ -158,7 +159,7 @@ desert pavilion, golden hour backlight, top-down flat lay, 16:9 composition, hig
 ```
 
 <a id="scenes-places-06"></a>
-### 268. Nordic cabin interior in moody low-key light
+### 313. Nordic cabin interior in moody low-key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-06#scenes-places-06)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-201)
 
@@ -171,7 +172,7 @@ nordic cabin interior, moody low-key lighting, film grain, analog color science,
 ```
 
 <a id="scenes-places-07"></a>
-### 269. Brutalist atrium in even studio light
+### 314. Brutalist atrium in even studio light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-07#scenes-places-07)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-202)
 
@@ -184,7 +185,7 @@ brutalist atrium, even diffused studio light, wide angle, architectural composit
 ```
 
 <a id="scenes-places-08"></a>
-### 270. Japandi living room in fog with rim light
+### 315. Japandi living room in fog with rim light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-08#scenes-places-08)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-203)
 
@@ -197,7 +198,7 @@ japandi living room, volumetric fog with rim light, 100mm macro, commercial prod
 ```
 
 <a id="scenes-places-09"></a>
-### 271. Rain-soaked city street in soft window light
+### 316. Rain-soaked city street in soft window light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-09#scenes-places-09)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-204)
 
@@ -210,7 +211,7 @@ rain-soaked city street, soft window light, 100mm macro, commercial product phot
 ```
 
 <a id="scenes-places-10"></a>
-### 272. Desert pavilion under a hard key light
+### 317. Desert pavilion under a hard key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-10#scenes-places-10)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-205)
 
@@ -223,7 +224,7 @@ desert pavilion, hard directional key light with subtle fill, 100mm macro, comme
 ```
 
 <a id="scenes-places-11"></a>
-### 273. Nordic cabin interior in golden-hour backlight
+### 318. Nordic cabin interior in golden-hour backlight
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-11#scenes-places-11)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-206)
 
@@ -236,7 +237,7 @@ nordic cabin interior, golden hour backlight, top-down flat lay, 16:9 compositio
 ```
 
 <a id="scenes-places-12"></a>
-### 274. Brutalist atrium in moody low-key light
+### 319. Brutalist atrium in moody low-key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-12#scenes-places-12)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-207)
 
@@ -249,7 +250,7 @@ brutalist atrium, moody low-key lighting, 85mm lens, shallow depth of field, 4:3
 ```
 
 <a id="scenes-places-13"></a>
-### 275. Japandi living room in even studio light
+### 320. Japandi living room in even studio light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-13#scenes-places-13)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-208)
 
@@ -262,7 +263,7 @@ japandi living room, even diffused studio light, film grain, analog color scienc
 ```
 
 <a id="scenes-places-14"></a>
-### 276. Rain-soaked city street in fog with rim light
+### 321. Rain-soaked city street in fog with rim light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-14#scenes-places-14)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-209)
 
@@ -275,7 +276,7 @@ rain-soaked city street, volumetric fog with rim light, film grain, analog color
 ```
 
 <a id="scenes-places-15"></a>
-### 277. Desert pavilion in soft window light
+### 322. Desert pavilion in soft window light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-15#scenes-places-15)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-210)
 
@@ -288,7 +289,7 @@ desert pavilion, soft window light, film grain, analog color science, 4:5 compos
 ```
 
 <a id="scenes-places-16"></a>
-### 278. Nordic cabin interior under a hard key light
+### 323. Nordic cabin interior under a hard key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-16#scenes-places-16)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-211)
 
@@ -301,7 +302,7 @@ nordic cabin interior, hard directional key light with subtle fill, 100mm macro,
 ```
 
 <a id="scenes-places-17"></a>
-### 279. Brutalist atrium in golden-hour backlight
+### 324. Brutalist atrium in golden-hour backlight
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-17#scenes-places-17)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-212)
 
@@ -314,7 +315,7 @@ brutalist atrium, golden hour backlight, isometric 3D render look, 16:9 composit
 ```
 
 <a id="scenes-places-18"></a>
-### 280. Japandi living room in moody low-key light
+### 325. Japandi living room in moody low-key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-18#scenes-places-18)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-213)
 
@@ -327,7 +328,7 @@ japandi living room, moody low-key lighting, top-down flat lay, 4:3 composition,
 ```
 
 <a id="scenes-places-19"></a>
-### 281. Rain-soaked city street in even studio light
+### 326. Rain-soaked city street in even studio light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-19#scenes-places-19)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-214)
 
@@ -340,7 +341,7 @@ rain-soaked city street, even diffused studio light, top-down flat lay, 1:1 comp
 ```
 
 <a id="scenes-places-20"></a>
-### 282. Desert pavilion in fog with rim light
+### 327. Desert pavilion in fog with rim light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-20#scenes-places-20)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-215)
 
@@ -353,7 +354,7 @@ desert pavilion, volumetric fog with rim light, top-down flat lay, 3:4 compositi
 ```
 
 <a id="scenes-places-21"></a>
-### 283. Nordic cabin interior in soft window light
+### 328. Nordic cabin interior in soft window light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-21#scenes-places-21)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-216)
 
@@ -366,7 +367,7 @@ nordic cabin interior, soft window light, film grain, analog color science, 4:5 
 ```
 
 <a id="scenes-places-22"></a>
-### 284. Brutalist atrium under a hard key light
+### 329. Brutalist atrium under a hard key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-22#scenes-places-22)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-217)
 
@@ -379,7 +380,7 @@ brutalist atrium, hard directional key light with subtle fill, wide angle, archi
 ```
 
 <a id="scenes-places-23"></a>
-### 285. Japandi living room in golden-hour backlight
+### 330. Japandi living room in golden-hour backlight
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-23#scenes-places-23)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-218)
 
@@ -392,7 +393,7 @@ japandi living room, golden hour backlight, 100mm macro, commercial product phot
 ```
 
 <a id="scenes-places-24"></a>
-### 286. Rain-soaked city street in moody low-key light
+### 331. Rain-soaked city street in moody low-key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-24#scenes-places-24)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-219)
 
@@ -405,7 +406,7 @@ rain-soaked city street, moody low-key lighting, 100mm macro, commercial product
 ```
 
 <a id="scenes-places-25"></a>
-### 287. Desert pavilion in even studio light
+### 332. Desert pavilion in even studio light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-25#scenes-places-25)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-220)
 
@@ -418,7 +419,7 @@ desert pavilion, even diffused studio light, 100mm macro, commercial product pho
 ```
 
 <a id="scenes-places-26"></a>
-### 288. Nordic cabin interior in fog with rim light
+### 333. Nordic cabin interior in fog with rim light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-26#scenes-places-26)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-221)
 
@@ -431,7 +432,7 @@ nordic cabin interior, volumetric fog with rim light, top-down flat lay, 3:4 com
 ```
 
 <a id="scenes-places-27"></a>
-### 289. Brutalist atrium in soft window light
+### 334. Brutalist atrium in soft window light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-27#scenes-places-27)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-222)
 
@@ -444,7 +445,7 @@ brutalist atrium, soft window light, 85mm lens, shallow depth of field, 4:5 comp
 ```
 
 <a id="scenes-places-28"></a>
-### 290. Japandi living room under a hard key light
+### 335. Japandi living room under a hard key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-28#scenes-places-28)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-223)
 
@@ -457,7 +458,7 @@ japandi living room, hard directional key light with subtle fill, film grain, an
 ```
 
 <a id="scenes-places-29"></a>
-### 291. Rain-soaked city street in golden-hour backlight
+### 336. Rain-soaked city street in golden-hour backlight
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-29#scenes-places-29)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-224)
 
@@ -470,7 +471,7 @@ rain-soaked city street, golden hour backlight, film grain, analog color science
 ```
 
 <a id="scenes-places-30"></a>
-### 292. Misty pine forest in soft window light
+### 337. Misty pine forest in soft window light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-30#scenes-places-30)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-225)
 
@@ -483,7 +484,7 @@ misty pine forest, soft window light, film grain, analog color science, 3:4 comp
 ```
 
 <a id="scenes-places-31"></a>
-### 293. Volcanic coastline at dusk under a hard key light
+### 338. Volcanic coastline at dusk under a hard key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-31#scenes-places-31)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-226)
 
@@ -496,7 +497,7 @@ volcanic coastline at dusk, hard directional key light with subtle fill, isometr
 ```
 
 <a id="scenes-places-32"></a>
-### 294. Alpine lake reflection in golden-hour backlight
+### 339. Alpine lake reflection in golden-hour backlight
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-32#scenes-places-32)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-227)
 
@@ -509,7 +510,7 @@ alpine lake reflection, golden hour backlight, wide angle, architectural composi
 ```
 
 <a id="scenes-places-33"></a>
-### 295. Sand dune ridges in moody low-key light
+### 340. Sand dune ridges in moody low-key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-33#scenes-places-33)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-228)
 
@@ -522,7 +523,7 @@ sand dune ridges, moody low-key lighting, isometric 3D render look, 16:9 composi
 ```
 
 <a id="scenes-places-34"></a>
-### 296. Autumn birch grove in even studio light
+### 341. Autumn birch grove in even studio light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-34#scenes-places-34)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-229)
 
@@ -535,7 +536,7 @@ autumn birch grove, even diffused studio light, wide angle, architectural compos
 ```
 
 <a id="scenes-places-35"></a>
-### 297. Misty pine forest in fog with rim light
+### 342. Misty pine forest in fog with rim light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-35#scenes-places-35)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-230)
 
@@ -548,7 +549,7 @@ misty pine forest, volumetric fog with rim light, top-down flat lay, 1:1 composi
 ```
 
 <a id="scenes-places-36"></a>
-### 298. Volcanic coastline at dusk in soft window light
+### 343. Volcanic coastline at dusk in soft window light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-36#scenes-places-36)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-231)
 
@@ -561,7 +562,7 @@ volcanic coastline at dusk, soft window light, wide angle, architectural composi
 ```
 
 <a id="scenes-places-37"></a>
-### 299. Alpine lake reflection under a hard key light
+### 344. Alpine lake reflection under a hard key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-37#scenes-places-37)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-232)
 
@@ -574,7 +575,7 @@ alpine lake reflection, hard directional key light with subtle fill, 85mm lens, 
 ```
 
 <a id="scenes-places-38"></a>
-### 300. Sand dune ridges in golden-hour backlight
+### 345. Sand dune ridges in golden-hour backlight
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-38#scenes-places-38)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-233)
 
@@ -587,7 +588,7 @@ sand dune ridges, golden hour backlight, wide angle, architectural composition, 
 ```
 
 <a id="scenes-places-39"></a>
-### 301. Autumn birch grove in moody low-key light
+### 346. Autumn birch grove in moody low-key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-39#scenes-places-39)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-234)
 
@@ -600,7 +601,7 @@ autumn birch grove, moody low-key lighting, 85mm lens, shallow depth of field, 1
 ```
 
 <a id="scenes-places-40"></a>
-### 302. Misty pine forest in even studio light
+### 347. Misty pine forest in even studio light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-40#scenes-places-40)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-235)
 
@@ -613,7 +614,7 @@ misty pine forest, even diffused studio light, 100mm macro, commercial product p
 ```
 
 <a id="scenes-places-41"></a>
-### 303. Volcanic coastline at dusk in fog with rim light
+### 348. Volcanic coastline at dusk in fog with rim light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-41#scenes-places-41)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-236)
 
@@ -626,7 +627,7 @@ volcanic coastline at dusk, volumetric fog with rim light, 85mm lens, shallow de
 ```
 
 <a id="scenes-places-42"></a>
-### 304. Alpine lake reflection in soft window light
+### 349. Alpine lake reflection in soft window light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-42#scenes-places-42)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-237)
 
@@ -639,7 +640,7 @@ alpine lake reflection, soft window light, isometric 3D render look, 3:4 composi
 ```
 
 <a id="scenes-places-43"></a>
-### 305. Sand dune ridges under a hard key light
+### 350. Sand dune ridges under a hard key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-43#scenes-places-43)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-238)
 
@@ -652,7 +653,7 @@ sand dune ridges, hard directional key light with subtle fill, 85mm lens, shallo
 ```
 
 <a id="scenes-places-44"></a>
-### 306. Autumn birch grove in golden-hour backlight
+### 351. Autumn birch grove in golden-hour backlight
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-44#scenes-places-44)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-239)
 
@@ -665,7 +666,7 @@ autumn birch grove, golden hour backlight, isometric 3D render look, 2:3 composi
 ```
 
 <a id="scenes-places-45"></a>
-### 307. Misty pine forest in moody low-key light
+### 352. Misty pine forest in moody low-key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-45#scenes-places-45)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-240)
 
@@ -678,7 +679,7 @@ misty pine forest, moody low-key lighting, film grain, analog color science, 16:
 ```
 
 <a id="scenes-places-46"></a>
-### 308. Volcanic coastline at dusk in even studio light
+### 353. Volcanic coastline at dusk in even studio light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-46#scenes-places-46)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-241)
 
@@ -691,7 +692,7 @@ volcanic coastline at dusk, even diffused studio light, isometric 3D render look
 ```
 
 <a id="scenes-places-47"></a>
-### 309. Alpine lake reflection in fog with rim light
+### 354. Alpine lake reflection in fog with rim light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-47#scenes-places-47)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-242)
 
@@ -704,7 +705,7 @@ alpine lake reflection, volumetric fog with rim light, wide angle, architectural
 ```
 
 <a id="scenes-places-48"></a>
-### 310. Sand dune ridges in soft window light
+### 355. Sand dune ridges in soft window light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-48#scenes-places-48)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-243)
 
@@ -717,7 +718,7 @@ sand dune ridges, soft window light, isometric 3D render look, 3:4 composition, 
 ```
 
 <a id="scenes-places-49"></a>
-### 311. Autumn birch grove under a hard key light
+### 356. Autumn birch grove under a hard key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-49#scenes-places-49)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-244)
 
@@ -730,7 +731,7 @@ autumn birch grove, hard directional key light with subtle fill, wide angle, arc
 ```
 
 <a id="scenes-places-50"></a>
-### 312. Misty pine forest in golden-hour backlight
+### 357. Misty pine forest in golden-hour backlight
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-50#scenes-places-50)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-245)
 
@@ -743,7 +744,7 @@ misty pine forest, golden hour backlight, top-down flat lay, 2:3 composition, hi
 ```
 
 <a id="scenes-places-51"></a>
-### 313. Volcanic coastline at dusk in moody low-key light
+### 358. Volcanic coastline at dusk in moody low-key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-51#scenes-places-51)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-246)
 
@@ -756,7 +757,7 @@ volcanic coastline at dusk, moody low-key lighting, wide angle, architectural co
 ```
 
 <a id="scenes-places-52"></a>
-### 314. Alpine lake reflection in even studio light
+### 359. Alpine lake reflection in even studio light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-52#scenes-places-52)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-247)
 
@@ -769,7 +770,7 @@ alpine lake reflection, even diffused studio light, 85mm lens, shallow depth of 
 ```
 
 <a id="scenes-places-53"></a>
-### 315. Sand dune ridges in fog with rim light
+### 360. Sand dune ridges in fog with rim light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-53#scenes-places-53)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-248)
 
@@ -782,7 +783,7 @@ sand dune ridges, volumetric fog with rim light, wide angle, architectural compo
 ```
 
 <a id="scenes-places-54"></a>
-### 316. Autumn birch grove in soft window light
+### 361. Autumn birch grove in soft window light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-54#scenes-places-54)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-249)
 
@@ -795,7 +796,7 @@ autumn birch grove, soft window light, 85mm lens, shallow depth of field, 3:4 co
 ```
 
 <a id="scenes-places-55"></a>
-### 317. Misty pine forest under a hard key light
+### 362. Misty pine forest under a hard key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-55#scenes-places-55)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-250)
 
@@ -808,7 +809,7 @@ misty pine forest, hard directional key light with subtle fill, 100mm macro, com
 ```
 
 <a id="scenes-places-56"></a>
-### 318. Volcanic coastline at dusk in golden-hour backlight
+### 363. Volcanic coastline at dusk in golden-hour backlight
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-56#scenes-places-56)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-251)
 
@@ -821,7 +822,7 @@ volcanic coastline at dusk, golden hour backlight, 85mm lens, shallow depth of f
 ```
 
 <a id="scenes-places-57"></a>
-### 319. Alpine lake reflection in moody low-key light
+### 364. Alpine lake reflection in moody low-key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-57#scenes-places-57)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-252)
 

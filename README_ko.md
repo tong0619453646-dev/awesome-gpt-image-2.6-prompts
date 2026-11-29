@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.6-prompts"><img src="assets/banner.jpg" alt="Awesome GPT Image 2.6 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-319_cases-111111)](README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-364_cases-111111)](README_ko.md#menu)
 [![Try GPT Image 2.6 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.6-on_APIKO-4F46E5)](https://apiko.app/ko/models/gpt-image-2.6-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=model_try)
 [![GPT Image 2.6 API docs](https://img.shields.io/badge/GPT_Image_2.6-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2.6-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=docs)
 
@@ -11,6 +11,7 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](README_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](README_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-Current-111111)](README_ko.md)
+[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](README_ja.md)
 
 </div>
 
@@ -19,7 +20,7 @@
 <a id="introduction"></a>
 ## 🌟 소개
 
-**GPT Image 2.6 프롬프트 319개: 루프 GIF, 스티커 세트, 마크업 편집, 포스터, 제품 사진까지 결과와 함께 바로 복사해 쓸 수 있는 예시.**
+**GPT Image 2.6 프롬프트 364개: 루프 GIF, 스티커 세트, 마크업 편집, 포스터, 제품 사진까지 결과와 함께 바로 복사해 쓸 수 있는 예시.**
 
 GPT Image 2.6 프롬프트마다 실제로 나온 이미지나 GIF를 붙였습니다. 그대로 복사하거나 플레이그라운드로 보내 세부만 바꿔 보세요. GIF 결과물은 GitHub에서 바로 반복 재생됩니다.
 
@@ -85,12 +86,12 @@ done
 
 - [⭐ 추천](#featured) (6)
 - [🔁 GIF 애니메이션](prompts/gif-animation_ko.md) (38) — 동작 하나를 적고 시작 자세로 돌아오게 하며, 카메라는 고정한 짧은 루프입니다.
-- [🧩 캐릭터와 스티커](prompts/characters-stickers_ko.md) (12) — 모든 칸에서 같은 캐릭터를 유지하는 스티커 세트, 동작 프레임, 캐릭터 시트.
-- [✏️ 이미지 편집과 마크업](prompts/image-editing_ko.md) (14) — 업로드한 이미지에서 한 곳만 바꾸고 나머지는 그대로 두는 프롬프트로, 흔히 원으로 위치를 표시합니다.
-- [🔤 포스터와 타이포그래피](prompts/posters-typography_ko.md) (31) — 문구가 정확히 들어가야 하는 포스터, 카드, 빌보드, 로고.
-- [📷 인물과 사진](prompts/portrait-photography_ko.md) (34) — 렌즈, 빛, 구도, 피부나 옷감 질감을 촬영 지시서처럼 적은 인물 사진.
-- [🎨 일러스트와 3D](prompts/illustration-3d_ko.md) (57) — 그림책, 만화 컷, 종이 공예 장면, 클레이 흉상, 재질 연구.
-- [📊 인포그래픽과 UI](prompts/infographics-ui_ko.md) (24) — 라벨까지 정해 둔 도해, 타임라인, 레시피 카드, 슬라이드, 앱 화면.
+- [🧩 캐릭터와 스티커](prompts/characters-stickers_ko.md) (15) — 모든 칸에서 같은 캐릭터를 유지하는 스티커 세트, 동작 프레임, 캐릭터 시트.
+- [✏️ 이미지 편집과 마크업](prompts/image-editing_ko.md) (15) — 업로드한 이미지에서 한 곳만 바꾸고 나머지는 그대로 두는 프롬프트로, 흔히 원으로 위치를 표시합니다.
+- [🔤 포스터와 타이포그래피](prompts/posters-typography_ko.md) (37) — 문구가 정확히 들어가야 하는 포스터, 카드, 빌보드, 로고.
+- [📷 인물과 사진](prompts/portrait-photography_ko.md) (40) — 렌즈, 빛, 구도, 피부나 옷감 질감을 촬영 지시서처럼 적은 인물 사진.
+- [🎨 일러스트와 3D](prompts/illustration-3d_ko.md) (62) — 그림책, 만화 컷, 종이 공예 장면, 클레이 흉상, 재질 연구.
+- [📊 인포그래픽과 UI](prompts/infographics-ui_ko.md) (48) — 라벨까지 정해 둔 도해, 타임라인, 레시피 카드, 슬라이드, 앱 화면.
 - [🍱 제품과 음식](prompts/product-food_ko.md) (52) — 상업 촬영처럼 조명한 병, 패키지, 음식.
 - [🏙️ 공간과 풍경](prompts/scenes-places_ko.md) (57) — 실내, 건축, 거리, 자연 풍경을 빛 하나와 렌즈 하나로 묶었습니다.
 - [❓ 자주 묻는 질문](#faq)
@@ -178,12 +179,12 @@ Create an animated GIF of a robot dancing to Afrobeats on a busy Lagos street. M
 ```
 
 - **[🔁 GIF 애니메이션 전체 38개 보기](prompts/gif-animation_ko.md)**
-- **[🧩 캐릭터와 스티커 전체 12개 보기](prompts/characters-stickers_ko.md)**
-- **[✏️ 이미지 편집과 마크업 전체 14개 보기](prompts/image-editing_ko.md)**
-- **[🔤 포스터와 타이포그래피 전체 31개 보기](prompts/posters-typography_ko.md)**
-- **[📷 인물과 사진 전체 34개 보기](prompts/portrait-photography_ko.md)**
-- **[🎨 일러스트와 3D 전체 57개 보기](prompts/illustration-3d_ko.md)**
-- **[📊 인포그래픽과 UI 전체 24개 보기](prompts/infographics-ui_ko.md)**
+- **[🧩 캐릭터와 스티커 전체 15개 보기](prompts/characters-stickers_ko.md)**
+- **[✏️ 이미지 편집과 마크업 전체 15개 보기](prompts/image-editing_ko.md)**
+- **[🔤 포스터와 타이포그래피 전체 37개 보기](prompts/posters-typography_ko.md)**
+- **[📷 인물과 사진 전체 40개 보기](prompts/portrait-photography_ko.md)**
+- **[🎨 일러스트와 3D 전체 62개 보기](prompts/illustration-3d_ko.md)**
+- **[📊 인포그래픽과 UI 전체 48개 보기](prompts/infographics-ui_ko.md)**
 - **[🍱 제품과 음식 전체 52개 보기](prompts/product-food_ko.md)**
 - **[🏙️ 공간과 풍경 전체 57개 보기](prompts/scenes-places_ko.md)**
 

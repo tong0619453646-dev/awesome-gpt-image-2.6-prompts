@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.6-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.6 提示词" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-319_cases-111111)](../README_zh-CN.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-364_cases-111111)](../README_zh-CN.md#menu)
 [![Try GPT Image 2.6 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.6-on_APIKO-4F46E5)](https://apiko.app/zh/models/gpt-image-2.6-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=model_try)
 [![GPT Image 2.6 API docs](https://img.shields.io/badge/GPT_Image_2.6-API_docs-111111)](https://apiko.app/zh/docs/api-manual/image-series/gpt-image-2.6-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=docs)
 
@@ -11,12 +11,13 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Current-111111)](characters-stickers_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](characters-stickers_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](characters-stickers_ko.md)
+[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](characters-stickers_ja.md)
 
 </div>
 
 # 🧩 角色与表情包 · Awesome GPT Image 2.6 提示词
 
-[← 返回 README](../README_zh-CN.md) · 本页共 12 条。提示词保持原文，未翻译。
+[← 返回 README](../README_zh-CN.md) · 本页共 15 条。提示词保持原文，未翻译。
 
 > 表情包、动作帧和角色设定图，每一格都是同一个角色。
 
@@ -32,6 +33,9 @@
 - [一张图做 12 款动态表情](#characters-stickers-14)
 - [橘猫打工人 12 宫格表情包](#characters-stickers-15)
 - [火焰特效：关键帧扩成 12 帧](#characters-stickers-16)
+- [大眼圆框眼镜 3D 萌系人像](#characters-stickers-17)
+- [照片配六枚手绘剪纸贴纸记忆卡](#characters-stickers-18)
+- [上照下画：中世纪现代几何双拼海报](#characters-stickers-19)
 
 <a id="characters-stickers-01"></a>
 ### 39. 绘本森林小英雄：角色登场
@@ -458,6 +462,212 @@ Aim for around 16 frames and 2.5–3 seconds. Avoid flickering, sudden shape cha
 
 ```text
 根据提供的魔法、能量或粒子特效关键帧，制作4×3共12帧的特效序列图。保持帧间特效尺度、中心和风格一致，体现自然的起势、展开与消散，各格不重叠，背景便于后续抠图。输出是序列参考图。
+```
+
+<a id="characters-stickers-17"></a>
+### 51. 大眼圆框眼镜 3D 萌系人像
+
+作者 [@oggii_0](https://x.com/oggii_0) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=characters-stickers-17#characters-stickers-17)** · [原帖](https://x.com/oggii_0/status/2122186361193341356)
+
+<a href="https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=characters-stickers-17#characters-stickers-17"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/characters-stickers-17.webp" width="320" alt="大眼圆框眼镜 3D 萌系人像 – GPT Image 2.6"></a>
+
+**提示词:**
+
+```text
+Turn my photo into a cute 3D animated portrait. Preserve recognizable features and hairstyle. Add a big round head, huge googly eyes, tiny pupils, round glasses, a button nose and tiny “o” mouth. Slightly surprised expression. Oversized black turtleneck, soft matte 3D, sage-green background, chest-up, 3:4.
+```
+
+<a id="characters-stickers-18"></a>
+### 52. 照片配六枚手绘剪纸贴纸记忆卡
+
+作者 [@Just_sharon7](https://x.com/Just_sharon7) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=characters-stickers-18#characters-stickers-18)** · [原帖](https://x.com/Just_sharon7/status/2124824781715624023)
+
+<a href="https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=characters-stickers-18#characters-stickers-18"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/characters-stickers-18.webp" width="320" alt="照片配六枚手绘剪纸贴纸记忆卡 – GPT Image 2.6"></a>
+
+**提示词:**
+
+```text
+Based on the uploaded photograph, create a 3:4 vertical memory sticker card, featuring the original photograph in the upper section and six hand-drawn stickers extracted from the photograph in the lower section.
+
+1. Overall Layout
+
+Use warm off-white uncoated paper as the card's background, featuring a delicate, natural paper texture.
+
+Maintain approximately 4–5% continuous margins around all four sides.
+
+Divide the composition into two main sections:
+
+Upper 60%: Display the original uploaded photograph.
+Lower 40%: Arrange six individual hand-drawn stickers inspired by the photograph.
+
+The overall composition should feel clean, spacious, warm, and nostalgic, resembling a collectible scrapbook card or a beautifully curated travel journal.
+
+2. Upper Section — Original Photograph
+
+Preserve the uploaded photograph exactly as it appears, including all original subjects, people, objects, colors, textures, and fine details.
+
+Do not redraw, illustrate, stylize, or apply filters to the original photograph.
+Do not introduce paper grain or artificial textures inside the photograph.
+Maintain the photograph's original aspect ratio.
+Scale proportionally and center it within the upper section.
+Display the complete photograph without stretching, distortion, or cropping important subjects.
+Allow the warm off-white paper background to remain naturally visible around the photograph.
+Do not add decorative frames, adhesive tape, Polaroid borders, or other embellishments.
+
+Directly beneath the photograph, within a narrow strip of exposed paper, place three short English keywords automatically derived from the photograph's content.
+
+Separate the keywords using centered dots:
+
+WORD · WORD · WORD
+
+Use small, understated typography in a subtle, muted color. Display this keyword line only once.
+
+3. Lower Section — Six Hand-Drawn Stickers
+
+Carefully analyze the uploaded photograph and automatically identify exactly six visually distinctive elements that genuinely appear in the original image.
+
+These elements may include:
+
+Main subjects, people, or animals.
+Recognizable objects or accessories.
+Architectural features or building details.
+Plants, flowers, or trees.
+Environmental shapes or landscape features.
+Small but meaningful visual details.
+
+Transform each selected element into an individual hand-drawn collectible sticker.
+
+Sticker Composition:
+
+Create exactly six separate stickers.
+
+Make two or three stickers noticeably larger, while the remaining stickers are smaller.
+
+Arrange them loosely across two rows within the lower section, introducing subtle variations in position, scale, and orientation.
+
+Maintain comfortable spacing between stickers.
+
+Each sticker must remain completely visible, with no overlapping, touching, or connected outlines.
+
+Every sticker should feature:
+
+A thick, irregular warm off-white die-cut border.
+A subtle, flat paper-cut shadow.
+A slightly imperfect handmade silhouette.
+A distinct, recognizable visual connection to the original photograph.
+
+4. Sticker Illustration Style
+
+Reinterpret each selected photographic element using a cohesive combination of:
+
+Opaque gouache painting, handmade paper-cut illustration, and vintage stencil-print aesthetics.
+
+Preserve each element's recognizable silhouette, proportions, and characteristic colors while simplifying its visual details into expressive, flat color shapes.
+
+Artistic Characteristics:
+
+Muted, low-saturation colors with occasional small, vibrant accents.
+Broad, opaque color blocks rather than detailed realistic rendering.
+Slightly clumsy, charming handmade contours.
+Soft, chalky pigment edges.
+Subtle imperfections resembling hand-cut paper.
+Uniform, delicate paper grain across all six illustrations.
+Minimal internal details and simplified shapes.
+
+Subject Simplification:
+
+Plants become rounded, organic clusters.
+Buildings become simplified geometric color planes.
+People and animals become recognizable silhouettes without facial features.
+Small objects retain their essential shapes and defining colors.
+
+All six stickers must share the same illustration style, material texture, visual weight, and handmade character.
+
+5. Restrictions and Visual Consistency
+
+Preserve all existing text within the original photograph exactly as it appears.
+
+Remove or omit any text from the illustrated stickers.
+
+Do not introduce objects that are not visible in the uploaded photograph.
+
+Do not add extra stickers, titles, dates, descriptions, postage stamps, watermarks, signatures, or decorative graphics.
+
+Avoid:
+
+Photographic cutouts disguised as stickers.
+Transparent watercolor effects.
+Visible marker strokes or stripes.
+Intricate line drawings.
+Smooth digital gradients.
+Glossy 3D rendering.
+Excessively precise vector illustrations.
+Artificially perfect outlines.
+Overcrowded arrangements.
+
+6. Final Visual Direction
+
+The finished design should establish a clear visual relationship between two artistic interpretations of the same memory:
+
+Above: The authentic, untouched photograph capturing the original moment.
+
+Below: Six charming, tactile, handmade paper stickers celebrating the photograph's most recognizable details.
+
+The final composition should resemble a thoughtfully designed collectible memory card, combining authentic photography with nostalgic scrapbook illustration.
+
+Output Specifications: 3:4 vertical aspect ratio, high resolution, premium editorial composition, realistic paper materials, precise layout, cohesive muted color palette, crisp photographic details, and beautifully crafted hand-drawn stickers.
+```
+
+<a id="characters-stickers-19"></a>
+### 53. 上照下画：中世纪现代几何双拼海报
+
+作者 [@Just_sharon7](https://x.com/Just_sharon7) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=characters-stickers-19#characters-stickers-19)** · [原帖](https://x.com/Just_sharon7/status/2125520256022216961)
+
+<a href="https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=characters-stickers-19#characters-stickers-19"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/characters-stickers-19.webp" width="320" alt="上照下画：中世纪现代几何双拼海报 – GPT Image 2.6"></a>
+
+**提示词:**
+
+```text
+Create a sophisticated 3:4 vertical editorial poster using the uploaded photograph. Divide the composition horizontally into two approximately equal sections, connected by a clean, seamless horizontal boundary.
+
+UPPER HALF — ORIGINAL PHOTOGRAPH
+
+Use the uploaded photograph directly as the photographic layer, preserving its original composition, people or objects, colors, lighting, and visual atmosphere.
+
+Scale the photograph proportionally to fit within the upper section, ensuring the entire image remains visible without cropping or distortion. If the aspect ratios differ, fill the remaining space with warm ivory margins.
+
+LOWER HALF — RETRO GEOMETRIC ILLUSTRATION OF THE SAME SCENE
+
+Reinterpret the same photographic scene as a mid-century modernist editorial illustration.
+
+Preserve the most recognizable subjects, poses, perspectives, and spatial relationships, ensuring that the illustration is immediately identifiable as a stylized interpretation of the photograph above.
+
+Simplify visual forms using circular arcs, geometric sectors, translucent overlapping color blocks, and a few delicate compositional lines. Eliminate unnecessary background details and visual clutter.
+
+Use a warm ivory paper background, subtle vintage printing grain, and soft ink textures, evoking the sophisticated aesthetic of a vintage design magazine's special-edition cover.
+
+TITLE & COLOR SWATCHES
+
+Automatically generate a meaningful two-word English title inspired by the photograph's subject and atmosphere.
+
+Position the title in the upper-left corner of the illustration section using large, high-contrast serif typography, arranged across two lines, with one word per line.
+
+First line: Use a deep, dark color.
+Second line: Use the most distinctive accent color extracted from the original photograph.
+
+Reserve dedicated negative space for the typography and position the main illustrated subject slightly to the right of center.
+
+Extract five representative colors from the original photograph, including a dominant color, secondary color, accent color, dark tone, and light tone.
+
+Use this carefully curated palette throughout the lower illustration. Display the five colors as a neatly arranged vertical column of evenly spaced, small circular swatches in the lower-left corner of the illustration section.
+
+OVERALL AESTHETIC
+
+Mid-century modernism, vintage editorial design, geometric abstraction, sophisticated typography, harmonious color relationships, tactile paper textures, subtle printing imperfections, balanced negative space, and timeless artistic elegance.
+
+The only visible text should be the automatically generated two-word English title.
+
+Final output: One complete, cohesive 3:4 vertical artistic poster that celebrates the relationship between authentic photography, geometric illustration, typography, and color.
 ```
 
 [← 返回 README](../README_zh-CN.md)

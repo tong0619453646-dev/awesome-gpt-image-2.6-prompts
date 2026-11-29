@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.6-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.6 提示詞" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-319_cases-111111)](../README_zh-TW.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-364_cases-111111)](../README_zh-TW.md#menu)
 [![Try GPT Image 2.6 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.6-on_APIKO-4F46E5)](https://apiko.app/zh-tw/models/gpt-image-2.6-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=model_try)
 [![GPT Image 2.6 API docs](https://img.shields.io/badge/GPT_Image_2.6-API_docs-111111)](https://apiko.app/zh-tw/docs/api-manual/image-series/gpt-image-2.6-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=docs)
 
@@ -11,12 +11,13 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](illustration-3d_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-Current-111111)](illustration-3d_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](illustration-3d_ko.md)
+[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](illustration-3d_ja.md)
 
 </div>
 
 # 🎨 插畫與 3D · Awesome GPT Image 2.6 提示詞
 
-[← 回到 README](../README_zh-TW.md) · 本頁共 57 則。提示詞保持原文，未翻譯。
+[← 回到 README](../README_zh-TW.md) · 本頁共 62 則。提示詞保持原文，未翻譯。
 
 > 繪本、漫畫分格、紙雕場景、黏土胸像和材質習作。
 
@@ -77,9 +78,14 @@
 - [玻璃稜鏡靜物·黃金時刻逆光](#illustration-3d-57)
 - [黏土角色胸像·暗調氛圍光](#illustration-3d-58)
 - [液態金屬字·均勻棚拍光](#illustration-3d-59)
+- [雙拼海報：原圖與日式復古扁平插畫](#illustration-3d-60)
+- [參考圖轉日系雜誌風淡雅水彩手繪](#illustration-3d-61)
+- [19 世紀博物學手繪火龍果植物圖譜](#illustration-3d-63)
+- [逐格動畫風手作微縮城市模型與線描](#illustration-3d-64)
+- [實景照片無縫銜接手繪素描第二世界](#illustration-3d-65)
 
 <a id="illustration-3d-01"></a>
-### 130. 紙雕奪冠場景：三種複雜度比較
+### 146. 紙雕奪冠場景：三種複雜度比較
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#compare-complexity) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-01#illustration-3d-01)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#compare-complexity)
 
@@ -94,7 +100,7 @@ A premium handcrafted layered paper-cut illustration of a football team celebrat
 ```
 
 <a id="illustration-3d-02"></a>
-### 131. 四格漫畫：寵物獨自在家
+### 147. 四格漫畫：寵物獨自在家
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#turn-a-story-into-a-comic-strip) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-02#illustration-3d-02)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#turn-a-story-into-a-comic-strip)
 
@@ -113,7 +119,7 @@ Panel 4: The door opens. The pet is seated perfectly by the entrance, alert and 
 ```
 
 <a id="illustration-3d-04"></a>
-### 132. 動漫雨窗場景·黃金時刻逆光
+### 148. 動漫雨窗場景·黃金時刻逆光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-04#illustration-3d-04)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-113)
 
@@ -126,7 +132,7 @@ anime rainy window scene, golden hour backlight, 85mm lens, shallow depth of fie
 ```
 
 <a id="illustration-3d-05"></a>
-### 133. 水彩植物圖鑑·暗調氛圍光
+### 149. 水彩植物圖鑑·暗調氛圍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-05#illustration-3d-05)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-114)
 
@@ -139,7 +145,7 @@ watercolor botanical study, moody low-key lighting, isometric 3D render look, 4:
 ```
 
 <a id="illustration-3d-06"></a>
-### 134. 紙雕村莊風景·均勻棚拍光
+### 150. 紙雕村莊風景·均勻棚拍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-06#illustration-3d-06)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-115)
 
@@ -152,7 +158,7 @@ paper-cut village landscape, even diffused studio light, 100mm macro, commercial
 ```
 
 <a id="illustration-3d-07"></a>
-### 135. 水粉繪本跨頁·霧氣輪廓光
+### 151. 水粉繪本跨頁·霧氣輪廓光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-07#illustration-3d-07)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-116)
 
@@ -165,7 +171,7 @@ gouache children book spread, volumetric fog with rim light, isometric 3D render
 ```
 
 <a id="illustration-3d-08"></a>
-### 136. 復古漫畫分格·柔和窗光
+### 152. 復古漫畫分格·柔和窗光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-08#illustration-3d-08)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-117)
 
@@ -178,7 +184,7 @@ retro manga panel, soft window light, 100mm macro, commercial product photograph
 ```
 
 <a id="illustration-3d-09"></a>
-### 137. 動漫雨窗場景·硬調主光
+### 153. 動漫雨窗場景·硬調主光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-09#illustration-3d-09)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-118)
 
@@ -191,7 +197,7 @@ anime rainy window scene, hard directional key light with subtle fill, isometric
 ```
 
 <a id="illustration-3d-10"></a>
-### 138. 水彩植物圖鑑·黃金時刻逆光
+### 154. 水彩植物圖鑑·黃金時刻逆光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-10#illustration-3d-10)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-119)
 
@@ -204,7 +210,7 @@ watercolor botanical study, golden hour backlight, wide angle, architectural com
 ```
 
 <a id="illustration-3d-11"></a>
-### 139. 紙雕村莊風景·暗調氛圍光
+### 155. 紙雕村莊風景·暗調氛圍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-11#illustration-3d-11)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-120)
 
@@ -217,7 +223,7 @@ paper-cut village landscape, moody low-key lighting, film grain, analog color sc
 ```
 
 <a id="illustration-3d-12"></a>
-### 140. 水粉繪本跨頁·均勻棚拍光
+### 156. 水粉繪本跨頁·均勻棚拍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-12#illustration-3d-12)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-121)
 
@@ -230,7 +236,7 @@ gouache children book spread, even diffused studio light, wide angle, architectu
 ```
 
 <a id="illustration-3d-13"></a>
-### 141. 復古漫畫分格·霧氣輪廓光
+### 157. 復古漫畫分格·霧氣輪廓光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-13#illustration-3d-13)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-122)
 
@@ -243,7 +249,7 @@ retro manga panel, volumetric fog with rim light, film grain, analog color scien
 ```
 
 <a id="illustration-3d-14"></a>
-### 142. 動漫雨窗場景·柔和窗光
+### 158. 動漫雨窗場景·柔和窗光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-14#illustration-3d-14)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-123)
 
@@ -256,7 +262,7 @@ anime rainy window scene, soft window light, wide angle, architectural compositi
 ```
 
 <a id="illustration-3d-15"></a>
-### 143. 水彩植物圖鑑·硬調主光
+### 159. 水彩植物圖鑑·硬調主光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-15#illustration-3d-15)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-124)
 
@@ -269,7 +275,7 @@ watercolor botanical study, hard directional key light with subtle fill, 85mm le
 ```
 
 <a id="illustration-3d-16"></a>
-### 144. 紙雕村莊風景·黃金時刻逆光
+### 160. 紙雕村莊風景·黃金時刻逆光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-16#illustration-3d-16)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-125)
 
@@ -282,7 +288,7 @@ paper-cut village landscape, golden hour backlight, top-down flat lay, 3:4 compo
 ```
 
 <a id="illustration-3d-17"></a>
-### 145. 水粉繪本跨頁·暗調氛圍光
+### 161. 水粉繪本跨頁·暗調氛圍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-17#illustration-3d-17)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-126)
 
@@ -295,7 +301,7 @@ gouache children book spread, moody low-key lighting, 85mm lens, shallow depth o
 ```
 
 <a id="illustration-3d-18"></a>
-### 146. 復古漫畫分格·均勻棚拍光
+### 162. 復古漫畫分格·均勻棚拍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-18#illustration-3d-18)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-127)
 
@@ -308,7 +314,7 @@ retro manga panel, even diffused studio light, top-down flat lay, 2:3 compositio
 ```
 
 <a id="illustration-3d-19"></a>
-### 147. 動漫雨窗場景·霧氣輪廓光
+### 163. 動漫雨窗場景·霧氣輪廓光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-19#illustration-3d-19)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-128)
 
@@ -321,7 +327,7 @@ anime rainy window scene, volumetric fog with rim light, 85mm lens, shallow dept
 ```
 
 <a id="illustration-3d-20"></a>
-### 148. 水彩植物圖鑑·柔和窗光
+### 164. 水彩植物圖鑑·柔和窗光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-20#illustration-3d-20)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-129)
 
@@ -334,7 +340,7 @@ watercolor botanical study, soft window light, isometric 3D render look, 4:3 com
 ```
 
 <a id="illustration-3d-21"></a>
-### 149. 紙雕村莊風景·硬調主光
+### 165. 紙雕村莊風景·硬調主光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-21#illustration-3d-21)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-130)
 
@@ -347,7 +353,7 @@ paper-cut village landscape, hard directional key light with subtle fill, 100mm 
 ```
 
 <a id="illustration-3d-22"></a>
-### 150. 水粉繪本跨頁·黃金時刻逆光
+### 166. 水粉繪本跨頁·黃金時刻逆光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-22#illustration-3d-22)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-131)
 
@@ -360,7 +366,7 @@ gouache children book spread, golden hour backlight, isometric 3D render look, 3
 ```
 
 <a id="illustration-3d-24"></a>
-### 151. 動漫雨窗場景·均勻棚拍光
+### 167. 動漫雨窗場景·均勻棚拍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-24#illustration-3d-24)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-133)
 
@@ -373,7 +379,7 @@ anime rainy window scene, even diffused studio light, isometric 3D render look, 
 ```
 
 <a id="illustration-3d-25"></a>
-### 152. 水彩植物圖鑑·霧氣輪廓光
+### 168. 水彩植物圖鑑·霧氣輪廓光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-25#illustration-3d-25)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-134)
 
@@ -386,7 +392,7 @@ watercolor botanical study, volumetric fog with rim light, wide angle, architect
 ```
 
 <a id="illustration-3d-26"></a>
-### 153. 紙雕村莊風景·柔和窗光
+### 169. 紙雕村莊風景·柔和窗光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-26#illustration-3d-26)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-135)
 
@@ -399,7 +405,7 @@ paper-cut village landscape, soft window light, film grain, analog color science
 ```
 
 <a id="illustration-3d-27"></a>
-### 154. 水粉繪本跨頁·硬調主光
+### 170. 水粉繪本跨頁·硬調主光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-27#illustration-3d-27)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-136)
 
@@ -412,7 +418,7 @@ gouache children book spread, hard directional key light with subtle fill, wide 
 ```
 
 <a id="illustration-3d-28"></a>
-### 155. 復古漫畫分格·黃金時刻逆光
+### 171. 復古漫畫分格·黃金時刻逆光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-28#illustration-3d-28)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-137)
 
@@ -425,7 +431,7 @@ retro manga panel, golden hour backlight, film grain, analog color science, 3:4 
 ```
 
 <a id="illustration-3d-29"></a>
-### 156. 動漫雨窗場景·暗調氛圍光
+### 172. 動漫雨窗場景·暗調氛圍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-29#illustration-3d-29)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-138)
 
@@ -438,7 +444,7 @@ anime rainy window scene, moody low-key lighting, wide angle, architectural comp
 ```
 
 <a id="illustration-3d-30"></a>
-### 157. 水彩植物圖鑑·均勻棚拍光
+### 173. 水彩植物圖鑑·均勻棚拍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-30#illustration-3d-30)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-139)
 
@@ -451,7 +457,7 @@ watercolor botanical study, even diffused studio light, 85mm lens, shallow depth
 ```
 
 <a id="illustration-3d-31"></a>
-### 158. 紙雕村莊風景·霧氣輪廓光
+### 174. 紙雕村莊風景·霧氣輪廓光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-31#illustration-3d-31)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-140)
 
@@ -464,7 +470,7 @@ paper-cut village landscape, volumetric fog with rim light, top-down flat lay, 1
 ```
 
 <a id="illustration-3d-32"></a>
-### 159. 玻璃稜鏡靜物·硬調主光
+### 175. 玻璃稜鏡靜物·硬調主光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-32#illustration-3d-32)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-141)
 
@@ -477,7 +483,7 @@ glass prism still life, hard directional key light with subtle fill, isometric 3
 ```
 
 <a id="illustration-3d-33"></a>
-### 160. 黏土角色胸像·黃金時刻逆光
+### 176. 黏土角色胸像·黃金時刻逆光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-33#illustration-3d-33)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-142)
 
@@ -490,7 +496,7 @@ clay character bust, golden hour backlight, top-down flat lay, 4:5 composition, 
 ```
 
 <a id="illustration-3d-34"></a>
-### 161. 液態金屬字·暗調氛圍光
+### 177. 液態金屬字·暗調氛圍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-34#illustration-3d-34)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-143)
 
@@ -503,7 +509,7 @@ liquid chrome lettering, moody low-key lighting, top-down flat lay, 2:3 composit
 ```
 
 <a id="illustration-3d-35"></a>
-### 162. 布料垂墜習作·均勻棚拍光
+### 178. 布料垂墜習作·均勻棚拍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-35#illustration-3d-35)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-144)
 
@@ -516,7 +522,7 @@ fabric drape study, even diffused studio light, 85mm lens, shallow depth of fiel
 ```
 
 <a id="illustration-3d-36"></a>
-### 163. 礦石紋理特寫·霧氣輪廓光
+### 179. 礦石紋理特寫·霧氣輪廓光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-36#illustration-3d-36)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-145)
 
@@ -529,7 +535,7 @@ macro mineral texture, volumetric fog with rim light, film grain, analog color s
 ```
 
 <a id="illustration-3d-37"></a>
-### 164. 玻璃稜鏡靜物·柔和窗光
+### 180. 玻璃稜鏡靜物·柔和窗光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-37#illustration-3d-37)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-146)
 
@@ -542,7 +548,7 @@ glass prism still life, soft window light, wide angle, architectural composition
 ```
 
 <a id="illustration-3d-38"></a>
-### 165. 黏土角色胸像·硬調主光
+### 181. 黏土角色胸像·硬調主光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-38#illustration-3d-38)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-147)
 
@@ -555,7 +561,7 @@ clay character bust, hard directional key light with subtle fill, 100mm macro, c
 ```
 
 <a id="illustration-3d-39"></a>
-### 166. 液態金屬字·黃金時刻逆光
+### 182. 液態金屬字·黃金時刻逆光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-39#illustration-3d-39)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-148)
 
@@ -568,7 +574,7 @@ liquid chrome lettering, golden hour backlight, 100mm macro, commercial product 
 ```
 
 <a id="illustration-3d-40"></a>
-### 167. 布料垂墜習作·暗調氛圍光
+### 183. 布料垂墜習作·暗調氛圍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-40#illustration-3d-40)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-149)
 
@@ -581,7 +587,7 @@ fabric drape study, moody low-key lighting, isometric 3D render look, 2:3 compos
 ```
 
 <a id="illustration-3d-41"></a>
-### 168. 礦石紋理特寫·均勻棚拍光
+### 184. 礦石紋理特寫·均勻棚拍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-41#illustration-3d-41)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-150)
 
@@ -594,7 +600,7 @@ macro mineral texture, even diffused studio light, top-down flat lay, 16:9 compo
 ```
 
 <a id="illustration-3d-42"></a>
-### 169. 玻璃稜鏡靜物·霧氣輪廓光
+### 185. 玻璃稜鏡靜物·霧氣輪廓光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-42#illustration-3d-42)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-151)
 
@@ -607,7 +613,7 @@ glass prism still life, volumetric fog with rim light, 85mm lens, shallow depth 
 ```
 
 <a id="illustration-3d-43"></a>
-### 170. 黏土角色胸像·柔和窗光
+### 186. 黏土角色胸像·柔和窗光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-43#illustration-3d-43)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-152)
 
@@ -620,7 +626,7 @@ clay character bust, soft window light, film grain, analog color science, 1:1 co
 ```
 
 <a id="illustration-3d-44"></a>
-### 171. 液態金屬字·硬調主光
+### 187. 液態金屬字·硬調主光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-44#illustration-3d-44)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-153)
 
@@ -633,7 +639,7 @@ liquid chrome lettering, hard directional key light with subtle fill, film grain
 ```
 
 <a id="illustration-3d-45"></a>
-### 172. 布料垂墜習作·黃金時刻逆光
+### 188. 布料垂墜習作·黃金時刻逆光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-45#illustration-3d-45)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-154)
 
@@ -646,7 +652,7 @@ fabric drape study, golden hour backlight, wide angle, architectural composition
 ```
 
 <a id="illustration-3d-46"></a>
-### 173. 礦石紋理特寫·暗調氛圍光
+### 189. 礦石紋理特寫·暗調氛圍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-46#illustration-3d-46)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-155)
 
@@ -659,7 +665,7 @@ macro mineral texture, moody low-key lighting, 100mm macro, commercial product p
 ```
 
 <a id="illustration-3d-47"></a>
-### 174. 玻璃稜鏡靜物·均勻棚拍光
+### 190. 玻璃稜鏡靜物·均勻棚拍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-47#illustration-3d-47)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-156)
 
@@ -672,7 +678,7 @@ glass prism still life, even diffused studio light, isometric 3D render look, 16
 ```
 
 <a id="illustration-3d-48"></a>
-### 175. 黏土角色胸像·霧氣輪廓光
+### 191. 黏土角色胸像·霧氣輪廓光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-48#illustration-3d-48)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-157)
 
@@ -685,7 +691,7 @@ clay character bust, volumetric fog with rim light, top-down flat lay, 4:3 compo
 ```
 
 <a id="illustration-3d-49"></a>
-### 176. 液態金屬字·柔和窗光
+### 192. 液態金屬字·柔和窗光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-49#illustration-3d-49)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-158)
 
@@ -698,7 +704,7 @@ liquid chrome lettering, soft window light, top-down flat lay, 1:1 composition, 
 ```
 
 <a id="illustration-3d-50"></a>
-### 177. 布料垂墜習作·硬調主光
+### 193. 布料垂墜習作·硬調主光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-50#illustration-3d-50)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-159)
 
@@ -711,7 +717,7 @@ fabric drape study, hard directional key light with subtle fill, 85mm lens, shal
 ```
 
 <a id="illustration-3d-51"></a>
-### 178. 礦石紋理特寫·黃金時刻逆光
+### 194. 礦石紋理特寫·黃金時刻逆光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-51#illustration-3d-51)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-160)
 
@@ -724,7 +730,7 @@ macro mineral texture, golden hour backlight, film grain, analog color science, 
 ```
 
 <a id="illustration-3d-52"></a>
-### 179. 玻璃稜鏡靜物·暗調氛圍光
+### 195. 玻璃稜鏡靜物·暗調氛圍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-52#illustration-3d-52)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-161)
 
@@ -737,7 +743,7 @@ glass prism still life, moody low-key lighting, wide angle, architectural compos
 ```
 
 <a id="illustration-3d-53"></a>
-### 180. 黏土角色胸像·均勻棚拍光
+### 196. 黏土角色胸像·均勻棚拍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-53#illustration-3d-53)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-162)
 
@@ -750,7 +756,7 @@ clay character bust, even diffused studio light, 100mm macro, commercial product
 ```
 
 <a id="illustration-3d-54"></a>
-### 181. 液態金屬字·霧氣輪廓光
+### 197. 液態金屬字·霧氣輪廓光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-54#illustration-3d-54)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-163)
 
@@ -763,7 +769,7 @@ liquid chrome lettering, volumetric fog with rim light, 100mm macro, commercial 
 ```
 
 <a id="illustration-3d-55"></a>
-### 182. 布料垂墜習作·柔和窗光
+### 198. 布料垂墜習作·柔和窗光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-55#illustration-3d-55)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-164)
 
@@ -776,7 +782,7 @@ fabric drape study, soft window light, isometric 3D render look, 1:1 composition
 ```
 
 <a id="illustration-3d-56"></a>
-### 183. 礦石紋理特寫·硬調主光
+### 199. 礦石紋理特寫·硬調主光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-56#illustration-3d-56)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-165)
 
@@ -789,7 +795,7 @@ macro mineral texture, hard directional key light with subtle fill, top-down fla
 ```
 
 <a id="illustration-3d-57"></a>
-### 184. 玻璃稜鏡靜物·黃金時刻逆光
+### 200. 玻璃稜鏡靜物·黃金時刻逆光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-57#illustration-3d-57)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-166)
 
@@ -802,7 +808,7 @@ glass prism still life, golden hour backlight, 85mm lens, shallow depth of field
 ```
 
 <a id="illustration-3d-58"></a>
-### 185. 黏土角色胸像·暗調氛圍光
+### 201. 黏土角色胸像·暗調氛圍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-58#illustration-3d-58)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-167)
 
@@ -815,7 +821,7 @@ clay character bust, moody low-key lighting, film grain, analog color science, 2
 ```
 
 <a id="illustration-3d-59"></a>
-### 186. 液態金屬字·均勻棚拍光
+### 202. 液態金屬字·均勻棚拍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-59#illustration-3d-59)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-168)
 
@@ -825,6 +831,226 @@ clay character bust, moody low-key lighting, film grain, analog color science, 2
 
 ```text
 liquid chrome lettering, even diffused studio light, film grain, analog color science, 16:9 composition, highly detailed, professional quality
+```
+
+<a id="illustration-3d-60"></a>
+### 203. 雙拼海報：原圖與日式復古扁平插畫
+
+作者 [@Just_sharon7](https://x.com/Just_sharon7) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-60#illustration-3d-60)** · [原帖](https://x.com/Just_sharon7/status/2125896985832288732)
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-60#illustration-3d-60"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/illustration-3d-60.webp" width="320" alt="雙拼海報：原圖與日式復古扁平插畫 – GPT Image 2.6"></a>
+
+**提示詞:**
+
+```text
+Transform the uploaded photograph into a 3:4 vertical diptych poster, divided horizontally into two equal-height sections.
+
+Upper Half — Original Photography
+
+Preserve the original photograph faithfully, maintaining its authentic photographic quality, composition, colors, lighting, and subject details. Do not add any text.
+
+Lower Half — Japanese Retro Flat Illustration
+
+Reinterpret the same scene in a Japanese retro flat illustration style, featuring thick, rounded black outlines, a limited color palette, and solid, flat color fills.
+
+Behind the main subject, incorporate dense, sharply defined black-and-white screen-printed polka dots, with uniform size and consistent spacing.
+
+Independently generate a meaningful 2–4-word English headline and complementary supporting text inspired by the visual content and atmosphere of the photograph. Use ultra-thin typography and an asymmetrical editorial layout. Avoid repetitive or predefined design templates.
+
+The illustration, typography, and graphic symbols should collectively occupy approximately 70% of the lower section, leaving the remaining space as generous, intentional negative space.
+
+Incorporate a moderate number of thematic graphic elements that complement the subject and strengthen the visual narrative.
+
+Visual Aesthetic: Japanese vintage graphic design, retro editorial illustration, bold rounded contours, screen-printing aesthetics, minimalist composition, playful visual storytelling, and sophisticated typography.
+
+Avoid: Award logos, gradients, 3D effects, excessive decoration, and generic template-based layouts.
+```
+
+<a id="illustration-3d-61"></a>
+### 204. 參考圖轉日系雜誌風淡雅水彩手繪
+
+作者 [@Maercihh](https://x.com/Maercihh) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-61#illustration-3d-61)** · [原帖](https://x.com/Maercihh/status/2124501062627598678)
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-61#illustration-3d-61"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/illustration-3d-61.webp" width="320" alt="參考圖轉日系雜誌風淡雅水彩手繪 – GPT Image 2.6"></a>
+
+**提示詞:**
+
+```text
+{
+"task": "Transform the uploaded reference image into a delicate, hand-painted watercolor illustration.",
+"reference_image": {
+"instruction": "Use the uploaded image as the primary visual reference. Preserve the original subject's identity, facial features, hairstyle, pose, body proportions, clothing, accessories, objects, and overall composition. Do not replace or unnecessarily redesign the subject."
+},
+"art_style": {
+"medium": "Traditional watercolor and fine ink illustration",
+"aesthetic": "Minimalist Japanese-inspired editorial watercolor artwork with a soft contemporary fashion illustration aesthetic",
+"technique": [
+"Translucent watercolor washes",
+"Soft pigment bleeding and natural color variation",
+"Delicate hand-drawn ink outlines",
+"Subtle pencil sketch details",
+"Layered transparent brushwork",
+"Organic imperfect edges",
+"Visible watercolor pigment granulation"
+],
+"finish": "Authentic handmade illustration, elegant, understated, artistic and timeless"
+},
+"color_palette": {
+"style": "Muted pastel colors with naturally faded watercolor tones",
+"colors": [
+"Warm ivory",
+"Dusty pink",
+"Muted lavender",
+"Soft sage green",
+"Powder blue",
+"Warm beige",
+"Soft charcoal",
+"Earthy brown"
+],
+"instruction": "Retain the original image's dominant colors while translating them into soft watercolor pigments. Avoid excessive saturation."
+},
+"background": {
+"material": "Warm off-white handmade watercolor paper",
+"texture": "Clearly visible natural cotton paper fibers, subtle grain, irregular handmade paper texture",
+"composition": "Large areas of clean negative space surrounding the main subject",
+"details": "Add a few subtle watercolor splashes, tiny scattered decorative pigment marks or delicate environmental details where compositionally appropriate.",
+"instruction": "Keep the background minimal, airy and uncluttered. Do not introduce unnecessary scenery."
+},
+"lighting_and_shading": {
+"style": "Soft natural ambient illumination",
+"shadows": "Subtle translucent watercolor shadows beneath and around the subject",
+"depth": "Gentle overlapping watercolor layers with delicate tonal transitions",
+"avoid": "Harsh contrast, dramatic lighting and artificial 3D shading"
+},
+"composition": {
+"instruction": "Preserve the original camera angle, subject placement, pose, proportions and visual balance. Keep the complete subject and important objects inside the frame.",
+"framing": "Maintain the original image framing without unnecessary cropping.",
+"negative_space": "Allow generous breathing room around the illustrated subject."
+},
+"artistic_details": {
+"linework": "Fine, slightly imperfect hand-drawn outlines with variable ink thickness.",
+"fabric": "Soft watercolor rendering of clothing folds, stitching and material textures.",
+"skin": "Natural warm watercolor skin tones with subtle blush and delicate facial details.",
+"objects": "Render all recognizable objects with carefully preserved shapes and softly painted details.",
+"decorative_elements": "Optional tiny floating petals, leaves, dots or abstract pigment fragments that complement the original scene without distracting from it."
+},
+"quality": {
+"detail_level": "Highly detailed traditional illustration",
+"texture_quality": "Visible paper grain and authentic watercolor pigment texture",
+"rendering": "Clean, refined, professionally illustrated artwork",
+"aspect_ratio": "3:4",
+"resolution": "High resolution"
+},
+"negative_prompt": [
+"Photorealistic rendering",
+"3D render",
+"Plastic skin",
+"Anime character styling",
+"Cartoonish proportions",
+"Thick comic outlines",
+"Vector illustration",
+"Digital airbrush appearance",
+"Overly saturated colors",
+"Glossy surfaces",
+"Unnatural facial features",
+"Altered subject identity",
+"Changed pose",
+"Missing accessories",
+"Extra limbs or fingers",
+"Unnecessary background scenery",
+"Text",
+"Captions",
+"Logos",
+"Signatures",
+"Dates",
+"Watermarks",
+"Borders",
+"Frames"
+],
+"final_instruction": "Create a beautiful, authentic-looking traditional watercolor illustration on textured ivory paper. The result should feel like a carefully hand-painted editorial illustration from a refined Japanese art and lifestyle journal, with delicate details, restrained pastel pigments, elegant negative space and natural imperfections. Prioritize fidelity to the uploaded reference image."
+}
+```
+
+<a id="illustration-3d-63"></a>
+### 205. 19 世紀博物學手繪火龍果植物圖譜
+
+作者 [@sipteaandcoffee](https://x.com/sipteaandcoffee) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-63#illustration-3d-63)** · [原帖](https://x.com/sipteaandcoffee/status/2123882892279349442)
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-63#illustration-3d-63"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/illustration-3d-63.webp" width="320" alt="19 世紀博物學手繪火龍果植物圖譜 – GPT Image 2.6"></a>
+
+**提示詞:**
+
+```text
+A highly detailed scientific botanical study of dragon fruit (Selenicereus undatus), illustrated in the style of 19th-century natural history journals. Delicate antique ink linework, exquisite hand-painted watercolor, natural pigments, vivid magenta-pink dragon fruits with curved green bracts, whole mature fruits attached to climbing cactus stems, sliced dragon fruit revealing luminous white flesh densely scattered with tiny black seeds, detailed anatomical cross-sections, magnified seed morphology, spectacular large white night-blooming cactus flowers with golden stamens, green three-ribbed cactus stems and small spines, fine botanical leader lines, elegant handwritten Latin specimen labels in sepia ink, refined scientific plate arrangement, antique scholarly aesthetic, pristine white background, hyper-detailed museum-quality natural history illustration, 4:5 aspect ratio.
+```
+
+<a id="illustration-3d-64"></a>
+### 206. 逐格動畫風手作微縮城市模型與線描
+
+作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:2 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-64#illustration-3d-64)** · [原帖](https://x.com/Goodmanprotocol/status/2120887954801635549)
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-64#illustration-3d-64"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/illustration-3d-64.webp" width="480" alt="逐格動畫風手作微縮城市模型與線描 – GPT Image 2.6"></a>
+
+**提示詞:**
+
+```text
+HANDCRAFTED MINIATURE CITY | STOP-MOTION ARCHITECTURAL ART
+
+Create a beautifully detailed handmade miniature cityscape featuring [CITY NAME], built on a rectangular matte warm-white paper base, with the aesthetic of a premium stop-motion architectural model.
+
+SCULPTED SET: Recreate the city's most recognizable landmark, distinctive architecture, and iconic skyline using carefully crafted miniature structures. Include individually shaped architectural details, clean joints, smooth velvet-matte surfaces, and natural light-and-shadow definition. Add one signature vehicle or transport element that reflects the city's identity.
+
+FLAT DOODLES: Decorate the surrounding paper background with delicate brown ink illustrations, such as a simple sun, minimal clouds, flying birds, or other subtle atmospheric details. Keep all illustrations completely flat, without shadows or three-dimensional effects.
+
+COMPOSITION: Use a tabletop camera with a three-quarter angle, looking slightly downward. Position the miniature city within the middle third of the frame, leaving generous empty paper margins at the top, left, and right. Include a traditional street lamp on one side and a small wooden directional signpost on the other, naturally complementing the destination.
+
+TYPOGRAPHY: Add the city name, “[CITY NAME],” in elegant, natural handwritten ink lettering at the bottom of the paper base.
+
+LIGHTING & FINISH: Use warm, directional studio lighting to create delicate contact shadows beneath the miniature structures. Maintain a refined handcrafted aesthetic, tactile materials, balanced proportions, and authentic stop-motion model-making quality.
+
+IMPORTANT: Every generation should feature architecture, landmarks, transport, and visual details unique to the selected city. Maintain the same miniature art direction and composition while making each destination individually recognizable. Avoid glossy surfaces, heavy outlines, unnecessary decorations, and full-scale photorealistic architecture.
+```
+
+<a id="illustration-3d-65"></a>
+### 207. 實景照片無縫銜接手繪素描第二世界
+
+作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-65#illustration-3d-65)** · [原帖](https://x.com/Goodmanprotocol/status/2122379105413013674)
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-65#illustration-3d-65"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/illustration-3d-65.webp" width="320" alt="實景照片無縫銜接手繪素描第二世界 – GPT Image 2.6"></a>
+
+**提示詞:**
+
+```text
+SECOND WORLD PHOTOGRAPHY | REALITY MEETS IMAGINATION
+
+Transform an ordinary real-world photograph into a creative visual storytelling artwork where reality seamlessly transitions into a whimsical, hand-drawn second world.
+
+COMPOSITION & STRUCTURE
+
+Create a vertically composed artwork divided into two connected sections:
+
+- Upper section: A highly realistic, photorealistic photograph of an everyday scene, such as a city street, modern building, library, park, bridge, landscape, or architectural location. Preserve authentic photography, natural lighting, realistic textures, accurate proportions, and rich environmental details.
+- Lower section: Extend the scene into a warm ivory, lightly textured sketchbook-paper surface. Reimagine selected elements of the original photograph as delicate, minimalist black-ink illustrations, creating an imaginative continuation of the real-world environment.
+
+THE SECOND WORLD CONCEPT
+
+Introduce a small, charming hand-drawn human character interacting creatively with the photographed environment. The illustration should create a clever visual illusion, as though the person is painting, building, extending, repairing, or transforming something from the original photograph.
+
+Examples include painting clouds onto a glass building, extending a real street with hand-drawn roads, transforming library stairs into enormous books, or allowing trees, architecture, and other elements to escape their photographic boundaries.
+
+ARTISTIC STYLE
+
+Combine professional architectural photography with delicate minimalist pen-and-ink doodles. Use thin black sketch lines, loose handwritten details, subtle imperfections, and warm cream paper textures. Maintain a sophisticated, editorial art direction with a playful surrealist touch.
+
+STORYTELLING DETAILS
+
+Add one short, poetic handwritten English sentence near the illustration, expressing the imaginative idea behind the scene. Keep the handwriting subtle, natural, and elegant.
+
+IMPORTANT
+
+The transition between photography and illustration must feel visually connected and conceptually meaningful. Avoid random doodles, excessive decorations, cartoon styling, or clutter. The result should feel like a photograph revealing a hidden imaginary world beneath reality.
+
+Ultra-detailed, artistic, visually intelligent, photorealistic, minimalist, surreal storytelling photography, premium creative editorial aesthetic.
 ```
 
 [← 回到 README](../README_zh-TW.md)

@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.6-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.6 提示詞" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-319_cases-111111)](../README_zh-TW.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-364_cases-111111)](../README_zh-TW.md#menu)
 [![Try GPT Image 2.6 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.6-on_APIKO-4F46E5)](https://apiko.app/zh-tw/models/gpt-image-2.6-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=model_try)
 [![GPT Image 2.6 API docs](https://img.shields.io/badge/GPT_Image_2.6-API_docs-111111)](https://apiko.app/zh-tw/docs/api-manual/image-series/gpt-image-2.6-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=docs)
 
@@ -11,12 +11,13 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](image-editing_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-Current-111111)](image-editing_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](image-editing_ko.md)
+[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](image-editing_ja.md)
 
 </div>
 
 # ✏️ 圖片編輯與圈選 · Awesome GPT Image 2.6 提示詞
 
-[← 回到 README](../README_zh-TW.md) · 本頁共 14 則。提示詞保持原文，未翻譯。
+[← 回到 README](../README_zh-TW.md) · 本頁共 15 則。提示詞保持原文，未翻譯。
 
 > 只改上傳圖片的其中一處，常用圓圈標出位置，其他維持原樣。
 
@@ -34,9 +35,10 @@
 - [門鏡視角裡的角色](#image-editing-12)
 - [紅圈局部改色範本](#image-editing-13)
 - [保留畫風、提高描繪密度](#image-editing-16)
+- [上下對半海報：原圖與瑞士幾何符號系統](#image-editing-17)
 
 <a id="image-editing-01"></a>
-### 51. 圈出花瓶改成鈷藍色
+### 54. 圈出花瓶改成鈷藍色
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#guide-an-edit-with-markup) · 4:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-01#image-editing-01)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#guide-an-edit-with-markup)
 
@@ -53,7 +55,7 @@ Recolor the striped vase inside the red circle to solid cobalt blue ceramic. Kee
 ```
 
 <a id="image-editing-02"></a>
-### 52. 資訊圖表翻成西班牙文，版面不變
+### 55. 資訊圖表翻成西班牙文，版面不變
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#translate-while-preserving-layout) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-02#image-editing-02)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#translate-while-preserving-layout)
 
@@ -70,7 +72,7 @@ Translate the text in the infographic to Spanish. Do not change any other aspect
 ```
 
 <a id="image-editing-03"></a>
-### 53. 沿用參考圖像素風畫騎機車的人
+### 56. 沿用參考圖像素風畫騎機車的人
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#transfer-a-visual-style) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-03#image-editing-03)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#transfer-a-visual-style)
 
@@ -87,7 +89,7 @@ Use the same style from the input image and generate a man riding a motorcycle o
 ```
 
 <a id="image-editing-04"></a>
-### 54. 換裝不換臉
+### 57. 換裝不換臉
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#preserve-identity-and-change-clothing) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-04#image-editing-04)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#preserve-identity-and-change-clothing)
 
@@ -104,7 +106,7 @@ Edit the image to dress the woman using the provided clothing images. Do not cha
 ```
 
 <a id="image-editing-05"></a>
-### 55. 把第二張圖的狗放進第一張
+### 58. 把第二張圖的狗放進第一張
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#combine-references) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-05#image-editing-05)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#combine-references)
 
@@ -121,7 +123,7 @@ Place the dog from the second image into the setting of image 1, right next to t
 ```
 
 <a id="image-editing-06"></a>
-### 56. 山谷草圖變成實景照片
+### 59. 山谷草圖變成實景照片
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#turn-a-drawing-into-a-realistic-image) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-06#image-editing-06)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#turn-a-drawing-into-a-realistic-image)
 
@@ -141,7 +143,7 @@ Do not add new elements or text.
 ```
 
 <a id="image-editing-07"></a>
-### 57. 拿掉手上的花，其他不動
+### 60. 拿掉手上的花，其他不動
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#remove-an-object) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-07#image-editing-07)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#remove-an-object)
 
@@ -158,7 +160,7 @@ Remove the flower from man's hand. Do not change anything else.
 ```
 
 <a id="image-editing-08"></a>
-### 58. 營地裡被熊追趕的人
+### 61. 營地裡被熊追趕的人
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#insert-a-person-into-a-scene) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-08#image-editing-08)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#insert-a-person-into-a-scene)
 
@@ -175,7 +177,7 @@ The campsite is in Yosemite National Park, with believable natural details. The 
 ```
 
 <a id="image-editing-09"></a>
-### 59. 同一面看板改成雪夜
+### 62. 同一面看板改成雪夜
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#change-one-condition) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-09#image-editing-09)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#change-one-condition)
 
@@ -192,7 +194,7 @@ Make it look like a winter evening with snowfall.
 ```
 
 <a id="image-editing-10"></a>
-### 60. 白椅子換成木椅
+### 63. 白椅子換成木椅
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#change-furniture-in-a-room) · 3:2 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-10#image-editing-10)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#change-furniture-in-a-room)
 
@@ -212,7 +214,7 @@ Photorealistic contact shadows and fabric texture.
 ```
 
 <a id="image-editing-11"></a>
-### 61. 紅圈戴聖誕帽、藍圈書變禮物
+### 64. 紅圈戴聖誕帽、藍圈書變禮物
 
 作者 [@IHayato](https://x.com/IHayato) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-11#image-editing-11)** · [原帖](https://x.com/IHayato/status/2118151619212890291)
 
@@ -229,7 +231,7 @@ Photorealistic contact shadows and fabric texture.
 ```
 
 <a id="image-editing-12"></a>
-### 62. 門鏡視角裡的角色
+### 65. 門鏡視角裡的角色
 
 作者 [@kabumira862571](https://x.com/kabumira862571) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-12#image-editing-12)** · [原帖](https://x.com/kabumira862571/status/2118220107487051883)
 
@@ -254,7 +256,7 @@ Prompt（画像アップロード）：
 ```
 
 <a id="image-editing-13"></a>
-### 63. 紅圈局部改色範本
+### 66. 紅圈局部改色範本
 
 作者 [@just_v3ra](https://x.com/just_v3ra) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-13#image-editing-13)** · [原帖](https://x.com/just_v3ra/status/2118243623300993210)
 
@@ -269,7 +271,7 @@ Remove the red circle from the finished image.
 ```
 
 <a id="image-editing-16"></a>
-### 64. 保留畫風、提高描繪密度
+### 67. 保留畫風、提高描繪密度
 
 作者 [@notoro_ai](https://x.com/notoro_ai) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-16#image-editing-16)** · [原帖](https://x.com/notoro_ai/status/2118971356578742730)
 
@@ -359,6 +361,39 @@ Remove the red circle from the finished image.
 単なる高精細で整った画像ではなく、細部まで鑑賞したくなる描写の豊かさ、印象に残る光と影、素材の存在感、作品独自の雰囲気を備えた、密度と迫力のあるビジュアルに仕上げる。
 
 全体を無難にまとめることよりも、参照画像と制作テーマの魅力を深く理解し、それにふさわしい大胆さ、個性、意外性、表現力を引き出すことを重視する。
+```
+
+<a id="image-editing-17"></a>
+### 68. 上下對半海報：原圖與瑞士幾何符號系統
+
+作者 [@ZaraIrahh](https://x.com/ZaraIrahh) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-17#image-editing-17)** · [原帖](https://x.com/ZaraIrahh/status/2124087683983257695)
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-17#image-editing-17"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/image-editing-17.webp" width="320" alt="上下對半海報：原圖與瑞士幾何符號系統 – GPT Image 2.6"></a>
+
+> 📎 這則需要你自己上傳參考圖。
+
+**提示詞:**
+
+```text
+From the image I uploaded, create a premium artistic poster in a vertical 3:4 aspect ratio, divided precisely into two equal halves (50/50).
+
+Top Half: Preserve the original subject, composition, textures, and natural lighting of the uploaded image. Apply only subtle color adjustments to achieve an artistic photographic aesthetic. Do not distort, modify, or alter the subject in any way.
+
+Bottom Half: Transform the most distinctive features of the image into an abstract, minimalist geometric symbol system that still makes the original subject recognizable. Use modular geometric shapes, curves, negative space, technical grids, fine lines, and small graphic symbols inspired by Deconstructed Swiss Design, Post-digital Graphic Design, and Generative Symbol Systems.
+
+Use a color palette sampled directly from the original image, with a lightly textured warm ivory paper background. Maintain a spacious, refined, and sophisticated layout.
+
+Both halves must be visually connected through shapes, colors, and concepts, creating the impression of a contemporary art exhibition poster.
+
+Mandatory Requirements:
+
+* The poster must be divided into exactly two equal halves (50/50).
+
+* The top half must retain the original photograph.
+
+* The bottom half must feature abstract graphics developed directly from the subject.
+
+* Do not use random decorative shapes or unrelated graphic elements.
 ```
 
 [← 回到 README](../README_zh-TW.md)
