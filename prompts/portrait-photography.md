@@ -3,7 +3,7 @@
 <a href="https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.6-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.6 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-364_cases-111111)](../README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-407_cases-111111)](../README.md#menu)
 [![Try GPT Image 2.6 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.6-on_APIKO-4F46E5)](https://apiko.app/models/gpt-image-2.6-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=model_try)
 [![GPT Image 2.6 API docs](https://img.shields.io/badge/GPT_Image_2.6-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2.6-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=docs)
 
@@ -17,7 +17,7 @@
 
 # 📷 Portraits and photography · Awesome GPT Image 2.6 Prompts
 
-[← Back to the README](../README.md) · 40 cases on this page. The prompts are not translated.
+[← Back to the README](../README.md) · 41 cases on this page. The prompts are not translated.
 
 > People written like a photo brief: lens, light, framing and skin or fabric texture.
 
@@ -61,9 +61,10 @@
 - [Crimson side-lit minimalist editorial portrait](#portrait-photography-40)
 - [Sun-bleached 1970s candid film slide restyle](#portrait-photography-41)
 - [Cyan handwritten light projection close-up portrait](#portrait-photography-42)
+- [Creative Photorealistic Miniature World Diorama](#portrait-photography-43)
 
 <a id="portrait-photography-01"></a>
-### 106. Weathered sailor mending nets on a fishing boat
+### 132. Weathered sailor mending nets on a fishing boat
 
 by [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#control-style-and-lighting) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-01#portrait-photography-01)** · [Original post](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#control-style-and-lighting)
 
@@ -82,7 +83,7 @@ The image should feel honest and unposed, with real skin texture, worn materials
 ```
 
 <a id="portrait-photography-02"></a>
-### 107. 1969 Bethel festival crowd, period-accurate
+### 133. 1969 Bethel festival crowd, period-accurate
 
 by [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#use-historical-and-real-world-context) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-02#portrait-photography-02)** · [Original post](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#use-historical-and-real-world-context)
 
@@ -98,7 +99,7 @@ Photorealistic, period-accurate clothing, staging, and environment.
 ```
 
 <a id="portrait-photography-03"></a>
-### 108. Woman holding a cup of tea at home
+### 134. Woman holding a cup of tea at home
 
 by [@v3rt0x_](https://x.com/v3rt0x_) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-03#portrait-photography-03)** · [Original post](https://x.com/v3rt0x_/status/2118147596891901957)
 
@@ -113,7 +114,7 @@ a realistic photo of a woman holding a cup of tea inside her home
 ```
 
 <a id="portrait-photography-04"></a>
-### 109. Scheduled selfie messages from a saved character
+### 135. Scheduled selfie messages from a saved character
 
 by [@elle_elle_e](https://x.com/elle_elle_e) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-04#portrait-photography-04)** · [Original post](https://x.com/elle_elle_e/status/2118293441751007660)
 
@@ -172,7 +173,7 @@ CHARACTER = 「DEFAULT」
 ```
 
 <a id="portrait-photography-06"></a>
-### 110. 90s film snapshot in a baby-blue hoodie
+### 136. 90s film snapshot in a baby-blue hoodie
 
 by [@AIwithSarah_](https://x.com/AIwithSarah_) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-06#portrait-photography-06)** · [Original post](https://x.com/AIwithSarah_/status/2118202866448077182)
 
@@ -185,7 +186,7 @@ A young woman with the same unchanged face and soft natural complexion, captured
 ```
 
 <a id="portrait-photography-08"></a>
-### 111. Street-style editorial close-up
+### 137. Street-style editorial close-up
 
 by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-08#portrait-photography-08)** · [Original post](https://x.com/Goodmanprotocol/status/2118925189329420653)
 
@@ -219,7 +220,7 @@ Aspect Ratio: 4:5 | Style: Photorealistic Editorial Photography
 ```
 
 <a id="portrait-photography-09"></a>
-### 112. Editorial studio portrait in fog with rim light
+### 138. Editorial studio portrait in fog with rim light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-09#portrait-photography-09)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-1)
 
@@ -232,7 +233,7 @@ editorial studio portrait, volumetric fog with rim light, 100mm macro, commercia
 ```
 
 <a id="portrait-photography-10"></a>
-### 113. Candid street portrait in soft window light
+### 139. Candid street portrait in soft window light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-10#portrait-photography-10)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-2)
 
@@ -245,7 +246,7 @@ candid street portrait, soft window light, 85mm lens, shallow depth of field, 4:
 ```
 
 <a id="portrait-photography-11"></a>
-### 114. Corporate headshot under a hard key light
+### 140. Corporate headshot under a hard key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-11#portrait-photography-11)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-3)
 
@@ -258,7 +259,7 @@ corporate headshot, hard directional key light with subtle fill, isometric 3D re
 ```
 
 <a id="portrait-photography-12"></a>
-### 115. Double-exposure portrait in golden-hour backlight
+### 141. Double-exposure portrait in golden-hour backlight
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-12#portrait-photography-12)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-4)
 
@@ -271,7 +272,7 @@ artistic double exposure portrait, golden hour backlight, top-down flat lay, 16:
 ```
 
 <a id="portrait-photography-13"></a>
-### 116. Cinematic close-up in moody low-key light
+### 142. Cinematic close-up in moody low-key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-13#portrait-photography-13)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-5)
 
@@ -284,7 +285,7 @@ cinematic close-up, moody low-key lighting, wide angle, architectural compositio
 ```
 
 <a id="portrait-photography-14"></a>
-### 117. Editorial studio portrait in even studio light
+### 143. Editorial studio portrait in even studio light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-14#portrait-photography-14)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-6)
 
@@ -297,7 +298,7 @@ editorial studio portrait, even diffused studio light, film grain, analog color 
 ```
 
 <a id="portrait-photography-15"></a>
-### 118. Candid street portrait in fog with rim light
+### 144. Candid street portrait in fog with rim light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-15#portrait-photography-15)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-7)
 
@@ -310,7 +311,7 @@ candid street portrait, volumetric fog with rim light, isometric 3D render look,
 ```
 
 <a id="portrait-photography-16"></a>
-### 119. Corporate headshot in soft window light
+### 145. Corporate headshot in soft window light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-16#portrait-photography-16)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-8)
 
@@ -323,7 +324,7 @@ corporate headshot, soft window light, wide angle, architectural composition, 4:
 ```
 
 <a id="portrait-photography-17"></a>
-### 120. Double-exposure portrait under a hard key light
+### 146. Double-exposure portrait under a hard key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-17#portrait-photography-17)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-9)
 
@@ -336,7 +337,7 @@ artistic double exposure portrait, hard directional key light with subtle fill, 
 ```
 
 <a id="portrait-photography-18"></a>
-### 121. Cinematic close-up in golden-hour backlight
+### 147. Cinematic close-up in golden-hour backlight
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-18#portrait-photography-18)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-10)
 
@@ -349,7 +350,7 @@ cinematic close-up, golden hour backlight, 85mm lens, shallow depth of field, 16
 ```
 
 <a id="portrait-photography-19"></a>
-### 122. Editorial studio portrait in moody low-key light
+### 148. Editorial studio portrait in moody low-key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-19#portrait-photography-19)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-11)
 
@@ -362,7 +363,7 @@ editorial studio portrait, moody low-key lighting, top-down flat lay, 4:3 compos
 ```
 
 <a id="portrait-photography-20"></a>
-### 123. Candid street portrait in even studio light
+### 149. Candid street portrait in even studio light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-20#portrait-photography-20)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-12)
 
@@ -375,7 +376,7 @@ candid street portrait, even diffused studio light, wide angle, architectural co
 ```
 
 <a id="portrait-photography-21"></a>
-### 124. Corporate headshot in fog with rim light
+### 150. Corporate headshot in fog with rim light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-21#portrait-photography-21)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-13)
 
@@ -388,7 +389,7 @@ corporate headshot, volumetric fog with rim light, 85mm lens, shallow depth of f
 ```
 
 <a id="portrait-photography-22"></a>
-### 125. Double-exposure portrait in soft window light
+### 151. Double-exposure portrait in soft window light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-22#portrait-photography-22)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-14)
 
@@ -401,7 +402,7 @@ artistic double exposure portrait, soft window light, film grain, analog color s
 ```
 
 <a id="portrait-photography-23"></a>
-### 126. Cinematic close-up under a hard key light
+### 152. Cinematic close-up under a hard key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-23#portrait-photography-23)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-15)
 
@@ -414,7 +415,7 @@ cinematic close-up, hard directional key light with subtle fill, isometric 3D re
 ```
 
 <a id="portrait-photography-24"></a>
-### 127. Editorial studio portrait in golden-hour backlight
+### 153. Editorial studio portrait in golden-hour backlight
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-24#portrait-photography-24)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-16)
 
@@ -427,7 +428,7 @@ editorial studio portrait, golden hour backlight, 100mm macro, commercial produc
 ```
 
 <a id="portrait-photography-25"></a>
-### 128. Candid street portrait in moody low-key light
+### 154. Candid street portrait in moody low-key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-25#portrait-photography-25)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-17)
 
@@ -440,7 +441,7 @@ candid street portrait, moody low-key lighting, 85mm lens, shallow depth of fiel
 ```
 
 <a id="portrait-photography-26"></a>
-### 129. Corporate headshot in even studio light
+### 155. Corporate headshot in even studio light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-26#portrait-photography-26)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-18)
 
@@ -453,7 +454,7 @@ corporate headshot, even diffused studio light, isometric 3D render look, 1:1 co
 ```
 
 <a id="portrait-photography-27"></a>
-### 130. Double-exposure portrait in fog with rim light
+### 156. Double-exposure portrait in fog with rim light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-27#portrait-photography-27)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-19)
 
@@ -466,7 +467,7 @@ artistic double exposure portrait, volumetric fog with rim light, top-down flat 
 ```
 
 <a id="portrait-photography-28"></a>
-### 131. Cinematic close-up in soft window light
+### 157. Cinematic close-up in soft window light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-28#portrait-photography-28)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-20)
 
@@ -479,7 +480,7 @@ cinematic close-up, soft window light, wide angle, architectural composition, 4:
 ```
 
 <a id="portrait-photography-29"></a>
-### 132. Editorial studio portrait under a hard key light
+### 158. Editorial studio portrait under a hard key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-29#portrait-photography-29)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-21)
 
@@ -492,7 +493,7 @@ editorial studio portrait, hard directional key light with subtle fill, film gra
 ```
 
 <a id="portrait-photography-30"></a>
-### 133. Candid street portrait in golden-hour backlight
+### 159. Candid street portrait in golden-hour backlight
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-30#portrait-photography-30)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-22)
 
@@ -505,7 +506,7 @@ candid street portrait, golden hour backlight, isometric 3D render look, 16:9 co
 ```
 
 <a id="portrait-photography-31"></a>
-### 134. Corporate headshot in moody low-key light
+### 160. Corporate headshot in moody low-key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-31#portrait-photography-31)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-23)
 
@@ -518,7 +519,7 @@ corporate headshot, moody low-key lighting, wide angle, architectural compositio
 ```
 
 <a id="portrait-photography-32"></a>
-### 135. Double-exposure portrait in even studio light
+### 161. Double-exposure portrait in even studio light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-32#portrait-photography-32)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-24)
 
@@ -531,7 +532,7 @@ artistic double exposure portrait, even diffused studio light, 100mm macro, comm
 ```
 
 <a id="portrait-photography-33"></a>
-### 136. Cinematic close-up in fog with rim light
+### 162. Cinematic close-up in fog with rim light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-33#portrait-photography-33)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-25)
 
@@ -544,7 +545,7 @@ cinematic close-up, volumetric fog with rim light, 85mm lens, shallow depth of f
 ```
 
 <a id="portrait-photography-34"></a>
-### 137. Editorial studio portrait in soft window light
+### 163. Editorial studio portrait in soft window light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-34#portrait-photography-34)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-26)
 
@@ -557,7 +558,7 @@ editorial studio portrait, soft window light, top-down flat lay, 4:5 composition
 ```
 
 <a id="portrait-photography-35"></a>
-### 138. Candid street portrait under a hard key light
+### 164. Candid street portrait under a hard key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-35#portrait-photography-35)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-27)
 
@@ -570,7 +571,7 @@ candid street portrait, hard directional key light with subtle fill, wide angle,
 ```
 
 <a id="portrait-photography-36"></a>
-### 139. Corporate headshot in golden-hour backlight
+### 165. Corporate headshot in golden-hour backlight
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-36#portrait-photography-36)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-28)
 
@@ -583,7 +584,7 @@ corporate headshot, golden hour backlight, 85mm lens, shallow depth of field, 16
 ```
 
 <a id="portrait-photography-37"></a>
-### 140. Japanese office portrait: DSLR vs phone snapshot
+### 166. Japanese office portrait: DSLR vs phone snapshot
 
 by [@buusk4](https://x.com/buusk4) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-37#portrait-photography-37)** · [Original post](https://x.com/buusk4/status/2118543259257712714)
 
@@ -600,7 +601,7 @@ by [@buusk4](https://x.com/buusk4) · 9:16 · **[▶ Run on APIKO](https://apiko
 ```
 
 <a id="portrait-photography-38"></a>
-### 141. 1970s vintage Hollywood spotlight studio portrait
+### 167. 1970s vintage Hollywood spotlight studio portrait
 
 by [@mehvishs25](https://x.com/mehvishs25) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-38#portrait-photography-38)** · [Original post](https://x.com/mehvishs25/status/2123408161449418956)
 
@@ -630,7 +631,7 @@ Maintain the reference woman's exact identity throughout. No cartoon features, n
 ```
 
 <a id="portrait-photography-39"></a>
-### 142. Ring-lit dark studio streetwear fashion portrait
+### 168. Ring-lit dark studio streetwear fashion portrait
 
 by [@Naiknelofar788](https://x.com/Naiknelofar788) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-39#portrait-photography-39)** · [Original post](https://x.com/Naiknelofar788/status/2118922441032700283)
 
@@ -664,7 +665,7 @@ Different face, altered identity, distorted facial features, artificial whitenin
 ```
 
 <a id="portrait-photography-40"></a>
-### 143. Crimson side-lit minimalist editorial portrait
+### 169. Crimson side-lit minimalist editorial portrait
 
 by [@saniaspeaks_](https://x.com/saniaspeaks_) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-40#portrait-photography-40)** · [Original post](https://x.com/saniaspeaks_/status/2119391748426469769)
 
@@ -689,7 +690,7 @@ Negative Prompt: Cartoon, anime, plastic skin, excessive retouching, distorted h
 ```
 
 <a id="portrait-photography-41"></a>
-### 144. Sun-bleached 1970s candid film slide restyle
+### 170. Sun-bleached 1970s candid film slide restyle
 
 by [@Naiknelofar788](https://x.com/Naiknelofar788) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-41#portrait-photography-41)** · [Original post](https://x.com/Naiknelofar788/status/2124000845410730443)
 
@@ -702,7 +703,7 @@ Preserve the subject’s likeness and surroundings from the reference image, res
 ```
 
 <a id="portrait-photography-42"></a>
-### 145. Cyan handwritten light projection close-up portrait
+### 171. Cyan handwritten light projection close-up portrait
 
 by [@iamsofiaijaz](https://x.com/iamsofiaijaz) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-42#portrait-photography-42)** · [Original post](https://x.com/iamsofiaijaz/status/2118561558511132918)
 
@@ -712,6 +713,33 @@ by [@iamsofiaijaz](https://x.com/iamsofiaijaz) · 3:4 · **[▶ Run on APIKO](ht
 
 ```text
 A cinematic, ultra-realistic close-up portrait of a young woman with wet, tousled dark hair and luminous skin, staring directly into the camera with an intense, introspective expression. Glowing cyan handwritten text and symbols are projected across her face, neck, and shoulders, resembling poetic phrases, equations, and abstract handwriting. The light reflections shimmer on her damp skin, creating a futuristic, cyber-poetry aesthetic. Dark,moody background with soft shadows, shallow depth of field, sharp focus on the eyes, high contrast lighting, teal and blue color palette, hyper-detailed skin texture, photorealistic, dramatic atmosphere, cyberpunk meets fine-art portrait photography, 8K quality, cinematic lighting.
+```
+
+<a id="portrait-photography-43"></a>
+### 172. Creative Photorealistic Miniature World Diorama
+
+by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:2 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-43#portrait-photography-43)** · [Original post](https://x.com/Goodmanprotocol/status/2120926383442735351)
+
+Reimagines any everyday object, animal, or idea as a clever photorealistic miniature diorama populated by tiny interacting people, vehicles, and architectural details.
+
+<a href="https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-43#portrait-photography-43"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/portrait-photography-43.webp" width="480" alt="Creative Photorealistic Miniature World Diorama – GPT Image 2.6"></a>
+
+**Prompt:**
+
+```text
+THE MINIATURE WORLD | UNIVERSAL CREATIVE DIORAMA GENERATOR
+
+Create an extraordinary, photorealistic miniature diorama based on [TYPE YOUR SUBJECT, OBJECT, PLACE, ANIMAL, ACTIVITY, OR IDEA HERE].
+
+Reimagine the subject through creative visual storytelling, transforming its natural shape, features, textures, or surroundings into an imaginative miniature environment. Introduce tiny, realistic human figures, animals, vehicles, structures, or other relevant elements wherever they enhance the concept. Make them interact naturally with the environment, creating a clever and engaging visual narrative.
+
+Use artistic imagination to develop unexpected visual metaphors, playful scale contrasts, and intricate miniature details. Preserve the recognizable identity of the chosen subject while giving it an entirely fresh interpretation.
+
+Render everything with premium handcrafted diorama craftsmanship, realistic materials, precise miniature details, cinematic lighting, natural shadows, macro photography, and beautiful shallow depth of field. Use a clean, complementary background and a carefully composed perspective that makes the miniature world the clear focal point.
+
+Creative freedom: Adapt the entire scene to the chosen subject. Do not force unrelated elements, repetitive layouts, or predefined compositions. Every generation should have its own original concept, environment, storytelling, and visual arrangement.
+
+FINAL STYLE: Museum-quality miniature artistry, photorealistic macro photography, imaginative storytelling, exceptional craftsmanship, and a visually captivating result. Generate for repairing of the car
 ```
 
 [← Back to the README](../README.md)

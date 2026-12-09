@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.6-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.6 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-364_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-407_cases-111111)](../README_ko.md#menu)
 [![Try GPT Image 2.6 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.6-on_APIKO-4F46E5)](https://apiko.app/ko/models/gpt-image-2.6-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=model_try)
 [![GPT Image 2.6 API docs](https://img.shields.io/badge/GPT_Image_2.6-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2.6-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=docs)
 
@@ -17,7 +17,7 @@
 
 # 📷 인물과 사진 · Awesome GPT Image 2.6 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 40개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 41개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
 > 렌즈, 빛, 구도, 피부나 옷감 질감을 촬영 지시서처럼 적은 인물 사진.
 
@@ -61,9 +61,10 @@
 - [진홍빛 측면광 미니멀 패션 화보 인물 사진](#portrait-photography-40)
 - [빛바랜 1970년대 빈티지 슬라이드 필름 인물 변환](#portrait-photography-41)
 - [얼굴에 시안 손글씨 빛이 투사된 클로즈업 인물화](#portrait-photography-42)
+- [일상 사물을 기발한 공간으로 바꾸는 미니어처 디오라마](#portrait-photography-43)
 
 <a id="portrait-photography-01"></a>
-### 106. 어선에서 그물 손질하는 노선원
+### 132. 어선에서 그물 손질하는 노선원
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#control-style-and-lighting) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-01#portrait-photography-01)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#control-style-and-lighting)
 
@@ -82,7 +83,7 @@ The image should feel honest and unposed, with real skin texture, worn materials
 ```
 
 <a id="portrait-photography-02"></a>
-### 107. 1969년 베설 페스티벌 군중
+### 133. 1969년 베설 페스티벌 군중
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#use-historical-and-real-world-context) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-02#portrait-photography-02)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#use-historical-and-real-world-context)
 
@@ -98,7 +99,7 @@ Photorealistic, period-accurate clothing, staging, and environment.
 ```
 
 <a id="portrait-photography-03"></a>
-### 108. 집에서 찻잔을 든 여성
+### 134. 집에서 찻잔을 든 여성
 
 작성자 [@v3rt0x_](https://x.com/v3rt0x_) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-03#portrait-photography-03)** · [원본 게시물](https://x.com/v3rt0x_/status/2118147596891901957)
 
@@ -113,7 +114,7 @@ a realistic photo of a woman holding a cup of tea inside her home
 ```
 
 <a id="portrait-photography-04"></a>
-### 109. 저장한 캐릭터가 보내는 예약 셀카
+### 135. 저장한 캐릭터가 보내는 예약 셀카
 
 작성자 [@elle_elle_e](https://x.com/elle_elle_e) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-04#portrait-photography-04)** · [원본 게시물](https://x.com/elle_elle_e/status/2118293441751007660)
 
@@ -172,7 +173,7 @@ CHARACTER = 「DEFAULT」
 ```
 
 <a id="portrait-photography-06"></a>
-### 110. 90년대 필름 스냅 인물
+### 136. 90년대 필름 스냅 인물
 
 작성자 [@AIwithSarah_](https://x.com/AIwithSarah_) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-06#portrait-photography-06)** · [원본 게시물](https://x.com/AIwithSarah_/status/2118202866448077182)
 
@@ -185,7 +186,7 @@ A young woman with the same unchanged face and soft natural complexion, captured
 ```
 
 <a id="portrait-photography-08"></a>
-### 111. 스트리트 패션 에디토리얼 클로즈업
+### 137. 스트리트 패션 에디토리얼 클로즈업
 
 작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-08#portrait-photography-08)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2118925189329420653)
 
@@ -219,7 +220,7 @@ Aspect Ratio: 4:5 | Style: Photorealistic Editorial Photography
 ```
 
 <a id="portrait-photography-09"></a>
-### 112. 에디토리얼 스튜디오 인물, 안개와 림 라이트
+### 138. 에디토리얼 스튜디오 인물, 안개와 림 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-09#portrait-photography-09)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-1)
 
@@ -232,7 +233,7 @@ editorial studio portrait, volumetric fog with rim light, 100mm macro, commercia
 ```
 
 <a id="portrait-photography-10"></a>
-### 113. 거리 캔디드 인물, 부드러운 창문 빛
+### 139. 거리 캔디드 인물, 부드러운 창문 빛
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-10#portrait-photography-10)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-2)
 
@@ -245,7 +246,7 @@ candid street portrait, soft window light, 85mm lens, shallow depth of field, 4:
 ```
 
 <a id="portrait-photography-11"></a>
-### 114. 기업 프로필 사진, 강한 키 라이트
+### 140. 기업 프로필 사진, 강한 키 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-11#portrait-photography-11)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-3)
 
@@ -258,7 +259,7 @@ corporate headshot, hard directional key light with subtle fill, isometric 3D re
 ```
 
 <a id="portrait-photography-12"></a>
-### 115. 이중 노출 인물, 골든아워 역광
+### 141. 이중 노출 인물, 골든아워 역광
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-12#portrait-photography-12)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-4)
 
@@ -271,7 +272,7 @@ artistic double exposure portrait, golden hour backlight, top-down flat lay, 16:
 ```
 
 <a id="portrait-photography-13"></a>
-### 116. 시네마틱 클로즈업, 무디한 로우키 조명
+### 142. 시네마틱 클로즈업, 무디한 로우키 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-13#portrait-photography-13)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-5)
 
@@ -284,7 +285,7 @@ cinematic close-up, moody low-key lighting, wide angle, architectural compositio
 ```
 
 <a id="portrait-photography-14"></a>
-### 117. 에디토리얼 스튜디오 인물, 균일한 스튜디오 조명
+### 143. 에디토리얼 스튜디오 인물, 균일한 스튜디오 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-14#portrait-photography-14)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-6)
 
@@ -297,7 +298,7 @@ editorial studio portrait, even diffused studio light, film grain, analog color 
 ```
 
 <a id="portrait-photography-15"></a>
-### 118. 거리 캔디드 인물, 안개와 림 라이트
+### 144. 거리 캔디드 인물, 안개와 림 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-15#portrait-photography-15)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-7)
 
@@ -310,7 +311,7 @@ candid street portrait, volumetric fog with rim light, isometric 3D render look,
 ```
 
 <a id="portrait-photography-16"></a>
-### 119. 기업 프로필 사진, 부드러운 창문 빛
+### 145. 기업 프로필 사진, 부드러운 창문 빛
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-16#portrait-photography-16)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-8)
 
@@ -323,7 +324,7 @@ corporate headshot, soft window light, wide angle, architectural composition, 4:
 ```
 
 <a id="portrait-photography-17"></a>
-### 120. 이중 노출 인물, 강한 키 라이트
+### 146. 이중 노출 인물, 강한 키 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-17#portrait-photography-17)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-9)
 
@@ -336,7 +337,7 @@ artistic double exposure portrait, hard directional key light with subtle fill, 
 ```
 
 <a id="portrait-photography-18"></a>
-### 121. 시네마틱 클로즈업, 골든아워 역광
+### 147. 시네마틱 클로즈업, 골든아워 역광
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-18#portrait-photography-18)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-10)
 
@@ -349,7 +350,7 @@ cinematic close-up, golden hour backlight, 85mm lens, shallow depth of field, 16
 ```
 
 <a id="portrait-photography-19"></a>
-### 122. 에디토리얼 스튜디오 인물, 무디한 로우키 조명
+### 148. 에디토리얼 스튜디오 인물, 무디한 로우키 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-19#portrait-photography-19)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-11)
 
@@ -362,7 +363,7 @@ editorial studio portrait, moody low-key lighting, top-down flat lay, 4:3 compos
 ```
 
 <a id="portrait-photography-20"></a>
-### 123. 거리 캔디드 인물, 균일한 스튜디오 조명
+### 149. 거리 캔디드 인물, 균일한 스튜디오 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-20#portrait-photography-20)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-12)
 
@@ -375,7 +376,7 @@ candid street portrait, even diffused studio light, wide angle, architectural co
 ```
 
 <a id="portrait-photography-21"></a>
-### 124. 기업 프로필 사진, 안개와 림 라이트
+### 150. 기업 프로필 사진, 안개와 림 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-21#portrait-photography-21)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-13)
 
@@ -388,7 +389,7 @@ corporate headshot, volumetric fog with rim light, 85mm lens, shallow depth of f
 ```
 
 <a id="portrait-photography-22"></a>
-### 125. 이중 노출 인물, 부드러운 창문 빛
+### 151. 이중 노출 인물, 부드러운 창문 빛
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-22#portrait-photography-22)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-14)
 
@@ -401,7 +402,7 @@ artistic double exposure portrait, soft window light, film grain, analog color s
 ```
 
 <a id="portrait-photography-23"></a>
-### 126. 시네마틱 클로즈업, 강한 키 라이트
+### 152. 시네마틱 클로즈업, 강한 키 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-23#portrait-photography-23)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-15)
 
@@ -414,7 +415,7 @@ cinematic close-up, hard directional key light with subtle fill, isometric 3D re
 ```
 
 <a id="portrait-photography-24"></a>
-### 127. 에디토리얼 스튜디오 인물, 골든아워 역광
+### 153. 에디토리얼 스튜디오 인물, 골든아워 역광
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-24#portrait-photography-24)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-16)
 
@@ -427,7 +428,7 @@ editorial studio portrait, golden hour backlight, 100mm macro, commercial produc
 ```
 
 <a id="portrait-photography-25"></a>
-### 128. 거리 캔디드 인물, 무디한 로우키 조명
+### 154. 거리 캔디드 인물, 무디한 로우키 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-25#portrait-photography-25)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-17)
 
@@ -440,7 +441,7 @@ candid street portrait, moody low-key lighting, 85mm lens, shallow depth of fiel
 ```
 
 <a id="portrait-photography-26"></a>
-### 129. 기업 프로필 사진, 균일한 스튜디오 조명
+### 155. 기업 프로필 사진, 균일한 스튜디오 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-26#portrait-photography-26)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-18)
 
@@ -453,7 +454,7 @@ corporate headshot, even diffused studio light, isometric 3D render look, 1:1 co
 ```
 
 <a id="portrait-photography-27"></a>
-### 130. 이중 노출 인물, 안개와 림 라이트
+### 156. 이중 노출 인물, 안개와 림 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-27#portrait-photography-27)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-19)
 
@@ -466,7 +467,7 @@ artistic double exposure portrait, volumetric fog with rim light, top-down flat 
 ```
 
 <a id="portrait-photography-28"></a>
-### 131. 시네마틱 클로즈업, 부드러운 창문 빛
+### 157. 시네마틱 클로즈업, 부드러운 창문 빛
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-28#portrait-photography-28)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-20)
 
@@ -479,7 +480,7 @@ cinematic close-up, soft window light, wide angle, architectural composition, 4:
 ```
 
 <a id="portrait-photography-29"></a>
-### 132. 에디토리얼 스튜디오 인물, 강한 키 라이트
+### 158. 에디토리얼 스튜디오 인물, 강한 키 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-29#portrait-photography-29)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-21)
 
@@ -492,7 +493,7 @@ editorial studio portrait, hard directional key light with subtle fill, film gra
 ```
 
 <a id="portrait-photography-30"></a>
-### 133. 거리 캔디드 인물, 골든아워 역광
+### 159. 거리 캔디드 인물, 골든아워 역광
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-30#portrait-photography-30)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-22)
 
@@ -505,7 +506,7 @@ candid street portrait, golden hour backlight, isometric 3D render look, 16:9 co
 ```
 
 <a id="portrait-photography-31"></a>
-### 134. 기업 프로필 사진, 무디한 로우키 조명
+### 160. 기업 프로필 사진, 무디한 로우키 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-31#portrait-photography-31)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-23)
 
@@ -518,7 +519,7 @@ corporate headshot, moody low-key lighting, wide angle, architectural compositio
 ```
 
 <a id="portrait-photography-32"></a>
-### 135. 이중 노출 인물, 균일한 스튜디오 조명
+### 161. 이중 노출 인물, 균일한 스튜디오 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-32#portrait-photography-32)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-24)
 
@@ -531,7 +532,7 @@ artistic double exposure portrait, even diffused studio light, 100mm macro, comm
 ```
 
 <a id="portrait-photography-33"></a>
-### 136. 시네마틱 클로즈업, 안개와 림 라이트
+### 162. 시네마틱 클로즈업, 안개와 림 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-33#portrait-photography-33)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-25)
 
@@ -544,7 +545,7 @@ cinematic close-up, volumetric fog with rim light, 85mm lens, shallow depth of f
 ```
 
 <a id="portrait-photography-34"></a>
-### 137. 에디토리얼 스튜디오 인물, 부드러운 창문 빛
+### 163. 에디토리얼 스튜디오 인물, 부드러운 창문 빛
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-34#portrait-photography-34)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-26)
 
@@ -557,7 +558,7 @@ editorial studio portrait, soft window light, top-down flat lay, 4:5 composition
 ```
 
 <a id="portrait-photography-35"></a>
-### 138. 거리 캔디드 인물, 강한 키 라이트
+### 164. 거리 캔디드 인물, 강한 키 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-35#portrait-photography-35)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-27)
 
@@ -570,7 +571,7 @@ candid street portrait, hard directional key light with subtle fill, wide angle,
 ```
 
 <a id="portrait-photography-36"></a>
-### 139. 기업 프로필 사진, 골든아워 역광
+### 165. 기업 프로필 사진, 골든아워 역광
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-36#portrait-photography-36)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-28)
 
@@ -583,7 +584,7 @@ corporate headshot, golden hour backlight, 85mm lens, shallow depth of field, 16
 ```
 
 <a id="portrait-photography-37"></a>
-### 140. 일본 사무실 여성 실사와 스마트폰 스냅 비교
+### 166. 일본 사무실 여성 실사와 스마트폰 스냅 비교
 
 작성자 [@buusk4](https://x.com/buusk4) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-37#portrait-photography-37)** · [원본 게시물](https://x.com/buusk4/status/2118543259257712714)
 
@@ -600,7 +601,7 @@ corporate headshot, golden hour backlight, 85mm lens, shallow depth of field, 16
 ```
 
 <a id="portrait-photography-38"></a>
-### 141. 70년대 할리우드 스포트라이트 빈티지 스튜디오 인물화
+### 167. 70년대 할리우드 스포트라이트 빈티지 스튜디오 인물화
 
 작성자 [@mehvishs25](https://x.com/mehvishs25) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-38#portrait-photography-38)** · [원본 게시물](https://x.com/mehvishs25/status/2123408161449418956)
 
@@ -630,7 +631,7 @@ Maintain the reference woman's exact identity throughout. No cartoon features, n
 ```
 
 <a id="portrait-photography-39"></a>
-### 142. 다크 스모크 링라이트 스트리트 패션 인물 사진
+### 168. 다크 스모크 링라이트 스트리트 패션 인물 사진
 
 작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-39#portrait-photography-39)** · [원본 게시물](https://x.com/Naiknelofar788/status/2118922441032700283)
 
@@ -664,7 +665,7 @@ Different face, altered identity, distorted facial features, artificial whitenin
 ```
 
 <a id="portrait-photography-40"></a>
-### 143. 진홍빛 측면광 미니멀 패션 화보 인물 사진
+### 169. 진홍빛 측면광 미니멀 패션 화보 인물 사진
 
 작성자 [@saniaspeaks_](https://x.com/saniaspeaks_) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-40#portrait-photography-40)** · [원본 게시물](https://x.com/saniaspeaks_/status/2119391748426469769)
 
@@ -689,7 +690,7 @@ Negative Prompt: Cartoon, anime, plastic skin, excessive retouching, distorted h
 ```
 
 <a id="portrait-photography-41"></a>
-### 144. 빛바랜 1970년대 빈티지 슬라이드 필름 인물 변환
+### 170. 빛바랜 1970년대 빈티지 슬라이드 필름 인물 변환
 
 작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-41#portrait-photography-41)** · [원본 게시물](https://x.com/Naiknelofar788/status/2124000845410730443)
 
@@ -702,7 +703,7 @@ Preserve the subject’s likeness and surroundings from the reference image, res
 ```
 
 <a id="portrait-photography-42"></a>
-### 145. 얼굴에 시안 손글씨 빛이 투사된 클로즈업 인물화
+### 171. 얼굴에 시안 손글씨 빛이 투사된 클로즈업 인물화
 
 작성자 [@iamsofiaijaz](https://x.com/iamsofiaijaz) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-42#portrait-photography-42)** · [원본 게시물](https://x.com/iamsofiaijaz/status/2118561558511132918)
 
@@ -712,6 +713,33 @@ Preserve the subject’s likeness and surroundings from the reference image, res
 
 ```text
 A cinematic, ultra-realistic close-up portrait of a young woman with wet, tousled dark hair and luminous skin, staring directly into the camera with an intense, introspective expression. Glowing cyan handwritten text and symbols are projected across her face, neck, and shoulders, resembling poetic phrases, equations, and abstract handwriting. The light reflections shimmer on her damp skin, creating a futuristic, cyber-poetry aesthetic. Dark,moody background with soft shadows, shallow depth of field, sharp focus on the eyes, high contrast lighting, teal and blue color palette, hyper-detailed skin texture, photorealistic, dramatic atmosphere, cyberpunk meets fine-art portrait photography, 8K quality, cinematic lighting.
+```
+
+<a id="portrait-photography-43"></a>
+### 172. 일상 사물을 기발한 공간으로 바꾸는 미니어처 디오라마
+
+작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-43#portrait-photography-43)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2120926383442735351)
+
+어떠한 사물이나 장소도 특유의 질감과 형태를 살린 미니어처 환경으로 재해석하고, 그 위에서 살아 움직이는 작은 사람들과 스토리텔링을 더합니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-43#portrait-photography-43"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/portrait-photography-43.webp" width="480" alt="일상 사물을 기발한 공간으로 바꾸는 미니어처 디오라마 – GPT Image 2.6"></a>
+
+**프롬프트:**
+
+```text
+THE MINIATURE WORLD | UNIVERSAL CREATIVE DIORAMA GENERATOR
+
+Create an extraordinary, photorealistic miniature diorama based on [TYPE YOUR SUBJECT, OBJECT, PLACE, ANIMAL, ACTIVITY, OR IDEA HERE].
+
+Reimagine the subject through creative visual storytelling, transforming its natural shape, features, textures, or surroundings into an imaginative miniature environment. Introduce tiny, realistic human figures, animals, vehicles, structures, or other relevant elements wherever they enhance the concept. Make them interact naturally with the environment, creating a clever and engaging visual narrative.
+
+Use artistic imagination to develop unexpected visual metaphors, playful scale contrasts, and intricate miniature details. Preserve the recognizable identity of the chosen subject while giving it an entirely fresh interpretation.
+
+Render everything with premium handcrafted diorama craftsmanship, realistic materials, precise miniature details, cinematic lighting, natural shadows, macro photography, and beautiful shallow depth of field. Use a clean, complementary background and a carefully composed perspective that makes the miniature world the clear focal point.
+
+Creative freedom: Adapt the entire scene to the chosen subject. Do not force unrelated elements, repetitive layouts, or predefined compositions. Every generation should have its own original concept, environment, storytelling, and visual arrangement.
+
+FINAL STYLE: Museum-quality miniature artistry, photorealistic macro photography, imaginative storytelling, exceptional craftsmanship, and a visually captivating result. Generate for repairing of the car
 ```
 
 [← README로 돌아가기](../README_ko.md)

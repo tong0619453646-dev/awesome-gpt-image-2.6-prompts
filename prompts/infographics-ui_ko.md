@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.6-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.6 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-364_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-407_cases-111111)](../README_ko.md#menu)
 [![Try GPT Image 2.6 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.6-on_APIKO-4F46E5)](https://apiko.app/ko/models/gpt-image-2.6-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=model_try)
 [![GPT Image 2.6 API docs](https://img.shields.io/badge/GPT_Image_2.6-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2.6-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=docs)
 
@@ -17,7 +17,7 @@
 
 # 📊 인포그래픽과 UI · Awesome GPT Image 2.6 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 48개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 56개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
 > 라벨까지 정해 둔 도해, 타임라인, 레시피 카드, 슬라이드, 앱 화면.
 
@@ -69,9 +69,17 @@
 - [세포 자가포식 조절 및 소포체 경로 도해](#infographics-ui-54)
 - [ADDIE 교수설계 5단계 순환 모델 도해](#infographics-ui-55)
 - [AI 기반 교육 3계층 프레임워크 도해](#infographics-ui-56)
+- [미니멀 건축 사진과 여백의 에디토리얼 포스터](#infographics-ui-57)
+- [밝은 톤의 추상 기하학 비주얼 아이덴티티 포스터](#infographics-ui-58)
+- [레트로 그린 헤드폰을 쓴 35mm 도심 스트리트 스냅](#infographics-ui-59)
+- [3도 실크스크린 가을 여행지 포스터](#infographics-ui-60)
+- [얼음과 물보라가 튀는 럭셔리 윈터 음료 3D 광고](#infographics-ui-61)
+- [2×2 빈티지 폴라로이드 여행 스크랩북 콜라주](#infographics-ui-62)
+- [목탄과 주홍빛의 일상 골목길 여행 포스터](#infographics-ui-63)
+- [4대 대멸종 사건의 2×2 '기하학적 영혼 다이어그램'](#infographics-ui-64)
 
 <a id="infographics-ui-01"></a>
-### 208. 전자동 커피머신 작동 인포그래픽
+### 241. 전자동 커피머신 작동 인포그래픽
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#explain-a-process-visually) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-01#infographics-ui-01)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#explain-a-process-visually)
 
@@ -88,7 +96,7 @@ I'd like to understand technically and visually the flow.
 ```
 
 <a id="infographics-ui-02"></a>
-### 209. 파머스 마켓 모바일 앱 화면
+### 242. 파머스 마켓 모바일 앱 화면
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#create-an-interface-preview) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-02#infographics-ui-02)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#create-an-interface-preview)
 
@@ -107,7 +115,7 @@ Place the UI mockup in an iPhone frame.
 ```
 
 <a id="infographics-ui-03"></a>
-### 210. 고등학생용 세포 호흡 도해
+### 243. 고등학생용 세포 호흡 도해
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#create-scientific-and-educational-visuals) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-03#infographics-ui-03)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#create-scientific-and-educational-visuals)
 
@@ -128,7 +136,7 @@ Avoid tiny text, extra decoration, or anything that makes the diagram hard to un
 ```
 
 <a id="infographics-ui-04"></a>
-### 211. 투자 피치덱 '시장 기회' 슬라이드
+### 244. 투자 피치덱 '시장 기회' 슬라이드
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#build-slides-diagrams-and-charts) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-04#infographics-ui-04)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#build-slides-diagrams-and-charts)
 
@@ -159,7 +167,7 @@ Avoid clip art, stock photography, gradients, shadows, decorative elements, or a
 ```
 
 <a id="infographics-ui-06"></a>
-### 212. 3단계 레시피 카드, 균일한 스튜디오 조명
+### 245. 3단계 레시피 카드, 균일한 스튜디오 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-06#infographics-ui-06)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-86)
 
@@ -172,7 +180,7 @@ three-step recipe card, even diffused studio light, 85mm lens, shallow depth of 
 ```
 
 <a id="infographics-ui-07"></a>
-### 213. 타임라인 인포그래픽, 안개와 림 라이트
+### 246. 타임라인 인포그래픽, 안개와 림 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-07#infographics-ui-07)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-87)
 
@@ -185,7 +193,7 @@ timeline infographic, volumetric fog with rim light, 85mm lens, shallow depth of
 ```
 
 <a id="infographics-ui-08"></a>
-### 214. 과학 단면도, 부드러운 창문 빛
+### 247. 과학 단면도, 부드러운 창문 빛
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-08#infographics-ui-08)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-88)
 
@@ -198,7 +206,7 @@ scientific cross-section, soft window light, 85mm lens, shallow depth of field, 
 ```
 
 <a id="infographics-ui-09"></a>
-### 215. 아이콘 비교 차트, 강한 키 라이트
+### 248. 아이콘 비교 차트, 강한 키 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-09#infographics-ui-09)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-89)
 
@@ -211,7 +219,7 @@ comparison chart with icons, hard directional key light with subtle fill, film g
 ```
 
 <a id="infographics-ui-11"></a>
-### 216. 3단계 레시피 카드, 무디한 로우키 조명
+### 249. 3단계 레시피 카드, 무디한 로우키 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-11#infographics-ui-11)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-91)
 
@@ -224,7 +232,7 @@ three-step recipe card, moody low-key lighting, isometric 3D render look, 3:4 co
 ```
 
 <a id="infographics-ui-12"></a>
-### 217. 타임라인 인포그래픽, 균일한 스튜디오 조명
+### 250. 타임라인 인포그래픽, 균일한 스튜디오 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-12#infographics-ui-12)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-92)
 
@@ -237,7 +245,7 @@ timeline infographic, even diffused studio light, isometric 3D render look, 4:5 
 ```
 
 <a id="infographics-ui-13"></a>
-### 218. 과학 단면도, 안개와 림 라이트
+### 251. 과학 단면도, 안개와 림 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-13#infographics-ui-13)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-93)
 
@@ -250,7 +258,7 @@ scientific cross-section, volumetric fog with rim light, isometric 3D render loo
 ```
 
 <a id="infographics-ui-14"></a>
-### 219. 아이콘 비교 차트, 부드러운 창문 빛
+### 252. 아이콘 비교 차트, 부드러운 창문 빛
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-14#infographics-ui-14)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-94)
 
@@ -263,7 +271,7 @@ comparison chart with icons, soft window light, top-down flat lay, 16:9 composit
 ```
 
 <a id="infographics-ui-16"></a>
-### 220. 3단계 레시피 카드, 골든아워 역광
+### 253. 3단계 레시피 카드, 골든아워 역광
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-16#infographics-ui-16)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-96)
 
@@ -276,7 +284,7 @@ three-step recipe card, golden hour backlight, wide angle, architectural composi
 ```
 
 <a id="infographics-ui-17"></a>
-### 221. 타임라인 인포그래픽, 무디한 로우키 조명
+### 254. 타임라인 인포그래픽, 무디한 로우키 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-17#infographics-ui-17)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-97)
 
@@ -289,7 +297,7 @@ timeline infographic, moody low-key lighting, wide angle, architectural composit
 ```
 
 <a id="infographics-ui-18"></a>
-### 222. 과학 단면도, 균일한 스튜디오 조명
+### 255. 과학 단면도, 균일한 스튜디오 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-18#infographics-ui-18)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-98)
 
@@ -302,7 +310,7 @@ scientific cross-section, even diffused studio light, wide angle, architectural 
 ```
 
 <a id="infographics-ui-21"></a>
-### 223. 3단계 레시피 카드, 강한 키 라이트
+### 256. 3단계 레시피 카드, 강한 키 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-21#infographics-ui-21)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-101)
 
@@ -315,7 +323,7 @@ three-step recipe card, hard directional key light with subtle fill, 85mm lens, 
 ```
 
 <a id="infographics-ui-22"></a>
-### 224. 타임라인 인포그래픽, 골든아워 역광
+### 257. 타임라인 인포그래픽, 골든아워 역광
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-22#infographics-ui-22)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-102)
 
@@ -328,7 +336,7 @@ timeline infographic, golden hour backlight, 85mm lens, shallow depth of field, 
 ```
 
 <a id="infographics-ui-23"></a>
-### 225. 과학 단면도, 무디한 로우키 조명
+### 258. 과학 단면도, 무디한 로우키 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-23#infographics-ui-23)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-103)
 
@@ -341,7 +349,7 @@ scientific cross-section, moody low-key lighting, 85mm lens, shallow depth of fi
 ```
 
 <a id="infographics-ui-26"></a>
-### 226. 3단계 레시피 카드, 부드러운 창문 빛
+### 259. 3단계 레시피 카드, 부드러운 창문 빛
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-26#infographics-ui-26)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-106)
 
@@ -354,7 +362,7 @@ three-step recipe card, soft window light, isometric 3D render look, 16:9 compos
 ```
 
 <a id="infographics-ui-27"></a>
-### 227. 타임라인 인포그래픽, 강한 키 라이트
+### 260. 타임라인 인포그래픽, 강한 키 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-27#infographics-ui-27)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-107)
 
@@ -367,7 +375,7 @@ timeline infographic, hard directional key light with subtle fill, isometric 3D 
 ```
 
 <a id="infographics-ui-28"></a>
-### 228. 과학 단면도, 골든아워 역광
+### 261. 과학 단면도, 골든아워 역광
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-28#infographics-ui-28)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-108)
 
@@ -380,7 +388,7 @@ scientific cross-section, golden hour backlight, isometric 3D render look, 1:1 c
 ```
 
 <a id="infographics-ui-29"></a>
-### 229. 아이콘 비교 차트, 무디한 로우키 조명
+### 262. 아이콘 비교 차트, 무디한 로우키 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-29#infographics-ui-29)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-109)
 
@@ -393,7 +401,7 @@ comparison chart with icons, moody low-key lighting, top-down flat lay, 3:4 comp
 ```
 
 <a id="infographics-ui-31"></a>
-### 230. 3단계 레시피 카드, 안개와 림 라이트
+### 263. 3단계 레시피 카드, 안개와 림 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-31#infographics-ui-31)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-111)
 
@@ -406,7 +414,7 @@ three-step recipe card, volumetric fog with rim light, wide angle, architectural
 ```
 
 <a id="infographics-ui-32"></a>
-### 231. 타임라인 인포그래픽, 부드러운 창문 빛
+### 264. 타임라인 인포그래픽, 부드러운 창문 빛
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-32#infographics-ui-32)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-112)
 
@@ -419,7 +427,7 @@ timeline infographic, soft window light, wide angle, architectural composition, 
 ```
 
 <a id="infographics-ui-33"></a>
-### 232. 합성곱 신경망(CNN) 구조 모식도
+### 265. 합성곱 신경망(CNN) 구조 모식도
 
 작성자 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-33#infographics-ui-33)** · [원본 게시물](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/ai-computing/cnn-architecture-en.jpg)
 
@@ -436,7 +444,7 @@ Style: journal-style schematic diagram. Clean flat vector graphics on a white ba
 ```
 
 <a id="infographics-ui-34"></a>
-### 233. 6단계 데이터 어노테이션 파이프라인 워크플로우
+### 266. 6단계 데이터 어노테이션 파이프라인 워크플로우
 
 작성자 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-34#infographics-ui-34)** · [원본 게시물](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/ai-computing/data-annotation-pipeline-en.jpg)
 
@@ -459,7 +467,7 @@ Style: journal-style experimental workflow figure. Clean flat vector icons on a 
 ```
 
 <a id="infographics-ui-35"></a>
-### 234. 연속 흐름 화학 반응 장치 도해
+### 267. 연속 흐름 화학 반응 장치 도해
 
 작성자 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-35#infographics-ui-35)** · [원본 게시물](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/chemistry-instruments/continuous-flow-chemistry-en.jpg)
 
@@ -482,7 +490,7 @@ Style: journal-style scientific illustration. Clean semi-realistic vector illust
 ```
 
 <a id="infographics-ui-36"></a>
-### 235. 스즈키 교차 짝지음 촉매 순환 회로도
+### 268. 스즈키 교차 짝지음 촉매 순환 회로도
 
 작성자 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-36#infographics-ui-36)** · [원본 게시물](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/chemistry-instruments/cross-coupling-cycle-en.jpg)
 
@@ -502,7 +510,7 @@ Style: journal-style schematic diagram. Clean flat vector graphics on a white ba
 ```
 
 <a id="infographics-ui-37"></a>
-### 236. 탄소 포집 및 저장(CCS) 단면 도해
+### 269. 탄소 포집 및 저장(CCS) 단면 도해
 
 작성자 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-37#infographics-ui-37)** · [원본 게시물](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/earth-environment/carbon-capture-storage-en.jpg)
 
@@ -525,7 +533,7 @@ Style: journal-style scientific illustration. Clean semi-realistic vector illust
 ```
 
 <a id="infographics-ui-38"></a>
-### 237. 지구 탄소 순환 단면 인포그래픽
+### 270. 지구 탄소 순환 단면 인포그래픽
 
 작성자 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-38#infographics-ui-38)** · [원본 게시물](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/earth-environment/carbon-cycle-en.jpg)
 
@@ -541,7 +549,7 @@ Style: journal-style scientific illustration. Clean semi-realistic vector illust
 ```
 
 <a id="infographics-ui-39"></a>
-### 238. 자율주행 인지·판단·제어 시스템 도해
+### 271. 자율주행 인지·판단·제어 시스템 도해
 
 작성자 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-39#infographics-ui-39)** · [원본 게시물](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/engineering-systems/autonomous-driving-stack-en.jpg)
 
@@ -560,7 +568,7 @@ Style: journal-style schematic diagram. Clean flat vector graphics on a white ba
 ```
 
 <a id="infographics-ui-40"></a>
-### 239. 사장교 구조 건전성 모니터링 시스템 도해
+### 272. 사장교 구조 건전성 모니터링 시스템 도해
 
 작성자 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-40#infographics-ui-40)** · [원본 게시물](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/engineering-systems/bridge-health-monitoring-en.jpg)
 
@@ -582,7 +590,7 @@ Style: journal-style scientific illustration. Clean semi-realistic vector illust
 ```
 
 <a id="infographics-ui-41"></a>
-### 240. 마우스 종양 실험: 군 분리·투여·채취 워크플로우
+### 273. 마우스 종양 실험: 군 분리·투여·채취 워크플로우
 
 작성자 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-41#infographics-ui-41)** · [원본 게시물](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/experimental-workflow/mouse-model-dosing-en.jpg)
 
@@ -603,7 +611,7 @@ Style: journal-style experimental workflow figure. Clean flat vector icons on a 
 ```
 
 <a id="infographics-ui-42"></a>
-### 241. 16S rRNA 마이크로바이옴 시퀀싱 워크플로우
+### 274. 16S rRNA 마이크로바이옴 시퀀싱 워크플로우
 
 작성자 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-42#infographics-ui-42)** · [원본 게시물](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/experimental-workflow/16s-microbiome-en.jpg)
 
@@ -625,7 +633,7 @@ Style: journal-style experimental workflow figure. Clean flat vector icons on a 
 ```
 
 <a id="infographics-ui-43"></a>
-### 242. 고형암 표적 CAR-T 세포 치료 작용 도해
+### 275. 고형암 표적 CAR-T 세포 치료 작용 도해
 
 작성자 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-43#infographics-ui-43)** · [원본 게시물](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/graphical-abstract/car-t-solid-tumor-en.jpg)
 
@@ -644,7 +652,7 @@ Style: journal graphical-abstract illustration. Soft semi-realistic medical illu
 ```
 
 <a id="infographics-ui-44"></a>
-### 243. 항체-약물 접합체(ADC) 세포 사멸 기전 도해
+### 276. 항체-약물 접합체(ADC) 세포 사멸 기전 도해
 
 작성자 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-44#infographics-ui-44)** · [원본 게시물](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/graphical-abstract/antibody-drug-conjugate-en.jpg)
 
@@ -666,7 +674,7 @@ Style: journal graphical-abstract illustration. Soft semi-realistic medical illu
 ```
 
 <a id="infographics-ui-45"></a>
-### 244. 골 재생 3D 프린팅 조직공학 지지체 도해
+### 277. 골 재생 3D 프린팅 조직공학 지지체 도해
 
 작성자 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-45#infographics-ui-45)** · [원본 게시물](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/materials-energy/3d-printed-scaffold-en.jpg)
 
@@ -687,7 +695,7 @@ Style: journal-style scientific illustration. Clean semi-realistic vector illust
 ```
 
 <a id="infographics-ui-46"></a>
-### 245. 6단계 코인셀 배터리 조립 워크플로우
+### 278. 6단계 코인셀 배터리 조립 워크플로우
 
 작성자 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-46#infographics-ui-46)** · [원본 게시물](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/materials-energy/coin-cell-assembly-en.jpg)
 
@@ -710,7 +718,7 @@ Style: journal-style experimental workflow figure. Clean flat vector icons on a 
 ```
 
 <a id="infographics-ui-47"></a>
-### 246. 정상 뇌와 알츠하이머병 뇌 비교 의학 도해
+### 279. 정상 뇌와 알츠하이머병 뇌 비교 의학 도해
 
 작성자 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-47#infographics-ui-47)** · [원본 게시물](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/medical-illustration/alzheimers-brain-en.jpg)
 
@@ -728,7 +736,7 @@ Style: journal graphical-abstract illustration. Soft semi-realistic medical illu
 ```
 
 <a id="infographics-ui-48"></a>
-### 247. 폐포와 모세혈관의 가스 교환 의학 도해
+### 280. 폐포와 모세혈관의 가스 교환 의학 도해
 
 작성자 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-48#infographics-ui-48)** · [원본 게시물](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/medical-illustration/alveolar-gas-exchange-en.jpg)
 
@@ -745,7 +753,7 @@ Style: journal-style scientific illustration. Clean semi-realistic vector illust
 ```
 
 <a id="infographics-ui-49"></a>
-### 248. C3·C4 식물 잎 광합성 경로 비교 도해
+### 281. C3·C4 식물 잎 광합성 경로 비교 도해
 
 작성자 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-49#infographics-ui-49)** · [원본 게시물](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/plant-agriculture/c3-vs-c4-photosynthesis-en.jpg)
 
@@ -765,7 +773,7 @@ Style: journal-style scientific illustration. Clean semi-realistic vector illust
 ```
 
 <a id="infographics-ui-50"></a>
-### 249. 난괴법 기반 포장 시험 구획 배치도
+### 282. 난괴법 기반 포장 시험 구획 배치도
 
 작성자 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-50#infographics-ui-50)** · [원본 게시물](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/plant-agriculture/field-trial-rcbd-en.jpg)
 
@@ -781,7 +789,7 @@ Style: journal-style schematic diagram. Clean flat vector graphics on a white ba
 ```
 
 <a id="infographics-ui-51"></a>
-### 250. 기초연구에서 임상까지의 중개연구 경로
+### 283. 기초연구에서 임상까지의 중개연구 경로
 
 작성자 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-51#infographics-ui-51)** · [원본 게시물](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/research-design/bench-to-bedside-en.jpg)
 
@@ -800,7 +808,7 @@ Style: journal-style schematic diagram. Clean flat vector graphics on a white ba
 ```
 
 <a id="infographics-ui-52"></a>
-### 251. 후향적 환자-대조군 연구 설계 도해
+### 284. 후향적 환자-대조군 연구 설계 도해
 
 작성자 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-52#infographics-ui-52)** · [원본 게시물](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/research-design/case-control-design-en.jpg)
 
@@ -819,7 +827,7 @@ Style: journal-style schematic diagram. Clean flat vector graphics on a white ba
 ```
 
 <a id="infographics-ui-53"></a>
-### 252. cGAS-STING 선천면역 신호 전달 경로 도해
+### 285. cGAS-STING 선천면역 신호 전달 경로 도해
 
 작성자 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-53#infographics-ui-53)** · [원본 게시물](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/signaling-pathway/cgas-sting-en.jpg)
 
@@ -842,7 +850,7 @@ Style: journal-style scientific schematic. Clean flat vector illustration on a w
 ```
 
 <a id="infographics-ui-54"></a>
-### 253. 세포 자가포식 조절 및 소포체 경로 도해
+### 286. 세포 자가포식 조절 및 소포체 경로 도해
 
 작성자 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-54#infographics-ui-54)** · [원본 게시물](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/signaling-pathway/autophagy-en.jpg)
 
@@ -863,7 +871,7 @@ Style: journal-style scientific schematic. Clean flat vector illustration on a w
 ```
 
 <a id="infographics-ui-55"></a>
-### 254. ADDIE 교수설계 5단계 순환 모델 도해
+### 287. ADDIE 교수설계 5단계 순환 모델 도해
 
 작성자 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-55#infographics-ui-55)** · [원본 게시물](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/social-science/addie-model-en.jpg)
 
@@ -883,7 +891,7 @@ Style: journal-style schematic diagram. Clean flat vector graphics on a white ba
 ```
 
 <a id="infographics-ui-56"></a>
-### 255. AI 기반 교육 3계층 프레임워크 도해
+### 288. AI 기반 교육 3계층 프레임워크 도해
 
 작성자 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-56#infographics-ui-56)** · [원본 게시물](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/social-science/ai-enabled-education-framework-en.jpg)
 
@@ -902,6 +910,693 @@ Write each label only once in the whole figure.
 Labels, each used once, no other text: 【Learning data, Learner modeling, Adaptive recommendation, Automated feedback, AI tutor, Students and teachers, Ethics and privacy】.
 
 Style: journal-style schematic diagram. Clean flat vector graphics on a white background. Modules are rounded rectangles or simple icons with their short names inside; light pastel panels group related layers. Only 3-4 muted colors, each with one fixed meaning. Thin, uniform arrows show the flow of data, energy, material or influence; dashed arrows for indirect or feedback links. Sans-serif English labels only, each label appears exactly once, spelled exactly as given. No 3D rendering, no shadows, no glow, no cyberpunk or tech-background decoration, no photorealism.
+```
+
+<a id="infographics-ui-57"></a>
+### 289. 미니멀 건축 사진과 여백의 에디토리얼 포스터
+
+작성자 [@Maercihh](https://x.com/Maercihh) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-57#infographics-ui-57)** · [원본 게시물](https://x.com/Maercihh/status/2127394792141476137)
+
+상단 60%에 따스한 오후 빛의 35mm 필름 건축 사진을 배치하고, 아이보리 종이 여백 아래 작은 랜드마크 일러스트를 더한 3:4 포스터입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-57#infographics-ui-57"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-57.webp" width="320" alt="미니멀 건축 사진과 여백의 에디토리얼 포스터 – GPT Image 2.6"></a>
+
+> 📎 이 예시는 참조 이미지를 직접 올려야 합니다.
+
+**프롬프트:**
+
+```text
+{
+  "aspect_ratio": "3:4",
+  "style": "minimalist architectural editorial poster, cinematic photography paired with fine-art print design",
+  "reference_instructions": {
+    "use_uploaded_image": true,
+    "preserve_subject": true,
+    "preserve_architecture": true,
+    "preserve_recognizable_landmarks": true,
+    "preserve_original_composition": false,
+    "instruction": "Use the uploaded photograph as the primary reference. Accurately preserve the recognizable buildings, architecture, skyline, structures, and distinctive visual identity of the location while transforming it into a sophisticated minimalist poster composition."
+  },
+  "composition": {
+    "layout": "vertical editorial poster",
+    "structure": "two-part visual composition",
+    "top_section": {
+      "size": "approximately 60 percent of the canvas",
+      "content": "a realistic photographic view of the uploaded location",
+      "treatment": "warm late-afternoon sunlight, subtle film grain, natural atmospheric perspective, muted cinematic colors",
+      "framing": "wide architectural composition with the main landmark clearly visible",
+      "photographic_style": "35mm film photography, realistic textures, natural imperfections, soft sunlight and gentle shadows"
+    },
+    "middle_section": {
+      "transition": "large uninterrupted area of warm ivory textured paper",
+      "spacing": "generous negative space",
+      "divider": "no visible hard border, clean separation between photograph and artwork"
+    },
+    "bottom_section": {
+      "size": "approximately 35 percent of the canvas",
+      "content": "a miniature artistic reconstruction of the same cityscape or architecture",
+      "placement": "small, centered horizontally and positioned within the lower half",
+      "scale": "tiny architectural diorama-like composition surrounded by expansive empty space",
+      "style": "soft watercolor, gouache, muted architectural illustration, slightly faded vintage print",
+      "details": "retain the recognizable silhouettes and relative positions of the important structures while simplifying minor details"
+    }
+  },
+  "background": {
+    "color": "warm cream, ivory, pale beige",
+    "texture": "subtle fine-grain handmade paper texture, delicate fibers, vintage print imperfections",
+    "appearance": "matte, elegant, tactile, minimal"
+  },
+  "color_palette": {
+    "primary": [
+      "warm ivory",
+      "sand beige",
+      "muted terracotta",
+      "dusty blue",
+      "soft gray",
+      "faded olive"
+    ],
+    "saturation": "low to moderate",
+    "grading": "warm nostalgic film color grading"
+  },
+  "typography": {
+    "text": "CITY IN SOFT LIGHT.",
+    "placement": "centered beneath the miniature illustration",
+    "font_style": "elegant serif typography",
+    "letter_spacing": "wide tracking",
+    "font_size": "small and understated",
+    "color": "muted dark brown",
+    "alignment": "center",
+    "additional_text": "none"
+  },
+  "visual_mood": [
+    "quiet",
+    "nostalgic",
+    "minimalist",
+    "architectural",
+    "poetic",
+    "editorial",
+    "museum-quality"
+  ],
+  "lighting": {
+    "photographic_section": "soft golden-hour sunlight",
+    "illustration_section": "diffused warm light",
+    "shadows": "gentle and natural"
+  },
+  "rendering": {
+    "photorealism": "high in the upper photograph",
+    "illustration": "painterly and subtly imperfect in the lower miniature",
+    "texture": "visible paper grain throughout",
+    "quality": "premium art print, refined visual storytelling, sophisticated design magazine aesthetic"
+  },
+  "constraints": [
+    "Do not invent or replace the main architecture",
+    "Do not distort recognizable buildings",
+    "Keep the upper photograph realistic",
+    "The lower illustration must depict the same location as the photograph",
+    "The lower illustration should be significantly smaller than the upper photograph",
+    "Maintain large amounts of negative space",
+    "Avoid clutter",
+    "Avoid excessive decorative elements",
+    "Avoid modern graphic design clutter",
+    "No borders",
+    "No watermark",
+    "No extra text",
+    "No logos"
+  ]
+}
+```
+
+<a id="infographics-ui-58"></a>
+### 290. 밝은 톤의 추상 기하학 비주얼 아이덴티티 포스터
+
+작성자 [@Ziha_ai](https://x.com/Ziha_ai) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-58#infographics-ui-58)** · [원본 게시물](https://x.com/Ziha_ai/status/2122922665958899970)
+
+사진의 실루엣과 구도를 기하학적 해체와 네거티브 스페이스로 응축해 담백한 파스텔 톤의 2:3 심볼 포스터로 재탄생시킵니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-58#infographics-ui-58"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-58.webp" width="320" alt="밝은 톤의 추상 기하학 비주얼 아이덴티티 포스터 – GPT Image 2.6"></a>
+
+> 📎 이 예시는 참조 이미지를 직접 올려야 합니다.
+
+**프롬프트:**
+
+```text
+1Transform the uploaded photograph into a standalone, premium-quality 2:3 vertical design poster. The illustration presents an abstract visual symbol derived from the essence of the photographed subject.
+
+Make it in slightly light color palette
+
+Abstract Visual Identity
+
+Extract the photograph's essential visual identity: the subject's silhouette, structure, posture, and narrative relationships. Do not reproduce the entire object literally. Instead, distill these characteristics into a recognizable abstract visual symbol.
+
+Use geometric deconstruction, modular forms, linear structures, negative space, and symbolic abstraction to create a distinctive visual identity, similar to a core symbol found in high-end branding and experimental design systems.
+
+Focus on the subject's defining character rather than intricate details. Ensure the minimal graphic remains conceptually recognizable and connected to the original photograph.
+
+Visual Direction:
+
+Post-digital graphic design
+
+Deconstructed Swiss design
+
+Generative symbol systems
+
+Diagrammatic abstraction
+
+Incorporate geometric modules, fine lines, curved trajectories, grids, micro-symbols, numbering systems, and abstract nodes to construct a cohesive visual language.
+
+Explore the tension between:
+
+Order × Error
+
+Precision × Handmade Imperfection
+
+Digital × Analog
+
+Rationality × Emotion
+
+Achieve strong visual recognition with minimal elements. Avoid unnecessary complexity.
+
+Composition & Layout
+
+Maintain an extremely restrained composition. The abstract symbol should be the sole visual focal point, positioned centrally or slightly off-center, surrounded by generous negative space.
+
+Avoid multiple decorative icons or infographic-style layouts.
+
+The overall aesthetic should reference the visual identities of contemporary art institutions, architecture studios, experimental creative labels, and premium design brands.
+
+Typography & Micro-Details
+
+Typography should function only as a supporting system component, never as a dominant headline.
+
+Optional elements include:
+
+Small index numbers
+
+Minimal alphabetic codes
+
+Short descriptive phrases
+
+Subtle annotations connected to the symbol
+
+Use refined, understated typography inspired by archival systems, experimental publications, and technical documentation.
+
+Color System
+
+Extract the photograph's signature colors and reinterpret them as a cohesive brand color palette.
+
+Introduce a limited number of high-recognition accent colors as functional visual codes, such as:
+
+Teal
+
+Blue
+
+Magenta
+
+Orange
+
+Balance these with off-white, warm white, and neutral gray backgrounds.
+
+Colors should serve as functional identifiers rather than decoration. Avoid chaotic palettes, cheap neon aesthetics, and generic commercial gradients.
+
+Material & Print Texture
+
+Integrate subtle physical imperfections and analog printing characteristics, including:
+
+Xerox texture
+
+Risograph grain
+
+Print registration errors
+
+Scanner noise
+
+Subtle paper texture
+
+Introduce delicate print misalignment, grain, scanning artifacts, and imperfect edges to give the digital symbols the tactile quality of physical printed matter.
+
+Final Art Direction
+
+The final result should extract an independent and self-contained visual DNA from the original photograph.
+
+Create a refined, minimal, and culturally evocative abstract logo that communicates a strong identity through carefully controlled geometry, negative space, and a sophisticated visual system.
+
+The final poster should feel like a collectible piece of experimental graphic design from a contemporary art institution or independent design publication.
+
+Make it quality for the frame printing 50x70 centimeters
+```
+
+<a id="infographics-ui-59"></a>
+### 291. 레트로 그린 헤드폰을 쓴 35mm 도심 스트리트 스냅
+
+작성자 [@johnAGI168](https://x.com/johnAGI168) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-59#infographics-ui-59)** · [원본 게시물](https://x.com/johnAGI168/status/2118581030781382805)
+
+햇살 가득한 거리에서 흰 볼캡 챙을 들어 올리며 레트로 그린 유선 헤드폰과 데님 재킷을 매치한 여성의 눈높이 35mm 스트리트 스냅입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-59#infographics-ui-59"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-59.webp" width="320" alt="레트로 그린 헤드폰을 쓴 35mm 도심 스트리트 스냅 – GPT Image 2.6"></a>
+
+**프롬프트:**
+
+```text
+A cinematic 35mm street-snap photograph captured at eye level — a three-quarter medium portrait of a cool, stylish young East Asian woman on a sunlit urban sidewalk, turning in profile toward camera-left.
+
+She possesses top-tier model beauty with sharp facial features, defined cheekbones, amber-tinted eyes, and dark hair falling from beneath a clean white baseball cap as her right hand lifts the brim. She wears retro green metallic over-ear wired headphones, a silver dog-tag necklace, and a fitted white cropped tank top displaying athletic toned abs. An oversized light-wash blue denim trucker jacket drapes loosely off her shoulders, paired with low-rise baggy jeans and a black belt, her left hand casually tucked into her pocket.
+
+The setting is a vibrant metropolitan avenue in bright daylight. Natural afternoon sun creates soft rim lighting along her hair strands and denim fabric, with the bustling street and modern architecture softly blurred into natural depth of field behind her.
+
+Shot on a 35mm prime lens at f/2.2 with gentle highlight halation and fine organic film grain in an M1 street narrative register. Real human skin with visible fine pores, subtle natural warmth, and authentic heavy cotton denim weave — strictly no CGI, no 3D render, no plastic skin, no artificial smoothing, no waxy AI look.
+```
+
+<a id="infographics-ui-60"></a>
+### 292. 3도 실크스크린 가을 여행지 포스터
+
+작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-60#infographics-ui-60)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2126526376518033542)
+
+코팅 없는 순백 종이 위에 단 세 가지 잉크의 실크스크린 판화 기법과 부감 구도로 도시의 가을 정취를 담아낸 4:5 빈티지 여행 포스터입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-60#infographics-ui-60"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-60.webp" width="320" alt="3도 실크스크린 가을 여행지 포스터 – GPT Image 2.6"></a>
+
+**프롬프트:**
+
+```text
+THREE-INK AUTUMN TRAVEL POSTER | DESTINATION-INSPIRED SILKSCREEN PRINT
+
+Create an elegant, airy, three-ink silkscreen travel poster celebrating the autumn atmosphere of [Place], [City].
+
+FORMAT & COMPOSITION
+
+- Vertical 4:5 aspect ratio.
+- Pure-white, uncoated paper background.
+- Authentic vintage-inspired travel poster aesthetic with contemporary graphic design sensibility.
+- A carefully composed, elevated oblique viewpoint that reveals the character and spatial layout of the location.
+
+SCENE SELECTION & ENVIRONMENT
+
+Automatically select the most visually distinctive and authentic location within the destination that best captures its autumn identity. This could be a tree-lined avenue, historic garden path, riverside promenade, temple approach, traditional street or quiet neighborhood corner.
+
+Prioritize genuine local character over generic seasonal scenery. Preserve recognizable architecture, indigenous vegetation, characteristic landscape details and authentic spatial relationships. The location should feel unmistakably connected to its actual destination.
+
+Use a pathway, riverside edge, steps or paving patterns to create a natural diagonal leading line through the composition. Keep the horizon understated and minimize the sky to maintain visual focus.
+
+VISUAL HIERARCHY & DETAILS
+
+Make one distinctive local landmark, architectural feature or environmental element the primary focal point.
+
+Include a small number of contemporary people enjoying the autumn atmosphere, illustrated as understated, naturally proportioned figures in relaxed everyday poses. They should complement the scenery rather than dominate it.
+
+Introduce a nearby autumn branch entering from one corner of the composition, creating a subtle foreground frame. Balance the bold foliage shapes with generous negative space and an airy, uncluttered layout.
+
+THREE-INK SCREENPRINT TECHNIQUE
+
+Use exactly three opaque, destination-inspired ink colors, selected automatically to complement the location's authentic autumn vegetation and architectural palette.
+
+Create strong tonal separation through:
+
+- Crisp, interlocking stencil-cut color masses.
+- Selective ink overprinting and controlled color overlaps.
+- Subtle silkscreen mesh texture and authentic print grain.
+- Sparse, rhythmic leaf marks and simplified organic shapes.
+- Clean graphic edges with occasional natural ink imperfections.
+
+Reserve the original unprinted white paper for luminous highlights, architectural details, pathways and generous breathing space. Maintain a sophisticated balance between bold graphic shapes and delicate environmental details.
+
+TYPOGRAPHY
+
+Place the exact text "[City]" in the upper-left corner.
+
+Use a clean, SUIT-style sans-serif typeface in uppercase, Regular or Medium weight, with restrained letter spacing. Keep the typography small, precisely aligned and surrounded by sufficient negative space. It should feel like understated editorial titling rather than a dominant headline.
+
+ART DIRECTION
+
+Refined European travel-poster sensibility, Japanese-inspired graphic restraint, authentic three-color screenprinting, contemporary editorial composition, simplified architectural illustration, carefully balanced geometry and organic foliage.
+
+The final artwork should feel like a collectible destination poster produced by an independent print studio: artistic, location-specific, tactile, sophisticated and visually timeless.
+
+STRICT NEGATIVE CONSTRAINTS
+
+No additional lettering, captions, slogans, logos, borders, signatures or watermarks. No photorealistic rendering, 3D models, miniature models, dioramas, artificial landscapes, excessive detail, generic autumn scenery, gradients, glossy digital effects or additional ink colors.
+
+FINAL RESULT: An authentic, minimalist, three-ink autumn travel poster that captures the unmistakable atmosphere and visual identity of [Place], [City], while preserving the beauty of traditional silkscreen printing.
+```
+
+<a id="infographics-ui-61"></a>
+### 293. 얼음과 물보라가 튀는 럭셔리 윈터 음료 3D 광고
+
+작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-61#infographics-ui-61)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2125636346048053529)
+
+성애와 물방울이 맺힌 음료 병을 정중앙에 두고 역동적인 액체 스플래시와 반짝이는 얼음 결정이 폭발하는 프리미엄 3D 제품 캠페인 포스터입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-61#infographics-ui-61"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-61.webp" width="320" alt="얼음과 물보라가 튀는 럭셔리 윈터 음료 3D 광고 – GPT Image 2.6"></a>
+
+**프롬프트:**
+
+```text
+LUXURY WINTER BEVERAGE ADVERTISEMENT | CINEMATIC 3D PRODUCT CAMPAIGN
+
+Create a breathtaking, ultra-premium commercial advertising poster inspired by world-class beverage campaigns. The design should combine photorealistic product photography, cinematic winter fantasy, dramatic liquid splashes, sparkling ice, and sophisticated luxury advertising aesthetics.
+
+1. HERO PRODUCT & COMPOSITION
+
+Place a large, iconic [PRODUCT / BRAND NAME] bottle or product at the absolute center of the composition.
+
+- Make the product the dominant visual element.
+- Preserve authentic packaging, branding, typography, colors, proportions, and label details.
+- Cover the surface with realistic condensation droplets, frost, and tiny water beads.
+- Create dramatic reflections and realistic highlights.
+- Make the product appear exceptionally refreshing, cold, and irresistibly appealing.
+
+2. MAGICAL WINTER ENVIRONMENT
+
+Build an extraordinary frozen fantasy landscape surrounding the product.
+
+- Snow-covered mountains in the background.
+- Majestic ice castles with intricate frozen architecture.
+- Massive transparent icicles hanging from the upper edges.
+- Crystal-clear ice cubes scattered across the foreground.
+- Fresh powdery snow covering the landscape.
+- Floating snow particles and sparkling frost.
+- A dramatic red and icy-blue color palette with beautiful atmospheric lighting.
+
+3. DYNAMIC LIQUID EFFECTS
+
+Surround the product with spectacular, photorealistic liquid splashes.
+
+- Dynamic beverage splashes erupting around the bottle.
+- Individual droplets frozen in midair.
+- Realistic liquid transparency, reflections, and refraction.
+- Ice cubes interacting naturally with the splashing liquid.
+- High-speed commercial photography aesthetic.
+
+4. ADVERTISING TYPOGRAPHY & LAYOUT
+
+Design the poster like a premium international brand campaign.
+
+Top section:
+
+- Large, elegant brand logo.
+- A sophisticated advertising headline beneath it.
+- Beautiful serif and custom script typography.
+
+Left section: Include four visually distinct promotional information panels with circular icons, metallic borders, glossy red backgrounds, and white typography.
+
+Each panel should contain:
+
+- A short uppercase feature heading.
+- One concise supporting sentence.
+- A relevant minimalist icon.
+
+Bottom section: Add a dramatic curved, glossy red ribbon banner with a bold advertising slogan in elegant white typography.
+
+5. LIGHTING & VISUAL QUALITY
+
+- Professional commercial studio lighting.
+- Cinematic volumetric illumination.
+- Brilliant highlights and deep contrast.
+- Photorealistic materials and physically accurate reflections.
+- Intricate environmental details.
+- Premium 3D rendering combined with real product photography.
+- Exceptional sharpness and sophisticated color grading.
+
+6. FINAL DESIGN DIRECTION
+
+The finished artwork must look like an actual global advertising campaign created by an elite creative agency, not a generic AI-generated poster.
+
+Style: Hyper-realistic commercial photography, luxury product advertising, cinematic winter fantasy, premium 3D CGI, high-speed liquid photography, elaborate environmental storytelling.
+
+Aspect ratio: 4:5 vertical poster.
+
+Quality: Ultra-detailed, 8K visual quality, crisp typography, professional advertising art direction.
+
+Important: Maintain a clear visual hierarchy. The product must remain the hero, all text must be correctly spelled and readable, and every visual element must contribute to the overall advertising concept. Generate for fanta
+```
+
+<a id="infographics-ui-62"></a>
+### 294. 2×2 빈티지 폴라로이드 여행 스크랩북 콜라주
+
+작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-62#infographics-ui-62)** · [원본 게시물](https://x.com/Naiknelofar788/status/2128720834676359525)
+
+여행지의 스카이라인, 대표 랜드마크, 건축 디테일 등 네 가지 시선을 2×2 격자 즉석 폴라로이드 사진으로 엮은 빈티지 여행 콜라주입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-62#infographics-ui-62"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-62.webp" width="320" alt="2×2 빈티지 폴라로이드 여행 스크랩북 콜라주 – GPT Image 2.6"></a>
+
+**프롬프트:**
+
+```text
+Create a beautiful vintage-inspired travel scrapbook collage celebrating [CITY / COUNTRY / LANDMARK NAME], presented as four authentic instant Polaroid photographs arranged in a clean 2×2 grid.
+
+Each Polaroid should have a distinct photograph capturing a different perspective of the destination.
+
+POLAROID 1 – The City View
+A scenic panoramic view of [DESTINATION], capturing its recognizable skyline, rooftops, surrounding landscape or city atmosphere.
+
+POLAROID 2 – The Iconic Landmark
+A beautiful photograph of the destination’s most famous monument, architectural masterpiece or historical attraction, photographed from an interesting angle.
+
+POLAROID 3 – Architectural Beauty
+A closer, detailed photograph highlighting the unique architectural character, textures, colours and craftsmanship of the destination.
+
+POLAROID 4 – The Hidden Charm
+An artistic photograph of another recognizable attraction, charming street, cultural detail or beautiful corner that represents the destination.
+
+POLAROID DESIGN
+
+Four separate white instant-film frames.
+Authentic vintage Polaroid proportions.
+Slightly imperfect handmade scrapbook arrangement.
+Each photograph has its own white bottom margin.
+Add tiny handwritten captions such as “happy :)”, “wish you were here”, little hearts, flowers, suns and playful stick-figure doodles.
+Subtle faded film texture and soft vintage colours.
+Natural daylight and realistic photography.
+
+OVERALL AESTHETIC
+
+A nostalgic travel-journal mood, like someone collecting beautiful memories from a dream vacation. Minimalist, charming, personal and artistic.
+
+Use a clean white or very pale cream background. Keep the four photographs as the main focus.
+
+IMPORTANT: All four photographs must show real, recognizable places belonging to [DESTINATION]. Do not repeat the same landmark in every frame. Preserve authentic architecture and geographical identity.
+
+Vertical 4:5 composition, high-resolution, realistic travel photography.
+```
+
+<a id="infographics-ui-63"></a>
+### 295. 목탄과 주홍빛의 일상 골목길 여행 포스터
+
+작성자 [@Ziha_ai](https://x.com/Ziha_ai) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-63#infographics-ui-63)** · [원본 게시물](https://x.com/Ziha_ai/status/2127241926969872799)
+
+순백 종이 위에 목탄과 주홍빛 두 색으로 일상적인 골목 풍경을 전면에 두고, 건물 틈새 너머로 랜드마크를 은은하게 비추는 4:5 여행 포스터입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-63#infographics-ui-63"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-63.webp" width="320" alt="목탄과 주홍빛의 일상 골목길 여행 포스터 – GPT Image 2.6"></a>
+
+**프롬프트:**
+
+```text
+Create a collectible charcoal-and-vermilion travel poster of [City]. Vertical 4:5 on pure-white paper.
+
+Make an authentic everyday street the main subject, with [Landmark] appearing as a quiet discovery in the distance. If no landmark is specified, choose one recognizable local landmark.
+
+Select a plausible real viewpoint where the landmark can naturally be glimpsed between buildings, above rooftops or beyond a street bend. Preserve believable geography, architectural proportions and local street character. Let only part of the landmark appear if that feels more natural; keep it small but recognizable.
+
+Use an asymmetric human-height oblique view. Boldly crop one nearby everyday element—a café awning, tree trunk, shopfront or parked bicycle—along a foreground edge. Let paving, building corners and directional shadows lead the eye into the neighborhood.
+
+Include a few contemporary people engaged in ordinary local activities, with varied poses, spacing and scale. Keep the street lively without crowding it.
+
+Build depth with broad charcoal-black masses, soft rubbed grays, selective energetic pencil hatching and crisp erased highlights. Concentrate detail near the foreground and let distant architecture soften.
+
+Use one restrained vermilion accent on a naturally occurring nearby element, such as an umbrella, awning or vehicle. Keep the rest monochrome. Balance rich shadows with luminous white breathing room.
+
+The image should feel like a memorable walk through the city, with the landmark discovered gradually within the scene.
+
+Place “[City]” in small uppercase SUIT-style sans-serif at the upper left, Regular or Medium, with restrained tracking and ample clear space.
+
+Keep signs and inscriptions blank. No other lettering, logos, borders, signatures or watermarks. No yellowed paper, landmark collages, models, dioramas or surreal elements.
+```
+
+<a id="infographics-ui-64"></a>
+### 296. 4대 대멸종 사건의 2×2 '기하학적 영혼 다이어그램'
+
+작성자 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-64#infographics-ui-64)** · [원본 게시물](https://x.com/Gdgtify/status/2128860124328628695)
+
+대담한 검은 매스와 흐르는 그레이스케일 리본, 섬세한 건축 보조선만으로 4가지 대멸종 사건을 도식화한 16:9 2×2 모더니즘 다이어그램입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-64#infographics-ui-64"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-64.webp" width="480" alt="4대 대멸종 사건의 2×2 '기하학적 영혼 다이어그램' – GPT Image 2.6"></a>
+
+> 📎 이 예시는 참조 이미지를 직접 올려야 합니다.
+
+**프롬프트:**
+
+```text
+2x2 grid, 16:9, do this for 4 extinction level events
+Style = {
+<geometric_soul_diagram>
+CORE IDEA:
+Transform the subject into a radically simplified portrait, object, creature, or symbolic form made from bold black masses and sweeping grayscale bands, then surround it with delicate construction geometry that reveals an invisible emotional or conceptual system.
+The image should sit between:
+identity mark,
+architectural diagram,
+psychological portrait,
+modernist poster,
+and abstract data visualization.
+INPUT:
+Use the uploaded image as the sole subject reference when no written subject is supplied.
+Preserve:
+orientation,
+major silhouette,
+emotional posture,
+primary relationship,
+and key recognizable cues.
+Eliminate nearly all literal detail.
+</geometric_soul_diagram>
+<subject_reduction>
+Reduce the subject to approximately:
+3–8 solid masses
++
+1 sweeping directional structure
++
+1 enclosing geometric frame.
+Faces may become:
+blank negative space,
+one eye,
+one profile line,
+one simple mask-like form.
+Objects should become equally reduced.
+</subject_reduction>
+<flow_field>
+Generate one broad ribbon system emerging from or interacting with the subject.
+The ribbon represents the subject's primary hidden force.
+Infer from context:
+memory
+→ ribbon recedes backward
+ambition
+→ ribbon rises forward
+grief
+→ ribbon descends and folds
+tension
+→ ribbon twists tightly
+influence
+→ ribbon widens outward
+protection
+→ ribbon encloses
+conflict
+→ two ribbons cross
+transformation
+→ ribbon changes tone or splits
+uncertainty
+→ ribbon branches
+repetition
+→ ribbon loops
+communication
+→ ribbon links separate entities
+Do not add a ribbon merely because the style uses one.
+Its geometry must encode meaning.
+</flow_field>
+<construction_geometry>
+Build a quiet diagram around the subject using:
+circles,
+semi-circles,
+arcs,
+proportion lines,
+crosshairs,
+alignment points,
+tangent guides,
+dashed curves,
+modular grids.
+Use geometry to reveal:
+hierarchy,
+motion,
+balance,
+distance,
+influence,
+direction,
+relationship.
+Do not use generic golden-ratio graphics unless structurally justified.
+</construction_geometry>
+<symbolic_reduction>
+Convert secondary elements into ultra-simple symbols.
+Examples:
+architecture
+→ one silhouette
+technology
+→ one node or circuit mark
+nature
+→ one branch or tree line
+danger
+→ one angular interruption
+time
+→ one circular indicator
+communication
+→ one connecting trajectory
+scale
+→ nested circles
+movement
+→ repeated directional edge
+Keep the image intellectually rich through relationships, not quantity.
+</symbolic_reduction>
+<internal_ornament>
+Select only one small region of the subject for dense ornamental detail.
+This creates deliberate contrast between:
+enormous simplicity
+and
+microscopic complexity.
+The detailed zone may contain:
+spirals,
+tiny symbolic forms,
+micro-patterns,
+typography fragments,
+subject-derived icons,
+repeated motifs.
+Limit ornamental density to approximately 10–20% of the total composition.
+</internal_ornament>
+<negative_space>
+Use blank white space as an active shape.
+Negative space may create:
+face,
+body opening,
+path,
+secondary subject,
+internal symbol,
+conceptual divide.
+Prefer subtraction over adding lines.
+</negative_space>
+<palette>
+Primary:
+white,
+black,
+charcoal,
+medium gray.
+Optional:
+exactly one muted accent derived from the subject.
+Accent should identify only:
+one conceptual force,
+one focal point,
+or one transformation.
+</palette>
+<composition>
+Subject placed centrally or asymmetrically within one enclosing arc or capsule.
+Large empty background.
+Flowing band exits or bends around the frame.
+Construction lines remain delicate.
+Dense ornament confined to one focal zone.
+No conventional scenery.
+</composition>
+<finish>
+A quiet conceptual identity portrait that appears extremely minimal at first, but becomes progressively more intelligent the longer it is examined.
+It should feel like:
+a person's inner structure,
+an object's hidden logic,
+or a concept's emotional geometry
+has been diagrammed.
+</finish>
+<avoid>
+Avoid generic line-art portraiture.
+Avoid filling the subject with patterns everywhere.
+Avoid excessive geometric guides.
+Avoid realistic shading.
+Avoid decorative background objects.
+Avoid more than one accent color.
+Avoid text unless it performs structural work.
+Avoid arbitrary symmetry.
+Avoid losing the emotional gesture of the input.
+</avoid> }
 ```
 
 [← README로 돌아가기](../README_ko.md)

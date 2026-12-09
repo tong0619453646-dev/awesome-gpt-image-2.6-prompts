@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.6-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.6 プロンプト集" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-364_cases-111111)](../README_ja.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-407_cases-111111)](../README_ja.md#menu)
 [![Try GPT Image 2.6 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.6-on_APIKO-4F46E5)](https://apiko.app/ja/models/gpt-image-2.6-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=model_try)
 [![GPT Image 2.6 API docs](https://img.shields.io/badge/GPT_Image_2.6-API_docs-111111)](https://apiko.app/ja/docs/api-manual/image-series/gpt-image-2.6-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=docs)
 
@@ -17,7 +17,7 @@
 
 # 🎨 イラスト・3D · Awesome GPT Image 2.6 プロンプト集
 
-[← README に戻る](../README_ja.md) · このページには 62 件掲載しています。プロンプトは翻訳せず原文のままです。
+[← README に戻る](../README_ja.md) · このページには 68 件掲載しています。プロンプトは翻訳せず原文のままです。
 
 > 絵本、漫画のコマ、切り絵、粘土の胸像、質感表現。
 
@@ -83,9 +83,15 @@
 - [19世紀博物画風のドラゴンフルーツ植物図譜](#illustration-3d-63)
 - [ストップモーション風ミニチュア都市模型とインク落書き](#illustration-3d-64)
 - [実写写真から手描きスケッチの世界へ繋がる二重表現](#illustration-3d-65)
+- [大きな色面で簡略化したキャラアイコン風](#illustration-3d-66)
+- [20mm超広角のハイアングル自撮りPOV](#illustration-3d-67)
+- [モダン・ショートチャイナのスナップ＆雑誌タイポ](#illustration-3d-68)
+- [キャラ周囲の余白を守る現代アート風ペイントスプラッシュ](#illustration-3d-69)
+- [35mm映画カメラ風の肩車カップル・ポートレート](#illustration-3d-70)
+- [高層バルコニー夜景の姫ウルフボブ35mm映画スチル](#illustration-3d-71)
 
 <a id="illustration-3d-01"></a>
-### 146. 切り絵の優勝シーンを3段階の複雑度で
+### 173. 切り絵の優勝シーンを3段階の複雑度で
 
 作成者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#compare-complexity) · 2:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-01#illustration-3d-01)** · [元の投稿](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#compare-complexity)
 
@@ -100,7 +106,7 @@ A premium handcrafted layered paper-cut illustration of a football team celebrat
 ```
 
 <a id="illustration-3d-02"></a>
-### 147. 4コマ漫画：留守番するペット
+### 174. 4コマ漫画：留守番するペット
 
 作成者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#turn-a-story-into-a-comic-strip) · 2:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-02#illustration-3d-02)** · [元の投稿](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#turn-a-story-into-a-comic-strip)
 
@@ -119,7 +125,7 @@ Panel 4: The door opens. The pet is seated perfectly by the entrance, alert and 
 ```
 
 <a id="illustration-3d-04"></a>
-### 148. 雨の窓辺のアニメシーン、ゴールデンアワーの逆光
+### 175. 雨の窓辺のアニメシーン、ゴールデンアワーの逆光
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-04#illustration-3d-04)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-113)
 
@@ -132,7 +138,7 @@ anime rainy window scene, golden hour backlight, 85mm lens, shallow depth of fie
 ```
 
 <a id="illustration-3d-05"></a>
-### 149. 水彩のボタニカルアート、ムーディなローキー照明
+### 176. 水彩のボタニカルアート、ムーディなローキー照明
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-05#illustration-3d-05)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-114)
 
@@ -145,7 +151,7 @@ watercolor botanical study, moody low-key lighting, isometric 3D render look, 4:
 ```
 
 <a id="illustration-3d-06"></a>
-### 150. 切り絵の村の風景、フラットなスタジオ照明
+### 177. 切り絵の村の風景、フラットなスタジオ照明
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-06#illustration-3d-06)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-115)
 
@@ -158,7 +164,7 @@ paper-cut village landscape, even diffused studio light, 100mm macro, commercial
 ```
 
 <a id="illustration-3d-07"></a>
-### 151. ガッシュの絵本見開き、霧とリムライト
+### 178. ガッシュの絵本見開き、霧とリムライト
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-07#illustration-3d-07)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-116)
 
@@ -171,7 +177,7 @@ gouache children book spread, volumetric fog with rim light, isometric 3D render
 ```
 
 <a id="illustration-3d-08"></a>
-### 152. レトロな漫画のコマ、やわらかな窓光
+### 179. レトロな漫画のコマ、やわらかな窓光
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-08#illustration-3d-08)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-117)
 
@@ -184,7 +190,7 @@ retro manga panel, soft window light, 100mm macro, commercial product photograph
 ```
 
 <a id="illustration-3d-09"></a>
-### 153. 雨の窓辺のアニメシーン、硬いキーライト
+### 180. 雨の窓辺のアニメシーン、硬いキーライト
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-09#illustration-3d-09)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-118)
 
@@ -197,7 +203,7 @@ anime rainy window scene, hard directional key light with subtle fill, isometric
 ```
 
 <a id="illustration-3d-10"></a>
-### 154. 水彩のボタニカルアート、ゴールデンアワーの逆光
+### 181. 水彩のボタニカルアート、ゴールデンアワーの逆光
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-10#illustration-3d-10)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-119)
 
@@ -210,7 +216,7 @@ watercolor botanical study, golden hour backlight, wide angle, architectural com
 ```
 
 <a id="illustration-3d-11"></a>
-### 155. 切り絵の村の風景、ムーディなローキー照明
+### 182. 切り絵の村の風景、ムーディなローキー照明
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-11#illustration-3d-11)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-120)
 
@@ -223,7 +229,7 @@ paper-cut village landscape, moody low-key lighting, film grain, analog color sc
 ```
 
 <a id="illustration-3d-12"></a>
-### 156. ガッシュの絵本見開き、フラットなスタジオ照明
+### 183. ガッシュの絵本見開き、フラットなスタジオ照明
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-12#illustration-3d-12)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-121)
 
@@ -236,7 +242,7 @@ gouache children book spread, even diffused studio light, wide angle, architectu
 ```
 
 <a id="illustration-3d-13"></a>
-### 157. レトロな漫画のコマ、霧とリムライト
+### 184. レトロな漫画のコマ、霧とリムライト
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-13#illustration-3d-13)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-122)
 
@@ -249,7 +255,7 @@ retro manga panel, volumetric fog with rim light, film grain, analog color scien
 ```
 
 <a id="illustration-3d-14"></a>
-### 158. 雨の窓辺のアニメシーン、やわらかな窓光
+### 185. 雨の窓辺のアニメシーン、やわらかな窓光
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-14#illustration-3d-14)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-123)
 
@@ -262,7 +268,7 @@ anime rainy window scene, soft window light, wide angle, architectural compositi
 ```
 
 <a id="illustration-3d-15"></a>
-### 159. 水彩のボタニカルアート、硬いキーライト
+### 186. 水彩のボタニカルアート、硬いキーライト
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-15#illustration-3d-15)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-124)
 
@@ -275,7 +281,7 @@ watercolor botanical study, hard directional key light with subtle fill, 85mm le
 ```
 
 <a id="illustration-3d-16"></a>
-### 160. 切り絵の村の風景、ゴールデンアワーの逆光
+### 187. 切り絵の村の風景、ゴールデンアワーの逆光
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-16#illustration-3d-16)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-125)
 
@@ -288,7 +294,7 @@ paper-cut village landscape, golden hour backlight, top-down flat lay, 3:4 compo
 ```
 
 <a id="illustration-3d-17"></a>
-### 161. ガッシュの絵本見開き、ムーディなローキー照明
+### 188. ガッシュの絵本見開き、ムーディなローキー照明
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-17#illustration-3d-17)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-126)
 
@@ -301,7 +307,7 @@ gouache children book spread, moody low-key lighting, 85mm lens, shallow depth o
 ```
 
 <a id="illustration-3d-18"></a>
-### 162. レトロな漫画のコマ、フラットなスタジオ照明
+### 189. レトロな漫画のコマ、フラットなスタジオ照明
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-18#illustration-3d-18)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-127)
 
@@ -314,7 +320,7 @@ retro manga panel, even diffused studio light, top-down flat lay, 2:3 compositio
 ```
 
 <a id="illustration-3d-19"></a>
-### 163. 雨の窓辺のアニメシーン、霧とリムライト
+### 190. 雨の窓辺のアニメシーン、霧とリムライト
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-19#illustration-3d-19)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-128)
 
@@ -327,7 +333,7 @@ anime rainy window scene, volumetric fog with rim light, 85mm lens, shallow dept
 ```
 
 <a id="illustration-3d-20"></a>
-### 164. 水彩のボタニカルアート、やわらかな窓光
+### 191. 水彩のボタニカルアート、やわらかな窓光
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-20#illustration-3d-20)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-129)
 
@@ -340,7 +346,7 @@ watercolor botanical study, soft window light, isometric 3D render look, 4:3 com
 ```
 
 <a id="illustration-3d-21"></a>
-### 165. 切り絵の村の風景、硬いキーライト
+### 192. 切り絵の村の風景、硬いキーライト
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-21#illustration-3d-21)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-130)
 
@@ -353,7 +359,7 @@ paper-cut village landscape, hard directional key light with subtle fill, 100mm 
 ```
 
 <a id="illustration-3d-22"></a>
-### 166. ガッシュの絵本見開き、ゴールデンアワーの逆光
+### 193. ガッシュの絵本見開き、ゴールデンアワーの逆光
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-22#illustration-3d-22)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-131)
 
@@ -366,7 +372,7 @@ gouache children book spread, golden hour backlight, isometric 3D render look, 3
 ```
 
 <a id="illustration-3d-24"></a>
-### 167. 雨の窓辺のアニメシーン、フラットなスタジオ照明
+### 194. 雨の窓辺のアニメシーン、フラットなスタジオ照明
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-24#illustration-3d-24)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-133)
 
@@ -379,7 +385,7 @@ anime rainy window scene, even diffused studio light, isometric 3D render look, 
 ```
 
 <a id="illustration-3d-25"></a>
-### 168. 水彩のボタニカルアート、霧とリムライト
+### 195. 水彩のボタニカルアート、霧とリムライト
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-25#illustration-3d-25)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-134)
 
@@ -392,7 +398,7 @@ watercolor botanical study, volumetric fog with rim light, wide angle, architect
 ```
 
 <a id="illustration-3d-26"></a>
-### 169. 切り絵の村の風景、やわらかな窓光
+### 196. 切り絵の村の風景、やわらかな窓光
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-26#illustration-3d-26)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-135)
 
@@ -405,7 +411,7 @@ paper-cut village landscape, soft window light, film grain, analog color science
 ```
 
 <a id="illustration-3d-27"></a>
-### 170. ガッシュの絵本見開き、硬いキーライト
+### 197. ガッシュの絵本見開き、硬いキーライト
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-27#illustration-3d-27)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-136)
 
@@ -418,7 +424,7 @@ gouache children book spread, hard directional key light with subtle fill, wide 
 ```
 
 <a id="illustration-3d-28"></a>
-### 171. レトロな漫画のコマ、ゴールデンアワーの逆光
+### 198. レトロな漫画のコマ、ゴールデンアワーの逆光
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-28#illustration-3d-28)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-137)
 
@@ -431,7 +437,7 @@ retro manga panel, golden hour backlight, film grain, analog color science, 3:4 
 ```
 
 <a id="illustration-3d-29"></a>
-### 172. 雨の窓辺のアニメシーン、ムーディなローキー照明
+### 199. 雨の窓辺のアニメシーン、ムーディなローキー照明
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-29#illustration-3d-29)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-138)
 
@@ -444,7 +450,7 @@ anime rainy window scene, moody low-key lighting, wide angle, architectural comp
 ```
 
 <a id="illustration-3d-30"></a>
-### 173. 水彩のボタニカルアート、フラットなスタジオ照明
+### 200. 水彩のボタニカルアート、フラットなスタジオ照明
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-30#illustration-3d-30)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-139)
 
@@ -457,7 +463,7 @@ watercolor botanical study, even diffused studio light, 85mm lens, shallow depth
 ```
 
 <a id="illustration-3d-31"></a>
-### 174. 切り絵の村の風景、霧とリムライト
+### 201. 切り絵の村の風景、霧とリムライト
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-31#illustration-3d-31)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-140)
 
@@ -470,7 +476,7 @@ paper-cut village landscape, volumetric fog with rim light, top-down flat lay, 1
 ```
 
 <a id="illustration-3d-32"></a>
-### 175. ガラスプリズムの静物、硬いキーライト
+### 202. ガラスプリズムの静物、硬いキーライト
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-32#illustration-3d-32)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-141)
 
@@ -483,7 +489,7 @@ glass prism still life, hard directional key light with subtle fill, isometric 3
 ```
 
 <a id="illustration-3d-33"></a>
-### 176. 粘土のキャラクター胸像、ゴールデンアワーの逆光
+### 203. 粘土のキャラクター胸像、ゴールデンアワーの逆光
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-33#illustration-3d-33)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-142)
 
@@ -496,7 +502,7 @@ clay character bust, golden hour backlight, top-down flat lay, 4:5 composition, 
 ```
 
 <a id="illustration-3d-34"></a>
-### 177. 液体クロームのレタリング、ムーディなローキー照明
+### 204. 液体クロームのレタリング、ムーディなローキー照明
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-34#illustration-3d-34)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-143)
 
@@ -509,7 +515,7 @@ liquid chrome lettering, moody low-key lighting, top-down flat lay, 2:3 composit
 ```
 
 <a id="illustration-3d-35"></a>
-### 178. 布のドレープ習作、フラットなスタジオ照明
+### 205. 布のドレープ習作、フラットなスタジオ照明
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-35#illustration-3d-35)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-144)
 
@@ -522,7 +528,7 @@ fabric drape study, even diffused studio light, 85mm lens, shallow depth of fiel
 ```
 
 <a id="illustration-3d-36"></a>
-### 179. 鉱物テクスチャのクローズアップ、霧とリムライト
+### 206. 鉱物テクスチャのクローズアップ、霧とリムライト
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-36#illustration-3d-36)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-145)
 
@@ -535,7 +541,7 @@ macro mineral texture, volumetric fog with rim light, film grain, analog color s
 ```
 
 <a id="illustration-3d-37"></a>
-### 180. ガラスプリズムの静物、やわらかな窓光
+### 207. ガラスプリズムの静物、やわらかな窓光
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-37#illustration-3d-37)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-146)
 
@@ -548,7 +554,7 @@ glass prism still life, soft window light, wide angle, architectural composition
 ```
 
 <a id="illustration-3d-38"></a>
-### 181. 粘土のキャラクター胸像、硬いキーライト
+### 208. 粘土のキャラクター胸像、硬いキーライト
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-38#illustration-3d-38)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-147)
 
@@ -561,7 +567,7 @@ clay character bust, hard directional key light with subtle fill, 100mm macro, c
 ```
 
 <a id="illustration-3d-39"></a>
-### 182. 液体クロームのレタリング、ゴールデンアワーの逆光
+### 209. 液体クロームのレタリング、ゴールデンアワーの逆光
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-39#illustration-3d-39)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-148)
 
@@ -574,7 +580,7 @@ liquid chrome lettering, golden hour backlight, 100mm macro, commercial product 
 ```
 
 <a id="illustration-3d-40"></a>
-### 183. 布のドレープ習作、ムーディなローキー照明
+### 210. 布のドレープ習作、ムーディなローキー照明
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-40#illustration-3d-40)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-149)
 
@@ -587,7 +593,7 @@ fabric drape study, moody low-key lighting, isometric 3D render look, 2:3 compos
 ```
 
 <a id="illustration-3d-41"></a>
-### 184. 鉱物テクスチャのクローズアップ、フラットなスタジオ照明
+### 211. 鉱物テクスチャのクローズアップ、フラットなスタジオ照明
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-41#illustration-3d-41)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-150)
 
@@ -600,7 +606,7 @@ macro mineral texture, even diffused studio light, top-down flat lay, 16:9 compo
 ```
 
 <a id="illustration-3d-42"></a>
-### 185. ガラスプリズムの静物、霧とリムライト
+### 212. ガラスプリズムの静物、霧とリムライト
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-42#illustration-3d-42)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-151)
 
@@ -613,7 +619,7 @@ glass prism still life, volumetric fog with rim light, 85mm lens, shallow depth 
 ```
 
 <a id="illustration-3d-43"></a>
-### 186. 粘土のキャラクター胸像、やわらかな窓光
+### 213. 粘土のキャラクター胸像、やわらかな窓光
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-43#illustration-3d-43)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-152)
 
@@ -626,7 +632,7 @@ clay character bust, soft window light, film grain, analog color science, 1:1 co
 ```
 
 <a id="illustration-3d-44"></a>
-### 187. 液体クロームのレタリング、硬いキーライト
+### 214. 液体クロームのレタリング、硬いキーライト
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-44#illustration-3d-44)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-153)
 
@@ -639,7 +645,7 @@ liquid chrome lettering, hard directional key light with subtle fill, film grain
 ```
 
 <a id="illustration-3d-45"></a>
-### 188. 布のドレープ習作、ゴールデンアワーの逆光
+### 215. 布のドレープ習作、ゴールデンアワーの逆光
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-45#illustration-3d-45)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-154)
 
@@ -652,7 +658,7 @@ fabric drape study, golden hour backlight, wide angle, architectural composition
 ```
 
 <a id="illustration-3d-46"></a>
-### 189. 鉱物テクスチャのクローズアップ、ムーディなローキー照明
+### 216. 鉱物テクスチャのクローズアップ、ムーディなローキー照明
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-46#illustration-3d-46)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-155)
 
@@ -665,7 +671,7 @@ macro mineral texture, moody low-key lighting, 100mm macro, commercial product p
 ```
 
 <a id="illustration-3d-47"></a>
-### 190. ガラスプリズムの静物、フラットなスタジオ照明
+### 217. ガラスプリズムの静物、フラットなスタジオ照明
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-47#illustration-3d-47)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-156)
 
@@ -678,7 +684,7 @@ glass prism still life, even diffused studio light, isometric 3D render look, 16
 ```
 
 <a id="illustration-3d-48"></a>
-### 191. 粘土のキャラクター胸像、霧とリムライト
+### 218. 粘土のキャラクター胸像、霧とリムライト
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-48#illustration-3d-48)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-157)
 
@@ -691,7 +697,7 @@ clay character bust, volumetric fog with rim light, top-down flat lay, 4:3 compo
 ```
 
 <a id="illustration-3d-49"></a>
-### 192. 液体クロームのレタリング、やわらかな窓光
+### 219. 液体クロームのレタリング、やわらかな窓光
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-49#illustration-3d-49)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-158)
 
@@ -704,7 +710,7 @@ liquid chrome lettering, soft window light, top-down flat lay, 1:1 composition, 
 ```
 
 <a id="illustration-3d-50"></a>
-### 193. 布のドレープ習作、硬いキーライト
+### 220. 布のドレープ習作、硬いキーライト
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-50#illustration-3d-50)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-159)
 
@@ -717,7 +723,7 @@ fabric drape study, hard directional key light with subtle fill, 85mm lens, shal
 ```
 
 <a id="illustration-3d-51"></a>
-### 194. 鉱物テクスチャのクローズアップ、ゴールデンアワーの逆光
+### 221. 鉱物テクスチャのクローズアップ、ゴールデンアワーの逆光
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-51#illustration-3d-51)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-160)
 
@@ -730,7 +736,7 @@ macro mineral texture, golden hour backlight, film grain, analog color science, 
 ```
 
 <a id="illustration-3d-52"></a>
-### 195. ガラスプリズムの静物、ムーディなローキー照明
+### 222. ガラスプリズムの静物、ムーディなローキー照明
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-52#illustration-3d-52)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-161)
 
@@ -743,7 +749,7 @@ glass prism still life, moody low-key lighting, wide angle, architectural compos
 ```
 
 <a id="illustration-3d-53"></a>
-### 196. 粘土のキャラクター胸像、フラットなスタジオ照明
+### 223. 粘土のキャラクター胸像、フラットなスタジオ照明
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-53#illustration-3d-53)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-162)
 
@@ -756,7 +762,7 @@ clay character bust, even diffused studio light, 100mm macro, commercial product
 ```
 
 <a id="illustration-3d-54"></a>
-### 197. 液体クロームのレタリング、霧とリムライト
+### 224. 液体クロームのレタリング、霧とリムライト
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-54#illustration-3d-54)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-163)
 
@@ -769,7 +775,7 @@ liquid chrome lettering, volumetric fog with rim light, 100mm macro, commercial 
 ```
 
 <a id="illustration-3d-55"></a>
-### 198. 布のドレープ習作、やわらかな窓光
+### 225. 布のドレープ習作、やわらかな窓光
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-55#illustration-3d-55)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-164)
 
@@ -782,7 +788,7 @@ fabric drape study, soft window light, isometric 3D render look, 1:1 composition
 ```
 
 <a id="illustration-3d-56"></a>
-### 199. 鉱物テクスチャのクローズアップ、硬いキーライト
+### 226. 鉱物テクスチャのクローズアップ、硬いキーライト
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-56#illustration-3d-56)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-165)
 
@@ -795,7 +801,7 @@ macro mineral texture, hard directional key light with subtle fill, top-down fla
 ```
 
 <a id="illustration-3d-57"></a>
-### 200. ガラスプリズムの静物、ゴールデンアワーの逆光
+### 227. ガラスプリズムの静物、ゴールデンアワーの逆光
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-57#illustration-3d-57)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-166)
 
@@ -808,7 +814,7 @@ glass prism still life, golden hour backlight, 85mm lens, shallow depth of field
 ```
 
 <a id="illustration-3d-58"></a>
-### 201. 粘土のキャラクター胸像、ムーディなローキー照明
+### 228. 粘土のキャラクター胸像、ムーディなローキー照明
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-58#illustration-3d-58)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-167)
 
@@ -821,7 +827,7 @@ clay character bust, moody low-key lighting, film grain, analog color science, 2
 ```
 
 <a id="illustration-3d-59"></a>
-### 202. 液体クロームのレタリング、フラットなスタジオ照明
+### 229. 液体クロームのレタリング、フラットなスタジオ照明
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-59#illustration-3d-59)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-168)
 
@@ -834,7 +840,7 @@ liquid chrome lettering, even diffused studio light, film grain, analog color sc
 ```
 
 <a id="illustration-3d-60"></a>
-### 203. 写真と日本風レトロフラットイラストの二段ポスター
+### 230. 写真と日本風レトロフラットイラストの二段ポスター
 
 作成者 [@Just_sharon7](https://x.com/Just_sharon7) · 3:4 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-60#illustration-3d-60)** · [元の投稿](https://x.com/Just_sharon7/status/2125896985832288732)
 
@@ -867,7 +873,7 @@ Avoid: Award logos, gradients, 3D effects, excessive decoration, and generic tem
 ```
 
 <a id="illustration-3d-61"></a>
-### 204. 参照画像を日本誌風ミニマル水彩イラストに変換
+### 231. 参照画像を日本誌風ミニマル水彩イラストに変換
 
 作成者 [@Maercihh](https://x.com/Maercihh) · 4:5 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-61#illustration-3d-61)** · [元の投稿](https://x.com/Maercihh/status/2124501062627598678)
 
@@ -972,7 +978,7 @@ Avoid: Award logos, gradients, 3D effects, excessive decoration, and generic tem
 ```
 
 <a id="illustration-3d-63"></a>
-### 205. 19世紀博物画風のドラゴンフルーツ植物図譜
+### 232. 19世紀博物画風のドラゴンフルーツ植物図譜
 
 作成者 [@sipteaandcoffee](https://x.com/sipteaandcoffee) · 4:5 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-63#illustration-3d-63)** · [元の投稿](https://x.com/sipteaandcoffee/status/2123882892279349442)
 
@@ -985,7 +991,7 @@ A highly detailed scientific botanical study of dragon fruit (Selenicereus undat
 ```
 
 <a id="illustration-3d-64"></a>
-### 206. ストップモーション風ミニチュア都市模型とインク落書き
+### 233. ストップモーション風ミニチュア都市模型とインク落書き
 
 作成者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:2 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-64#illustration-3d-64)** · [元の投稿](https://x.com/Goodmanprotocol/status/2120887954801635549)
 
@@ -1012,7 +1018,7 @@ IMPORTANT: Every generation should feature architecture, landmarks, transport, a
 ```
 
 <a id="illustration-3d-65"></a>
-### 207. 実写写真から手描きスケッチの世界へ繋がる二重表現
+### 234. 実写写真から手描きスケッチの世界へ繋がる二重表現
 
 作成者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 2:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-65#illustration-3d-65)** · [元の投稿](https://x.com/Goodmanprotocol/status/2122379105413013674)
 
@@ -1051,6 +1057,140 @@ IMPORTANT
 The transition between photography and illustration must feel visually connected and conceptually meaningful. Avoid random doodles, excessive decorations, cartoon styling, or clutter. The result should feel like a photograph revealing a hidden imaginary world beneath reality.
 
 Ultra-detailed, artistic, visually intelligent, photorealistic, minimalist, surreal storytelling photography, premium creative editorial aesthetic.
+```
+
+<a id="illustration-3d-66"></a>
+### 235. 大きな色面で簡略化したキャラアイコン風
+
+作成者 [@moltikuji](https://x.com/moltikuji) · 3:2 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-66#illustration-3d-66)** · [元の投稿](https://x.com/moltikuji/status/2118154925654131146)
+
+元キャラの目元や髪色・衣装を忠実に保ちつつ、細かな毛束やシワを省いて太めの黒線とシンプルな色面で構成するアイコン向け変換です。
+
+<a href="https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-66#illustration-3d-66"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/illustration-3d-66.webp" width="480" alt="大きな色面で簡略化したキャラアイコン風 – GPT Image 2.6"></a>
+
+**プロンプト:**
+
+```text
+# 顔のパーツ・表情
+* 元のキャラクターの目の色や形、特徴的な表情を維持する。
+* 顔のパーツは適度に簡略化し、目は太めの黒い線とシンプルな色面で表現する。
+* 口はできるだけ簡素に描き、鼻は省略してもよい。
+頬にはピンク色のチークをラフに少し加える。
+* 元のキャラクターらしい表情や雰囲気を保ち、性格や印象が変わるような表情の改変はしない。
+
+# 髪型・服装
+* 元のキャラクターを識別するうえで重要な髪型と髪色を忠実に再現する。
+* 髪は少数の大きな色面で構成し、細かな毛束や髪の線は極力描かない。
+* 服装は元の配色やシルエット、特徴的なアクセサリーを維持する。
+* 服のシワや装飾は大胆に簡略化し、必要最小限の線と色面で表現する。
+* 服装を独自に変更したり、元のイラストにないアクセサリーを追加したりしない。
+```
+
+<a id="illustration-3d-67"></a>
+### 236. 20mm超広角のハイアングル自撮りPOV
+
+作成者 [@johnAGI168](https://x.com/johnAGI168) · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-67#illustration-3d-67)** · [元の投稿](https://x.com/johnAGI168/status/2118247837683044650)
+
+極端なハイアングルと20mm超広角パースで、白いクロップドTシャツとドルフィンショーツ姿を見下ろす縦型ベッドルーム自撮り写真です。
+
+<a href="https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-67#illustration-3d-67"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/illustration-3d-67.webp" width="320" alt="20mm超広角のハイアングル自撮りPOV – GPT Image 2.6"></a>
+
+**プロンプト:**
+
+```text
+A crisp, high-fidelity vertical POV selfie photograph captured from an extreme high angle with a 20mm ultra-wide lens perspective — looking straight down at an exceptionally gorgeous young East Asian woman standing in her bedroom, her outstretched arm framing the upper corner.
+
+She possesses elite influencer beauty, wavy dark brown hair with see-through air bangs, light gray-green contact lenses, a tiny beauty mark beneath her right eye, igari-style pink blushed cheeks, and glossy lips. She has a slender hourglass figure, wearing a tight white scoop-neck cropped short-sleeve tee, black retro dolphin shorts with white piped edges and a front drawstring, and glossy black patent leather pointed-toe stiletto pumps on her bare feet.
+
+The room features light oak hardwood flooring, soft cream curtains, and a white bed edge softly blurred in the background. Clean, diffuse indoor overhead ambient lighting illuminates her features naturally, casting gentle, physically accurate contact shadows beneath her heels.
+
+Captured with natural wide-angle perspective stretching height from head to feet, with deep depth of field and fine organic 35mm grain. Authentic skin texture with delicate pores, biological warmth, realistic cotton fabric stretch, and crisp patent leather reflections — strictly no CGI, no 3D render, no plastic skin, no artificial smoothing, no waxy AI look.
+```
+
+<a id="illustration-3d-68"></a>
+### 237. モダン・ショートチャイナのスナップ＆雑誌タイポ
+
+作成者 [@DeepBlueX0](https://x.com/DeepBlueX0) · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-68#illustration-3d-68)** · [元の投稿](https://x.com/DeepBlueX0/status/2128883527047688598)
+
+体に沿う改良型ショートチャイナ服の自然な一瞬をスマホ直撮り風で切り取り、中英バイリンガルの極細タイポを添えた9:16の1枚です。
+
+<a href="https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-68#illustration-3d-68"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/illustration-3d-68.webp" width="320" alt="モダン・ショートチャイナのスナップ＆雑誌タイポ – GPT Image 2.6"></a>
+
+**プロンプト:**
+
+```text
+改良短旗袍 × iPhone 隨手抓拍 × 極簡雜誌排版。
+
+二十多歲成年東亞女性，白皙、高挑修長、纖腰豐胸翹臀。隨機款式短旗袍，自然貼身，真實布料張力、垂墜與動態褶皺。
+
+依服飾氣質自由搭配髮型、配飾、場景及生活情節，捕捉人物未察覺鏡頭的自然瞬間。手機直出、真實膚質、輕微噪點、環境光。
+
+自由排版兩組文字：旗袍款式中英雙語名稱、一句符合實際服裝設計的身形修飾或穿搭賣點。
+
+左下深藍小圓點，後接白色極細體 DeepBlue。
+
+9:16，獨立單圖，n=6
+```
+
+<a id="illustration-3d-69"></a>
+### 238. キャラ周囲の余白を守る現代アート風ペイントスプラッシュ
+
+作成者 [@glum_ai](https://x.com/glum_ai) · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-69#illustration-3d-69)** · [元の投稿](https://x.com/glum_ai/status/2126242376851300706)
+
+人物や元の影を保ったまま、顔と輪郭まわりに白い余白を確保し、背景面にのみ躍動感ある鮮やかなペイントの飛沫を配置する現代アート風変換です。
+
+<a href="https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-69#illustration-3d-69"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/illustration-3d-69.webp" width="320" alt="キャラ周囲の余白を守る現代アート風ペイントスプラッシュ – GPT Image 2.6"></a>
+
+**プロンプト:**
+
+```text
+入力画像の人物・キャラクターをできるだけ維持し、背景を白い余白と大胆なペイントスプラッシュで構成した、躍動感のある現代アート風の抽象空間にしてください。大小の飛沫と伸びやかな色の流れを一つの動きにまとめ、密度の高い部分と広い余白でメリハリを作る。被写体に合う鮮やかな数色と暗い引き締め色を選び、顔と輪郭の周囲には白い余白を確保する。ペイントは人物から離れた背景面の模様として描き、被写体の領域へ飛沫や色を一切重ねない。元の大きさと位置をできるだけ保ち、元の影がある場合は生かして白い床面へ自然につなげる。
+```
+
+<a id="illustration-3d-70"></a>
+### 239. 35mm映画カメラ風の肩車カップル・ポートレート
+
+作成者 [@johnAGI168](https://x.com/johnAGI168) · 2:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-70#illustration-3d-70)** · [元の投稿](https://x.com/johnAGI168/status/2125994239326830643)
+
+テラコッタ柄のダマスク壁紙を背に、男性の肩に乗って無邪気に笑う東アジア人カップルの親密なひとときを捉えた35mm縦型ミディアムショットです。
+
+<a href="https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-70#illustration-3d-70"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/illustration-3d-70.webp" width="320" alt="35mm映画カメラ風の肩車カップル・ポートレート – GPT Image 2.6"></a>
+
+**プロンプト:**
+
+```text
+A cinematic romantic portrait captured on a 35mm motion picture camera — an intimate vertical medium shot of an exceptionally gorgeous and handsome young East Asian couple sharing a joyful moment indoors, with the woman happily sitting atop the man's broad shoulders against a terracotta damask wallpaper background.
+
+Both individuals are pure East Asian with top-tier movie-star facial features. The woman features breathtaking idol beauty: large sparkling dark eyes with subtle aegyo-sal crinkling in pure delight, fair luminous porcelain skin, and a radiant open smile. Her long, voluminous dark-brown wavy hair is held by a thin black headband; her left hand rests gently in his hair while her right arm stretches upward, pointing excitedly toward the upper left. She wears an oversized relaxed burgundy-red cotton t-shirt dress.
+
+The man is a strikingly handsome young East Asian man with a chiseled jawline, straight high nose bridge, and bleached sandy-blonde textured spiky hair. Wearing small silver hoop earrings and a black crewneck cotton t-shirt, he looks forward with a fond, affectionate half-smile, his strong hands holding her legs securely over his shoulders.
+
+The setting is an elegant room with dark terracotta damask floral patterned wallpaper. Soft, flattering portrait lighting accentuates their East Asian facial planes with subtle, luminous skin highlights.
+
+Captured on an 85mm prime lens at f/2.2. Real human skin with fine visible pores, biological subsurface scattering, textured cotton weave, and fine 35mm film grain — photographed on real film, never CGI, never plastic, never 3D render.
+```
+
+<a id="illustration-3d-71"></a>
+### 240. 高層バルコニー夜景の姫ウルフボブ35mm映画スチル
+
+作成者 [@johnAGI168](https://x.com/johnAGI168) · 3:4 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-71#illustration-3d-71)** · [元の投稿](https://x.com/johnAGI168/status/2125792403743297654)
+
+暗い都市の夜景を見つめる高層階バルコニーで、黒髪姫ウルフボブと銀黒ピアスが際立つアンニュイな横顔を35mm映画カメラで切り取った3:4スチルです。
+
+<a href="https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-71#illustration-3d-71"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/illustration-3d-71.webp" width="320" alt="高層バルコニー夜景の姫ウルフボブ35mm映画スチル – GPT Image 2.6"></a>
+
+**プロンプト:**
+
+```text
+A cinematic night still photograph captured on a 35mm motion picture camera — an intimate 3:4 vertical side-profile chest-up portrait of a cool, strikingly beautiful young East Asian woman standing on a high-rise balcony at night, gazing pensively into the dark cityscape.
+
+She features refined, melancholic East Asian facial features: fair pale porcelain skin, a delicate straight nose, sharp jawline, and long-lashed, drowsy dark eyes looking sideways away from the camera. Her jet-black straight hair is styled in a distinctive hime-cut wolf bob — thick blunt bangs grazing her eyes, sharp jaw-length blunt side locks framing her cheek, and shaggy layered strands at the nape. Her visible left ear is adorned with multiple edgy silver and black ear cuffs and small hoop piercings. A thin lit cigarette rests casually between her lips, with a delicate wisp of translucent gray smoke curling upward into the cool night air.
+
+She wears an oversized matte black leather utility jacket with a high popped collar and snap-button detail, layered over a crisp off-white collared shirt peeking at the throat.
+
+The setting is an urban rooftop terrace with dark metal railings overlooking a sprawling metropolitan night skyline. Out-of-focus skyscrapers dotted with cool glowing windows sit beneath brooding charcoal clouds. The color palette is a moody, desaturated monochromatic slate-gray cinema grade, with cool ambient city skylight softly catching her hair, profile, and leather collar.
+
+Captured on an 85mm cinema prime lens at f/1.8 for rich night bokeh. Real human skin with fine pores, subtle biological subsurface scattering, tactile matte leather grain, wispy smoke physics, and fine 35mm film grain — photographed on real film, never CGI, never plastic, never 3D render.
 ```
 
 [← README に戻る](../README_ja.md)

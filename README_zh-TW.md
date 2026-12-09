@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.6-prompts"><img src="assets/banner.jpg" alt="Awesome GPT Image 2.6 提示詞" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-364_cases-111111)](README_zh-TW.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-407_cases-111111)](README_zh-TW.md#menu)
 [![Try GPT Image 2.6 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.6-on_APIKO-4F46E5)](https://apiko.app/zh-tw/models/gpt-image-2.6-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=model_try)
 [![GPT Image 2.6 API docs](https://img.shields.io/badge/GPT_Image_2.6-API_docs-111111)](https://apiko.app/zh-tw/docs/api-manual/image-series/gpt-image-2.6-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=docs)
 
@@ -20,7 +20,7 @@
 <a id="introduction"></a>
 ## 🌟 簡介
 
-**GPT Image 2.6 提示詞：364 則可直接複製的範例，附成果圖，包含循環 GIF、貼圖、圈選編輯、海報和商品照。**
+**GPT Image 2.6 提示詞：407 則可直接複製的範例，附成果圖，包含循環 GIF、貼圖、圈選編輯、海報和商品照。**
 
 每則 GPT Image 2.6 提示詞都附上它產生的圖片或 GIF：直接複製，或送到試用區改幾個細節再跑。 GIF 成品在 GitHub 頁面上直接循環播放。
 
@@ -86,14 +86,14 @@ done
 
 - [⭐ 精選](#featured) (6)
 - [🔁 GIF 動圖](prompts/gif-animation_zh-TW.md) (38) — 短循環動畫：寫一個動作，最後回到起始姿勢，鏡頭固定不動。
-- [🧩 角色與貼圖](prompts/characters-stickers_zh-TW.md) (15) — 貼圖、動作影格和角色設定圖，每一格都是同一個角色。
-- [✏️ 圖片編輯與圈選](prompts/image-editing_zh-TW.md) (15) — 只改上傳圖片的其中一處，常用圓圈標出位置，其他維持原樣。
-- [🔤 海報與文字排版](prompts/posters-typography_zh-TW.md) (37) — 海報、卡片、看板和 Logo，畫面裡的文字必須一字不差。
-- [📷 人像與攝影](prompts/portrait-photography_zh-TW.md) (40) — 照拍攝需求寫人物：鏡頭、光線、取景，以及皮膚或布料的質感。
-- [🎨 插畫與 3D](prompts/illustration-3d_zh-TW.md) (62) — 繪本、漫畫分格、紙雕場景、黏土胸像和材質習作。
-- [📊 資訊圖表與介面](prompts/infographics-ui_zh-TW.md) (48) — 圖解、時間軸、食譜卡、簡報和 App 介面，標籤都寫清楚。
+- [🧩 角色與貼圖](prompts/characters-stickers_zh-TW.md) (21) — 貼圖、動作影格和角色設定圖，每一格都是同一個角色。
+- [✏️ 圖片編輯與圈選](prompts/image-editing_zh-TW.md) (17) — 只改上傳圖片的其中一處，常用圓圈標出位置，其他維持原樣。
+- [🔤 海報與文字排版](prompts/posters-typography_zh-TW.md) (55) — 海報、卡片、看板和 Logo，畫面裡的文字必須一字不差。
+- [📷 人像與攝影](prompts/portrait-photography_zh-TW.md) (41) — 照拍攝需求寫人物：鏡頭、光線、取景，以及皮膚或布料的質感。
+- [🎨 插畫與 3D](prompts/illustration-3d_zh-TW.md) (68) — 繪本、漫畫分格、紙雕場景、黏土胸像和材質習作。
+- [📊 資訊圖表與介面](prompts/infographics-ui_zh-TW.md) (56) — 圖解、時間軸、食譜卡、簡報和 App 介面，標籤都寫清楚。
 - [🍱 商品與美食](prompts/product-food_zh-TW.md) (52) — 瓶身、包裝和料理，用商業攝影的方式打光。
-- [🏙️ 空間與風景](prompts/scenes-places_zh-TW.md) (57) — 室內、建築、街道和自然風景，每張只搭一種光線和一種鏡頭。
+- [🏙️ 空間與風景](prompts/scenes-places_zh-TW.md) (59) — 室內、建築、街道和自然風景，每張只搭一種光線和一種鏡頭。
 - [❓ 常見問題](#faq)
 - [🔗 相關連結](#related)
 
@@ -179,14 +179,14 @@ Create an animated GIF of a robot dancing to Afrobeats on a busy Lagos street. M
 ```
 
 - **[🔁 查看「GIF 動圖」全部 38 則](prompts/gif-animation_zh-TW.md)**
-- **[🧩 查看「角色與貼圖」全部 15 則](prompts/characters-stickers_zh-TW.md)**
-- **[✏️ 查看「圖片編輯與圈選」全部 15 則](prompts/image-editing_zh-TW.md)**
-- **[🔤 查看「海報與文字排版」全部 37 則](prompts/posters-typography_zh-TW.md)**
-- **[📷 查看「人像與攝影」全部 40 則](prompts/portrait-photography_zh-TW.md)**
-- **[🎨 查看「插畫與 3D」全部 62 則](prompts/illustration-3d_zh-TW.md)**
-- **[📊 查看「資訊圖表與介面」全部 48 則](prompts/infographics-ui_zh-TW.md)**
+- **[🧩 查看「角色與貼圖」全部 21 則](prompts/characters-stickers_zh-TW.md)**
+- **[✏️ 查看「圖片編輯與圈選」全部 17 則](prompts/image-editing_zh-TW.md)**
+- **[🔤 查看「海報與文字排版」全部 55 則](prompts/posters-typography_zh-TW.md)**
+- **[📷 查看「人像與攝影」全部 41 則](prompts/portrait-photography_zh-TW.md)**
+- **[🎨 查看「插畫與 3D」全部 68 則](prompts/illustration-3d_zh-TW.md)**
+- **[📊 查看「資訊圖表與介面」全部 56 則](prompts/infographics-ui_zh-TW.md)**
 - **[🍱 查看「商品與美食」全部 52 則](prompts/product-food_zh-TW.md)**
-- **[🏙️ 查看「空間與風景」全部 57 則](prompts/scenes-places_zh-TW.md)**
+- **[🏙️ 查看「空間與風景」全部 59 則](prompts/scenes-places_zh-TW.md)**
 
 <a id="faq"></a>
 ## ❓ 常見問題

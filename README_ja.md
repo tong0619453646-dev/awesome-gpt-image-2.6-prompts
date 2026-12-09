@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.6-prompts"><img src="assets/banner.jpg" alt="Awesome GPT Image 2.6 プロンプト集" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-364_cases-111111)](README_ja.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-407_cases-111111)](README_ja.md#menu)
 [![Try GPT Image 2.6 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.6-on_APIKO-4F46E5)](https://apiko.app/ja/models/gpt-image-2.6-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=model_try)
 [![GPT Image 2.6 API docs](https://img.shields.io/badge/GPT_Image_2.6-API_docs-111111)](https://apiko.app/ja/docs/api-manual/image-series/gpt-image-2.6-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=docs)
 
@@ -20,7 +20,7 @@
 <a id="introduction"></a>
 ## 🌟 はじめに
 
-**GPT Image 2.6 のプロンプト集。ループ GIF、スタンプ、マークアップ編集、ポスター、商品写真まで、生成結果付きでそのままコピーできる作例を364件掲載しています。**
+**GPT Image 2.6 のプロンプト集。ループ GIF、スタンプ、マークアップ編集、ポスター、商品写真まで、生成結果付きでそのままコピーできる作例を407件掲載しています。**
 
 GPT Image 2.6 のプロンプトを、それぞれが生成した画像や GIF と一緒に掲載しています。コピーするか、プレイグラウンドに送って細部を変えてください。 GIF の生成結果は GitHub ページ上でそのままループ再生されます。
 
@@ -86,14 +86,14 @@ done
 
 - [⭐ おすすめ](#featured) (6)
 - [🔁 GIF アニメーション](prompts/gif-animation_ja.md) (38) — カメラを固定し、1つの動きが最初のポーズに戻るよう書いた短いループ。
-- [🧩 キャラクター・スタンプ](prompts/characters-stickers_ja.md) (15) — すべてのコマで同じキャラクターを保つスタンプセット、スプライト、キャラクターシート。
-- [✏️ 画像編集・マークアップ](prompts/image-editing_ja.md) (15) — アップロードした画像の一部（多くは丸で囲んだ部分）だけを変え、ほかはそのままにするプロンプト。
-- [🔤 ポスター・タイポグラフィ](prompts/posters-typography_ja.md) (37) — 文言を正確に出す必要があるポスター、カード、看板、ロゴ。
-- [📷 人物・写真](prompts/portrait-photography_ja.md) (40) — レンズ、光、構図、肌や布の質感まで撮影指示のように書いた人物写真。
-- [🎨 イラスト・3D](prompts/illustration-3d_ja.md) (62) — 絵本、漫画のコマ、切り絵、粘土の胸像、質感表現。
-- [📊 インフォグラフィック・UI](prompts/infographics-ui_ja.md) (48) — ラベルまで書き込んだ図解、年表、レシピカード、スライド、アプリ画面。
+- [🧩 キャラクター・スタンプ](prompts/characters-stickers_ja.md) (21) — すべてのコマで同じキャラクターを保つスタンプセット、スプライト、キャラクターシート。
+- [✏️ 画像編集・マークアップ](prompts/image-editing_ja.md) (17) — アップロードした画像の一部（多くは丸で囲んだ部分）だけを変え、ほかはそのままにするプロンプト。
+- [🔤 ポスター・タイポグラフィ](prompts/posters-typography_ja.md) (55) — 文言を正確に出す必要があるポスター、カード、看板、ロゴ。
+- [📷 人物・写真](prompts/portrait-photography_ja.md) (41) — レンズ、光、構図、肌や布の質感まで撮影指示のように書いた人物写真。
+- [🎨 イラスト・3D](prompts/illustration-3d_ja.md) (68) — 絵本、漫画のコマ、切り絵、粘土の胸像、質感表現。
+- [📊 インフォグラフィック・UI](prompts/infographics-ui_ja.md) (56) — ラベルまで書き込んだ図解、年表、レシピカード、スライド、アプリ画面。
 - [🍱 商品・フード](prompts/product-food_ja.md) (52) — 広告撮影のようにライティングしたボトル、パッケージ、料理。
-- [🏙️ 場所・風景](prompts/scenes-places_ja.md) (57) — 光とレンズをそれぞれ1つに決めて書いた室内、建築、街並み、風景。
+- [🏙️ 場所・風景](prompts/scenes-places_ja.md) (59) — 光とレンズをそれぞれ1つに決めて書いた室内、建築、街並み、風景。
 - [❓ よくある質問](#faq)
 - [🔗 関連リンク](#related)
 
@@ -179,14 +179,14 @@ Create an animated GIF of a robot dancing to Afrobeats on a busy Lagos street. M
 ```
 
 - **[🔁 「GIF アニメーション」の全 38 件を見る](prompts/gif-animation_ja.md)**
-- **[🧩 「キャラクター・スタンプ」の全 15 件を見る](prompts/characters-stickers_ja.md)**
-- **[✏️ 「画像編集・マークアップ」の全 15 件を見る](prompts/image-editing_ja.md)**
-- **[🔤 「ポスター・タイポグラフィ」の全 37 件を見る](prompts/posters-typography_ja.md)**
-- **[📷 「人物・写真」の全 40 件を見る](prompts/portrait-photography_ja.md)**
-- **[🎨 「イラスト・3D」の全 62 件を見る](prompts/illustration-3d_ja.md)**
-- **[📊 「インフォグラフィック・UI」の全 48 件を見る](prompts/infographics-ui_ja.md)**
+- **[🧩 「キャラクター・スタンプ」の全 21 件を見る](prompts/characters-stickers_ja.md)**
+- **[✏️ 「画像編集・マークアップ」の全 17 件を見る](prompts/image-editing_ja.md)**
+- **[🔤 「ポスター・タイポグラフィ」の全 55 件を見る](prompts/posters-typography_ja.md)**
+- **[📷 「人物・写真」の全 41 件を見る](prompts/portrait-photography_ja.md)**
+- **[🎨 「イラスト・3D」の全 68 件を見る](prompts/illustration-3d_ja.md)**
+- **[📊 「インフォグラフィック・UI」の全 56 件を見る](prompts/infographics-ui_ja.md)**
 - **[🍱 「商品・フード」の全 52 件を見る](prompts/product-food_ja.md)**
-- **[🏙️ 「場所・風景」の全 57 件を見る](prompts/scenes-places_ja.md)**
+- **[🏙️ 「場所・風景」の全 59 件を見る](prompts/scenes-places_ja.md)**
 
 <a id="faq"></a>
 ## ❓ よくある質問

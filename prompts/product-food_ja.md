@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.6-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.6 プロンプト集" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-364_cases-111111)](../README_ja.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-407_cases-111111)](../README_ja.md#menu)
 [![Try GPT Image 2.6 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.6-on_APIKO-4F46E5)](https://apiko.app/ja/models/gpt-image-2.6-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=model_try)
 [![GPT Image 2.6 API docs](https://img.shields.io/badge/GPT_Image_2.6-API_docs-111111)](https://apiko.app/ja/docs/api-manual/image-series/gpt-image-2.6-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=docs)
 
@@ -75,7 +75,7 @@
 - [素朴なサワードウブレッド、硬いキーライト](#product-food-58)
 
 <a id="product-food-01"></a>
-### 256. シャンプーボトルを透過背景で切り抜き
+### 297. シャンプーボトルを透過背景で切り抜き
 
 作成者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#create-a-transparent-product-cutout) · 2:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-01#product-food-01)** · [元の投稿](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#create-a-transparent-product-cutout)
 
@@ -96,7 +96,7 @@ Do not restyle the product; remove the background and preserve clean alpha trans
 ```
 
 <a id="product-food-02"></a>
-### 257. コレクター向けパッケージのヴィンテージ飛行機玩具
+### 298. コレクター向けパッケージのヴィンテージ飛行機玩具
 
 作成者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#design-collectible-merchandise) · 2:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-02#product-food-02)** · [元の投稿](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#design-collectible-merchandise)
 
@@ -130,7 +130,7 @@ Include ONLY this packaging text (verbatim):
 ```
 
 <a id="product-food-03"></a>
-### 258. マットな陶器ボトル、ゴールデンアワーの逆光
+### 299. マットな陶器ボトル、ゴールデンアワーの逆光
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-03#product-food-03)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-29)
 
@@ -143,7 +143,7 @@ matte ceramic bottle, golden hour backlight, wide angle, architectural compositi
 ```
 
 <a id="product-food-05"></a>
-### 259. ガラスの香水瓶、フラットなスタジオ照明
+### 300. ガラスの香水瓶、フラットなスタジオ照明
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-05#product-food-05)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-31)
 
@@ -156,7 +156,7 @@ glass perfume flacon, even diffused studio light, 85mm lens, shallow depth of fi
 ```
 
 <a id="product-food-06"></a>
-### 260. ミニマルなスキンケアセット、霧とリムライト
+### 301. ミニマルなスキンケアセット、霧とリムライト
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-06#product-food-06)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-32)
 
@@ -169,7 +169,7 @@ minimal skincare set, volumetric fog with rim light, wide angle, architectural c
 ```
 
 <a id="product-food-07"></a>
-### 261. 高級コーヒーのパッケージ、やわらかな窓光
+### 302. 高級コーヒーのパッケージ、やわらかな窓光
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-07#product-food-07)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-33)
 
@@ -182,7 +182,7 @@ premium coffee packaging, soft window light, wide angle, architectural compositi
 ```
 
 <a id="product-food-08"></a>
-### 262. マットな陶器ボトル、硬いキーライト
+### 303. マットな陶器ボトル、硬いキーライト
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-08#product-food-08)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-34)
 
@@ -195,7 +195,7 @@ matte ceramic bottle, hard directional key light with subtle fill, 85mm lens, sh
 ```
 
 <a id="product-food-10"></a>
-### 263. ガラスの香水瓶、ムーディなローキー照明
+### 304. ガラスの香水瓶、ムーディなローキー照明
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-10#product-food-10)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-36)
 
@@ -208,7 +208,7 @@ glass perfume flacon, moody low-key lighting, isometric 3D render look, 4:5 comp
 ```
 
 <a id="product-food-11"></a>
-### 264. ミニマルなスキンケアセット、フラットなスタジオ照明
+### 305. ミニマルなスキンケアセット、フラットなスタジオ照明
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-11#product-food-11)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-37)
 
@@ -221,7 +221,7 @@ minimal skincare set, even diffused studio light, 85mm lens, shallow depth of fi
 ```
 
 <a id="product-food-12"></a>
-### 265. 高級コーヒーのパッケージ、霧とリムライト
+### 306. 高級コーヒーのパッケージ、霧とリムライト
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-12#product-food-12)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-38)
 
@@ -234,7 +234,7 @@ premium coffee packaging, volumetric fog with rim light, 85mm lens, shallow dept
 ```
 
 <a id="product-food-13"></a>
-### 266. マットな陶器ボトル、やわらかな窓光
+### 307. マットな陶器ボトル、やわらかな窓光
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-13#product-food-13)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-39)
 
@@ -247,7 +247,7 @@ matte ceramic bottle, soft window light, isometric 3D render look, 4:3 compositi
 ```
 
 <a id="product-food-15"></a>
-### 267. ガラスの香水瓶、ゴールデンアワーの逆光
+### 308. ガラスの香水瓶、ゴールデンアワーの逆光
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-15#product-food-15)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-41)
 
@@ -260,7 +260,7 @@ glass perfume flacon, golden hour backlight, wide angle, architectural compositi
 ```
 
 <a id="product-food-16"></a>
-### 268. ミニマルなスキンケアセット、ムーディなローキー照明
+### 309. ミニマルなスキンケアセット、ムーディなローキー照明
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-16#product-food-16)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-42)
 
@@ -273,7 +273,7 @@ minimal skincare set, moody low-key lighting, isometric 3D render look, 4:5 comp
 ```
 
 <a id="product-food-17"></a>
-### 269. 高級コーヒーのパッケージ、フラットなスタジオ照明
+### 310. 高級コーヒーのパッケージ、フラットなスタジオ照明
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-17#product-food-17)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-43)
 
@@ -286,7 +286,7 @@ premium coffee packaging, even diffused studio light, isometric 3D render look, 
 ```
 
 <a id="product-food-18"></a>
-### 270. マットな陶器ボトル、霧とリムライト
+### 311. マットな陶器ボトル、霧とリムライト
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-18#product-food-18)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-44)
 
@@ -299,7 +299,7 @@ matte ceramic bottle, volumetric fog with rim light, wide angle, architectural c
 ```
 
 <a id="product-food-20"></a>
-### 271. ガラスの香水瓶、硬いキーライト
+### 312. ガラスの香水瓶、硬いキーライト
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-20#product-food-20)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-46)
 
@@ -312,7 +312,7 @@ glass perfume flacon, hard directional key light with subtle fill, 85mm lens, sh
 ```
 
 <a id="product-food-21"></a>
-### 272. ミニマルなスキンケアセット、ゴールデンアワーの逆光
+### 313. ミニマルなスキンケアセット、ゴールデンアワーの逆光
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-21#product-food-21)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-47)
 
@@ -325,7 +325,7 @@ minimal skincare set, golden hour backlight, wide angle, architectural compositi
 ```
 
 <a id="product-food-22"></a>
-### 273. 高級コーヒーのパッケージ、ムーディなローキー照明
+### 314. 高級コーヒーのパッケージ、ムーディなローキー照明
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-22#product-food-22)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-48)
 
@@ -338,7 +338,7 @@ premium coffee packaging, moody low-key lighting, wide angle, architectural comp
 ```
 
 <a id="product-food-23"></a>
-### 274. マットな陶器ボトル、フラットなスタジオ照明
+### 315. マットな陶器ボトル、フラットなスタジオ照明
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-23#product-food-23)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-49)
 
@@ -351,7 +351,7 @@ matte ceramic bottle, even diffused studio light, 85mm lens, shallow depth of fi
 ```
 
 <a id="product-food-25"></a>
-### 275. ガラスの香水瓶、やわらかな窓光
+### 316. ガラスの香水瓶、やわらかな窓光
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-25#product-food-25)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-51)
 
@@ -364,7 +364,7 @@ glass perfume flacon, soft window light, isometric 3D render look, 4:3 compositi
 ```
 
 <a id="product-food-26"></a>
-### 276. ミニマルなスキンケアセット、硬いキーライト
+### 317. ミニマルなスキンケアセット、硬いキーライト
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-26#product-food-26)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-52)
 
@@ -377,7 +377,7 @@ minimal skincare set, hard directional key light with subtle fill, 85mm lens, sh
 ```
 
 <a id="product-food-27"></a>
-### 277. 高級コーヒーのパッケージ、ゴールデンアワーの逆光
+### 318. 高級コーヒーのパッケージ、ゴールデンアワーの逆光
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-27#product-food-27)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-53)
 
@@ -390,7 +390,7 @@ premium coffee packaging, golden hour backlight, 85mm lens, shallow depth of fie
 ```
 
 <a id="product-food-28"></a>
-### 278. マットな陶器ボトル、ムーディなローキー照明
+### 319. マットな陶器ボトル、ムーディなローキー照明
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-28#product-food-28)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-54)
 
@@ -403,7 +403,7 @@ matte ceramic bottle, moody low-key lighting, isometric 3D render look, 4:5 comp
 ```
 
 <a id="product-food-30"></a>
-### 279. ガラスの香水瓶、霧とリムライト
+### 320. ガラスの香水瓶、霧とリムライト
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-30#product-food-30)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-56)
 
@@ -416,7 +416,7 @@ glass perfume flacon, volumetric fog with rim light, wide angle, architectural c
 ```
 
 <a id="product-food-31"></a>
-### 280. 真上から見たラーメン、フラットなスタジオ照明
+### 321. 真上から見たラーメン、フラットなスタジオ照明
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-31#product-food-31)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-169)
 
@@ -429,7 +429,7 @@ overhead ramen bowl, even diffused studio light, 100mm macro, commercial product
 ```
 
 <a id="product-food-32"></a>
-### 281. 朝のコーヒーテーブル、霧とリムライト
+### 322. 朝のコーヒーテーブル、霧とリムライト
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-32#product-food-32)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-170)
 
@@ -442,7 +442,7 @@ morning coffee table, volumetric fog with rim light, isometric 3D render look, 4
 ```
 
 <a id="product-food-33"></a>
-### 282. 素朴なサワードウブレッド、やわらかな窓光
+### 323. 素朴なサワードウブレッド、やわらかな窓光
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-33#product-food-33)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-171)
 
@@ -455,7 +455,7 @@ rustic sourdough loaf, soft window light, 100mm macro, commercial product photog
 ```
 
 <a id="product-food-34"></a>
-### 283. バーカウンターのカクテル、硬いキーライト
+### 324. バーカウンターのカクテル、硬いキーライト
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-34#product-food-34)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-172)
 
@@ -468,7 +468,7 @@ cocktail on bar counter, hard directional key light with subtle fill, film grain
 ```
 
 <a id="product-food-35"></a>
-### 284. 夏のピクニックの料理、ゴールデンアワーの逆光
+### 325. 夏のピクニックの料理、ゴールデンアワーの逆光
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-35#product-food-35)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-173)
 
@@ -481,7 +481,7 @@ summer picnic spread, golden hour backlight, isometric 3D render look, 4:3 compo
 ```
 
 <a id="product-food-36"></a>
-### 285. 真上から見たラーメン、ムーディなローキー照明
+### 326. 真上から見たラーメン、ムーディなローキー照明
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-36#product-food-36)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-174)
 
@@ -494,7 +494,7 @@ overhead ramen bowl, moody low-key lighting, film grain, analog color science, 1
 ```
 
 <a id="product-food-37"></a>
-### 286. 朝のコーヒーテーブル、フラットなスタジオ照明
+### 327. 朝のコーヒーテーブル、フラットなスタジオ照明
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-37#product-food-37)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-175)
 
@@ -507,7 +507,7 @@ morning coffee table, even diffused studio light, wide angle, architectural comp
 ```
 
 <a id="product-food-38"></a>
-### 287. 素朴なサワードウブレッド、霧とリムライト
+### 328. 素朴なサワードウブレッド、霧とリムライト
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-38#product-food-38)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-176)
 
@@ -520,7 +520,7 @@ rustic sourdough loaf, volumetric fog with rim light, film grain, analog color s
 ```
 
 <a id="product-food-39"></a>
-### 288. バーカウンターのカクテル、やわらかな窓光
+### 329. バーカウンターのカクテル、やわらかな窓光
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-39#product-food-39)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-177)
 
@@ -533,7 +533,7 @@ cocktail on bar counter, soft window light, top-down flat lay, 2:3 composition, 
 ```
 
 <a id="product-food-40"></a>
-### 289. 夏のピクニックの料理、硬いキーライト
+### 330. 夏のピクニックの料理、硬いキーライト
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-40#product-food-40)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-178)
 
@@ -546,7 +546,7 @@ summer picnic spread, hard directional key light with subtle fill, wide angle, a
 ```
 
 <a id="product-food-41"></a>
-### 290. 真上から見たラーメン、ゴールデンアワーの逆光
+### 331. 真上から見たラーメン、ゴールデンアワーの逆光
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-41#product-food-41)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-179)
 
@@ -559,7 +559,7 @@ overhead ramen bowl, golden hour backlight, top-down flat lay, 4:3 composition, 
 ```
 
 <a id="product-food-42"></a>
-### 291. 朝のコーヒーテーブル、ムーディなローキー照明
+### 332. 朝のコーヒーテーブル、ムーディなローキー照明
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-42#product-food-42)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-180)
 
@@ -572,7 +572,7 @@ morning coffee table, moody low-key lighting, 85mm lens, shallow depth of field,
 ```
 
 <a id="product-food-43"></a>
-### 292. 素朴なサワードウブレッド、フラットなスタジオ照明
+### 333. 素朴なサワードウブレッド、フラットなスタジオ照明
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-43#product-food-43)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-181)
 
@@ -585,7 +585,7 @@ rustic sourdough loaf, even diffused studio light, top-down flat lay, 3:4 compos
 ```
 
 <a id="product-food-44"></a>
-### 293. バーカウンターのカクテル、霧とリムライト
+### 334. バーカウンターのカクテル、霧とリムライト
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-44#product-food-44)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-182)
 
@@ -598,7 +598,7 @@ cocktail on bar counter, volumetric fog with rim light, 100mm macro, commercial 
 ```
 
 <a id="product-food-45"></a>
-### 294. 夏のピクニックの料理、やわらかな窓光
+### 335. 夏のピクニックの料理、やわらかな窓光
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-45#product-food-45)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-183)
 
@@ -611,7 +611,7 @@ summer picnic spread, soft window light, 85mm lens, shallow depth of field, 2:3 
 ```
 
 <a id="product-food-46"></a>
-### 295. 真上から見たラーメン、硬いキーライト
+### 336. 真上から見たラーメン、硬いキーライト
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-46#product-food-46)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-184)
 
@@ -624,7 +624,7 @@ overhead ramen bowl, hard directional key light with subtle fill, 100mm macro, c
 ```
 
 <a id="product-food-47"></a>
-### 296. 朝のコーヒーテーブル、ゴールデンアワーの逆光
+### 337. 朝のコーヒーテーブル、ゴールデンアワーの逆光
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-47#product-food-47)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-185)
 
@@ -637,7 +637,7 @@ morning coffee table, golden hour backlight, isometric 3D render look, 4:3 compo
 ```
 
 <a id="product-food-48"></a>
-### 297. 素朴なサワードウブレッド、ムーディなローキー照明
+### 338. 素朴なサワードウブレッド、ムーディなローキー照明
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-48#product-food-48)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-186)
 
@@ -650,7 +650,7 @@ rustic sourdough loaf, moody low-key lighting, 100mm macro, commercial product p
 ```
 
 <a id="product-food-49"></a>
-### 298. バーカウンターのカクテル、フラットなスタジオ照明
+### 339. バーカウンターのカクテル、フラットなスタジオ照明
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-49#product-food-49)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-187)
 
@@ -663,7 +663,7 @@ cocktail on bar counter, even diffused studio light, film grain, analog color sc
 ```
 
 <a id="product-food-50"></a>
-### 299. 夏のピクニックの料理、霧とリムライト
+### 340. 夏のピクニックの料理、霧とリムライト
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-50#product-food-50)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-188)
 
@@ -676,7 +676,7 @@ summer picnic spread, volumetric fog with rim light, isometric 3D render look, 4
 ```
 
 <a id="product-food-51"></a>
-### 300. 真上から見たラーメン、やわらかな窓光
+### 341. 真上から見たラーメン、やわらかな窓光
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-51#product-food-51)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-189)
 
@@ -689,7 +689,7 @@ overhead ramen bowl, soft window light, film grain, analog color science, 2:3 co
 ```
 
 <a id="product-food-52"></a>
-### 301. 朝のコーヒーテーブル、硬いキーライト
+### 342. 朝のコーヒーテーブル、硬いキーライト
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-52#product-food-52)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-190)
 
@@ -702,7 +702,7 @@ morning coffee table, hard directional key light with subtle fill, wide angle, a
 ```
 
 <a id="product-food-53"></a>
-### 302. 素朴なサワードウブレッド、ゴールデンアワーの逆光
+### 343. 素朴なサワードウブレッド、ゴールデンアワーの逆光
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-53#product-food-53)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-191)
 
@@ -715,7 +715,7 @@ rustic sourdough loaf, golden hour backlight, film grain, analog color science, 
 ```
 
 <a id="product-food-54"></a>
-### 303. バーカウンターのカクテル、ムーディなローキー照明
+### 344. バーカウンターのカクテル、ムーディなローキー照明
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-54#product-food-54)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-192)
 
@@ -728,7 +728,7 @@ cocktail on bar counter, moody low-key lighting, top-down flat lay, 1:1 composit
 ```
 
 <a id="product-food-55"></a>
-### 304. 夏のピクニックの料理、フラットなスタジオ照明
+### 345. 夏のピクニックの料理、フラットなスタジオ照明
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-55#product-food-55)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-193)
 
@@ -741,7 +741,7 @@ summer picnic spread, even diffused studio light, wide angle, architectural comp
 ```
 
 <a id="product-food-56"></a>
-### 305. 真上から見たラーメン、霧とリムライト
+### 346. 真上から見たラーメン、霧とリムライト
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-56#product-food-56)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-194)
 
@@ -754,7 +754,7 @@ overhead ramen bowl, volumetric fog with rim light, top-down flat lay, 4:5 compo
 ```
 
 <a id="product-food-57"></a>
-### 306. 朝のコーヒーテーブル、やわらかな窓光
+### 347. 朝のコーヒーテーブル、やわらかな窓光
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-57#product-food-57)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-195)
 
@@ -767,7 +767,7 @@ morning coffee table, soft window light, 85mm lens, shallow depth of field, 2:3 
 ```
 
 <a id="product-food-58"></a>
-### 307. 素朴なサワードウブレッド、硬いキーライト
+### 348. 素朴なサワードウブレッド、硬いキーライト
 
 作成者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-58#product-food-58)** · [元の投稿](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-196)
 

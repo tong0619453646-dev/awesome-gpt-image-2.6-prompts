@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.6-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.6 プロンプト集" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-364_cases-111111)](../README_ja.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-407_cases-111111)](../README_ja.md#menu)
 [![Try GPT Image 2.6 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.6-on_APIKO-4F46E5)](https://apiko.app/ja/models/gpt-image-2.6-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=model_try)
 [![GPT Image 2.6 API docs](https://img.shields.io/badge/GPT_Image_2.6-API_docs-111111)](https://apiko.app/ja/docs/api-manual/image-series/gpt-image-2.6-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=docs)
 
@@ -17,7 +17,7 @@
 
 # 🧩 キャラクター・スタンプ · Awesome GPT Image 2.6 プロンプト集
 
-[← README に戻る](../README_ja.md) · このページには 15 件掲載しています。プロンプトは翻訳せず原文のままです。
+[← README に戻る](../README_ja.md) · このページには 21 件掲載しています。プロンプトは翻訳せず原文のままです。
 
 > すべてのコマで同じキャラクターを保つスタンプセット、スプライト、キャラクターシート。
 
@@ -36,6 +36,12 @@
 - [大きな目と丸メガネの 3D キャラ風ポートレート](#characters-stickers-17)
 - [写真と手描きステッカー6種のメモリーカード](#characters-stickers-18)
 - [写真とミッドセンチュリー幾何学の二分割ポスター](#characters-stickers-19)
+- [知覚補完による実験的ミニマルキャラポスター](#characters-stickers-20)
+- [文字のグリフだけで描くキャラ・タイポ肖像](#characters-stickers-21)
+- [プリズム色収差と残像の実験的光学ポートレート](#characters-stickers-22)
+- [長時間露光×セルアニメの時間堆積ポートレート](#characters-stickers-23)
+- [銅版エッチング×ロシア構成主義のキャラ版画アート](#characters-stickers-24)
+- [淡い藤棚の下で腕を上げる銀髪エルフのイラスト](#characters-stickers-25)
 
 <a id="characters-stickers-01"></a>
 ### 39. 絵本の森の主人公、最初のページ
@@ -668,6 +674,196 @@ Mid-century modernism, vintage editorial design, geometric abstraction, sophisti
 The only visible text should be the automatically generated two-word English title.
 
 Final output: One complete, cohesive 3:4 vertical artistic poster that celebrates the relationship between authentic photography, geometric illustration, typography, and color.
+```
+
+<a id="characters-stickers-20"></a>
+### 54. 知覚補完による実験的ミニマルキャラポスター
+
+作成者 [@DeepBlueX0](https://x.com/DeepBlueX0) · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=characters-stickers-20#characters-stickers-20)** · [元の投稿](https://x.com/DeepBlueX0/status/2125797925695684995)
+
+ネガティブスペースや光影、精緻なタイポグラフィだけで女性キャラの輪郭を浮かび上がらせる9:16の実験的グラフィックポスターです。
+
+<a href="https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=characters-stickers-20#characters-stickers-20"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/characters-stickers-20.webp" width="320" alt="知覚補完による実験的ミニマルキャラポスター – GPT Image 2.6"></a>
+
+**プロンプト:**
+
+```text
+《角色的另一種存在》× 熱門虛構女性角色 × 感知補全 × 實驗性極簡平面設計。
+
+每張獨立隨機抽取一位熱門成年虛構女性角色，保留其標誌性造型、代表色與人物氣質。
+
+根據角色自身的視覺特徵、性格、能力、身份與文化意象，獨立構思一種令人意想不到的藝術表現機制。
+
+透過光影、色彩、材質、正負形、文字、光學現象或其他具有創造性的視覺語言，重新構築角色的存在形式。
+
+讓人物形態在顯現與消失、具象與抽象、完整與缺失之間形成微妙關係，使觀眾透過有限的視覺線索逐漸辨認角色，並發現作品中隱藏的創意。
+
+以精緻的平面設計語言排版角色名稱及其對應的作品、企劃或品牌名稱，使文字成為整體藝術構成的一部分。
+
+自由選擇藝術媒介、材質、色彩、人物姿態、觀看角度與構圖。同組角色、核心創意機制及視覺表現各不相同。
+
+極簡構圖，主體突出，適度留白，兼具高級藝術美感、視覺驚喜與角色文化共鳴。
+
+9:16直式獨立單圖，每張分別生成，不自動裁切。
+左下深藍色實心圓點#0B3D91，後接白色自然手寫體「DeepBlue」。
+
+n=6
+```
+
+<a id="characters-stickers-21"></a>
+### 55. 文字のグリフだけで描くキャラ・タイポ肖像
+
+作成者 [@DeepBlueX0](https://x.com/DeepBlueX0) · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=characters-stickers-21#characters-stickers-21)** · [元の投稿](https://x.com/DeepBlueX0/status/2126130876665012704)
+
+オフホワイトの紙面に、キャラクター名の文字やアルファベットの曲線・余白のみを組み合わせて髪型や表情を造形する9:16のタイポアートです。
+
+<a href="https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=characters-stickers-21#characters-stickers-21"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/characters-stickers-21.webp" width="320" alt="文字のグリフだけで描くキャラ・タイポ肖像 – GPT Image 2.6"></a>
+
+**プロンプト:**
+
+```text
+熱門虛構女性角色 × Glyph-based Portrait × 字形構築 × 極簡文字藝術。
+
+每張獨立隨機抽取一位不同的熱門成年虛構女性角色，從角色代表色中選擇一色作為主墨色。
+
+提取角色最具辨識度的髮型、五官神態與標誌性造型，將其轉譯為高度概括的字形結構。
+
+以角色名稱中的文字及字母作為唯一的人物造型單元，利用字形自身的曲線、筆畫、轉折與內部留白構築人物。
+
+透過字形的尺度、旋轉、排列與方向變化，使每組文字直接承擔相應的人物造型功能。所有人物細節均源於可辨識的字形，字形之外保持純淨紙白。
+
+保留足以辨認角色的核心特徵，兼具文字可讀性、造型趣味與藝術抽象感。
+
+近白紙底，以纖細字體排出完整角色名及對應作品名稱。自由探索字體、字形組合、人物視角與構圖。
+
+9:16直式獨立單圖，每張分別生成，不自動裁切。
+左下深藍色實心圓點，後接極細字體「DeepBlue」。
+
+n=6
+```
+
+<a id="characters-stickers-22"></a>
+### 56. プリズム色収差と残像の実験的光学ポートレート
+
+作成者 [@DeepBlueX0](https://x.com/DeepBlueX0) · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=characters-stickers-22#characters-stickers-22)** · [元の投稿](https://x.com/DeepBlueX0/status/2126253744048554148)
+
+キャラクターの輪郭が光の屈折と繊細なスペクトル色帯、半透明の残像へと溶け込んでいく余白豊かな9:16光学アート肖像です。
+
+<a href="https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=characters-stickers-22#characters-stickers-22"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/characters-stickers-22.webp" width="320" alt="プリズム色収差と残像の実験的光学ポートレート – GPT Image 2.6"></a>
+
+**プロンプト:**
+
+```text
+熱門虛構女性角色 × Prismatic Dispersion × 光譜殘像 × 實驗性光學藝術。
+
+每張獨立隨機抽取一位熱門成年虛構女性角色，保留其標誌性造型、代表色與人物氣質。
+
+將角色轉化為一幅具有光學色散特徵的藝術肖像，使人物局部輪廓在光線折射、色彩分離與透明疊影中逐漸消融。
+
+從清晰的人物形態自然過渡至細膩的光譜色帶、半透明殘像與柔和光暈，使角色彷彿由光線重新構成。
+
+根據角色自身的色彩與造型特徵，自由設計光譜的方向、密度、透明度及空間關係。
+
+以精緻纖細的字體排版角色名稱及其對應的作品、企劃或品牌名稱，讓文字與光學構成自然融合。
+
+自由變化背景、人物姿態、光學機制與構圖。純淨通透，大面積留白，具有實驗攝影與當代光學藝術的美感。
+
+9:16直式獨立單圖，每張分別生成，不自動裁切。
+左下深藍色實心圓點，後接極細字體「DeepBlue」。
+
+n=6
+```
+
+<a id="characters-stickers-23"></a>
+### 57. 長時間露光×セルアニメの時間堆積ポートレート
+
+作成者 [@DeepBlueX0](https://x.com/DeepBlueX0) · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=characters-stickers-23#characters-stickers-23)** · [元の投稿](https://x.com/DeepBlueX0/status/2123634083821744311)
+
+くっきりとしたセル画のアニメ少女を据え、背景には季節の移ろいや光の軌跡が実写の長時間露光のように重なり合う静謐な9:16作品です。
+
+<a href="https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=characters-stickers-23#characters-stickers-23"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/characters-stickers-23.webp" width="320" alt="長時間露光×セルアニメの時間堆積ポートレート – GPT Image 2.6"></a>
+
+**プロンプト:**
+
+```text
+【二次元女性角色】× 超長曝光攝影 × 精緻日系賽璐珞 × 時間沉積肖像。
+
+每張獨立選擇一位成年角色，保留經典髮型、五官、服裝輪廓、代表色與標誌性配件。
+
+人物採用精緻日系賽璐珞畫法，具有清晰輪廓、純淨色塊、硬邊陰影與自然安靜的神態。
+
+創作一張彷彿經過極長時間曝光的實驗攝影作品，讓同一空間中不同時刻的變化累積在單一畫面。
+
+角色位於畫面中的固定位置，人物面部與主要辨識特徵保持清晰。
+
+背景呈現同一場景在不同時間階段的重疊狀態，例如樹木生長與落葉、建築施工與拆除、潮水漲落、日光軌跡或季節變換。
+
+所有時間層使用同一個固定攝影機位、相同地平線與空間透視。較短暫出現的物件呈現淡薄透明殘影，長時間存在的結構則保持清晰。
+
+利用光線累積、半透明建築輪廓與環境變化，讓觀眾感受到時間在人物周圍緩慢流逝。
+
+人物本體保持精緻動漫造型，背景保留真實攝影的材質、光線與長曝光痕跡。
+
+構圖安靜，主體偏離中心，大面積留白，色彩克制，具有實驗攝影與詩意角色肖像的融合美感。
+
+每張獨立變化角色、場景、時間跨度、環境事件與構圖，保持同一空間多個時刻累積成單張影像的核心機制。
+
+嚴格 9:16 直式獨立單圖，每張分別生成，禁止宮格、拼圖或分屏。左下深藍實心圓點，後接白色自然手寫體「DeepBlue」。
+n=9
+```
+
+<a id="characters-stickers-24"></a>
+### 58. 銅版エッチング×ロシア構成主義のキャラ版画アート
+
+作成者 [@DeepBlueX0](https://x.com/DeepBlueX0) · 2:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=characters-stickers-24#characters-stickers-24)** · [元の投稿](https://x.com/DeepBlueX0/status/2127305953813176754)
+
+繊細な銅版エッチングの刻線からロシア構成主義的なハードエッジ幾何学色面へと連続する、アニメ・ゲーム女性キャラの2:3版画風ポスターです。
+
+<a href="https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=characters-stickers-24#characters-stickers-24"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/characters-stickers-24.webp" width="320" alt="銅版エッチング×ロシア構成主義のキャラ版画アート – GPT Image 2.6"></a>
+
+**プロンプト:**
+
+```text
+动漫遊戲女角色 × 銅版蝕刻 × 俄國構成主義 × 絲網印刷 × 硬邊繪畫。
+
+每張獨立隨機抽取一位不同的熱門成年動漫遊戲女角色，優先跨作品選取，保留角色最具辨識度的髮型、神態、服裝輪廓、代表色及標誌性配件。
+
+根據角色的身份、能力、故事背景與世界觀，選取一個具有高度辨識度的專屬元素，將其重構為具有強烈視覺張力的前景形體。
+
+以銅版蝕刻呈現形體的精密結構、黑色細線、疏密排線與細微擦痕。從形體中提取具有方向性的結構刻線，讓刻線越過物體邊界，保持原有的方向與視覺連續性，逐漸延伸為絲網印刷的硬邊幾何色塊。
+
+從角色的代表色、衣裝色彩、能力特徵及原作世界觀中，選取一至三種主題色進行絲網印刷，依照構圖需要建立色彩主次關係。局部保留自然的套色偏移、油墨疊印、紙面露底及細微印刷痕跡。
+
+讓部分幾何色塊自然接入人物的服裝、髮束、配件或其他標誌性形態，使蝕刻線條、平面色塊與角色造型形成連續且富有巧思的視覺關係。
+
+運用俄國構成主義的方向性、非對稱構圖、尺度反差與幾何秩序，結合硬邊繪畫的精準色塊邊界，在精密蝕刻與簡潔平面之間形成鮮明反差。
+
+每張從零構圖，人物姿態、視角、前景形體、刻線方向、幾何形態、主題色、紙張底色及留白關係自由變化。保持疏密有致的大面積留白與高級版畫藝術質感。
+
+直式 2:3，每張分別生成獨立單圖。
+
+左下深藍小圓點，後接白色極細體 DeepBlue。
+
+n=6
+```
+
+<a id="characters-stickers-25"></a>
+### 59. 淡い藤棚の下で腕を上げる銀髪エルフのイラスト
+
+作成者 [@taoartc](https://x.com/taoartc) · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=characters-stickers-25#characters-stickers-25)** · [元の投稿](https://x.com/taoartc/status/2122624587926233202)
+
+黒・白・アンティークゴールドの衣装に身を包み、頭の後ろで手を組む銀髪エルフを淡い紫の藤の花と柔らかな昼光の中に描いた縦型ファンタジーイラストです。
+
+<a href="https://apiko.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=characters-stickers-25#characters-stickers-25"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/characters-stickers-25.webp" width="320" alt="淡い藤棚の下で腕を上げる銀髪エルフのイラスト – GPT Image 2.6"></a>
+
+**プロンプト:**
+
+```text
+A tall vertical fantasy character illustration of an adult elven woman shown from the waist up, with both arms raised and her hands resting behind her head. Her face angles slightly downward toward the right side of the image. She has porcelain-fair skin, a delicate tapered face, one luminous blue eye clearly visible beneath long silver-white bangs, and a pointed ear on the left side of the image. Small braids gather her hair behind that ear, decorated with hanging violet ornaments; long straight strands fall over her shoulders and chest.
+
+She wears a fitted black, white, and antique-gold fantasy bodice with a high embroidered collar and turquoise gemstones at the throat and waist. The white front panels sit farther apart, creating a lower, wider neckline that reveals more of her chest. The sleeveless cut leaves her shoulders, underarms, and the sides of her upper torso visible, while the dark fitted waist and gold detailing retain the costume’s distinctive shape.
+
+Place her beneath pale violet wisteria beside a quiet garden veranda. A few hanging flower clusters and soft green leaves frame the sides; the background remains light and uncluttered. Gentle daylight from the left gives her silver hair, face, arms, and white fabric soft highlights. Faint leaf shadows fall across one shoulder and the bodice, while the shaded side retains clear detail. Keep the lighting natural and even, with subtle depth rather than dramatic beams or strong color contrast. Preserve the close crop, raised-arm pose, silver hair, blue eye, pointed ear, violet ornaments, and black-white-gold costume. Use refined anime linework, smooth skin shading, fine hair strands, delicate floral detail, and restrained painterly light.
 ```
 
 [← README に戻る](../README_ja.md)

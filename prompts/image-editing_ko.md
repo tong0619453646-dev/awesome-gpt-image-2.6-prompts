@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.6-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.6 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-364_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-407_cases-111111)](../README_ko.md#menu)
 [![Try GPT Image 2.6 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.6-on_APIKO-4F46E5)](https://apiko.app/ko/models/gpt-image-2.6-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=model_try)
 [![GPT Image 2.6 API docs](https://img.shields.io/badge/GPT_Image_2.6-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2.6-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=docs)
 
@@ -17,7 +17,7 @@
 
 # ✏️ 이미지 편집과 마크업 · Awesome GPT Image 2.6 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 15개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 17개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
 > 업로드한 이미지에서 한 곳만 바꾸고 나머지는 그대로 두는 프롬프트로, 흔히 원으로 위치를 표시합니다.
 
@@ -36,9 +36,11 @@
 - [빨간 원 부분 색 변경 템플릿](#image-editing-13)
 - [화풍은 그대로, 묘사 밀도 높이기](#image-editing-16)
 - [원본 사진과 스위스 기하학 심볼 분할 포스터](#image-editing-17)
+- [위진풍 신중식 교령 원피스 여행 스냅](#image-editing-18)
+- [중국 7대 왕조 전통 복식 도감 에디토리얼](#image-editing-19)
 
 <a id="image-editing-01"></a>
-### 54. 원으로 표시한 꽃병을 코발트 블루로
+### 60. 원으로 표시한 꽃병을 코발트 블루로
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#guide-an-edit-with-markup) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-01#image-editing-01)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#guide-an-edit-with-markup)
 
@@ -55,7 +57,7 @@ Recolor the striped vase inside the red circle to solid cobalt blue ceramic. Kee
 ```
 
 <a id="image-editing-02"></a>
-### 55. 레이아웃 유지한 인포그래픽 스페인어 번역
+### 61. 레이아웃 유지한 인포그래픽 스페인어 번역
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#translate-while-preserving-layout) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-02#image-editing-02)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#translate-while-preserving-layout)
 
@@ -72,7 +74,7 @@ Translate the text in the infographic to Spanish. Do not change any other aspect
 ```
 
 <a id="image-editing-03"></a>
-### 56. 참고 이미지 픽셀 스타일로 그린 라이더
+### 62. 참고 이미지 픽셀 스타일로 그린 라이더
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#transfer-a-visual-style) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-03#image-editing-03)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#transfer-a-visual-style)
 
@@ -89,7 +91,7 @@ Use the same style from the input image and generate a man riding a motorcycle o
 ```
 
 <a id="image-editing-04"></a>
-### 57. 얼굴은 그대로, 옷만 교체
+### 63. 얼굴은 그대로, 옷만 교체
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#preserve-identity-and-change-clothing) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-04#image-editing-04)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#preserve-identity-and-change-clothing)
 
@@ -106,7 +108,7 @@ Edit the image to dress the woman using the provided clothing images. Do not cha
 ```
 
 <a id="image-editing-05"></a>
-### 58. 두 번째 사진 속 개를 첫 사진에 합성
+### 64. 두 번째 사진 속 개를 첫 사진에 합성
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#combine-references) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-05#image-editing-05)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#combine-references)
 
@@ -123,7 +125,7 @@ Place the dog from the second image into the setting of image 1, right next to t
 ```
 
 <a id="image-editing-06"></a>
-### 59. 계곡 스케치를 실사 사진으로
+### 65. 계곡 스케치를 실사 사진으로
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#turn-a-drawing-into-a-realistic-image) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-06#image-editing-06)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#turn-a-drawing-into-a-realistic-image)
 
@@ -143,7 +145,7 @@ Do not add new elements or text.
 ```
 
 <a id="image-editing-07"></a>
-### 60. 손에 든 꽃만 지우기
+### 66. 손에 든 꽃만 지우기
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#remove-an-object) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-07#image-editing-07)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#remove-an-object)
 
@@ -160,7 +162,7 @@ Remove the flower from man's hand. Do not change anything else.
 ```
 
 <a id="image-editing-08"></a>
-### 61. 캠핑장에서 곰에게 쫓기는 사람
+### 67. 캠핑장에서 곰에게 쫓기는 사람
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#insert-a-person-into-a-scene) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-08#image-editing-08)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#insert-a-person-into-a-scene)
 
@@ -177,7 +179,7 @@ The campsite is in Yosemite National Park, with believable natural details. The 
 ```
 
 <a id="image-editing-09"></a>
-### 62. 같은 빌보드를 눈 내리는 저녁으로
+### 68. 같은 빌보드를 눈 내리는 저녁으로
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#change-one-condition) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-09#image-editing-09)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#change-one-condition)
 
@@ -194,7 +196,7 @@ Make it look like a winter evening with snowfall.
 ```
 
 <a id="image-editing-10"></a>
-### 63. 흰 의자를 원목 의자로 교체
+### 69. 흰 의자를 원목 의자로 교체
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#change-furniture-in-a-room) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-10#image-editing-10)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#change-furniture-in-a-room)
 
@@ -214,7 +216,7 @@ Photorealistic contact shadows and fabric texture.
 ```
 
 <a id="image-editing-11"></a>
-### 64. 빨간 원엔 산타 모자, 파란 원은 선물로
+### 70. 빨간 원엔 산타 모자, 파란 원은 선물로
 
 작성자 [@IHayato](https://x.com/IHayato) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-11#image-editing-11)** · [원본 게시물](https://x.com/IHayato/status/2118151619212890291)
 
@@ -231,7 +233,7 @@ Photorealistic contact shadows and fabric texture.
 ```
 
 <a id="image-editing-12"></a>
-### 65. 도어스코프로 본 캐릭터
+### 71. 도어스코프로 본 캐릭터
 
 작성자 [@kabumira862571](https://x.com/kabumira862571) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-12#image-editing-12)** · [원본 게시물](https://x.com/kabumira862571/status/2118220107487051883)
 
@@ -256,7 +258,7 @@ Prompt（画像アップロード）：
 ```
 
 <a id="image-editing-13"></a>
-### 66. 빨간 원 부분 색 변경 템플릿
+### 72. 빨간 원 부분 색 변경 템플릿
 
 작성자 [@just_v3ra](https://x.com/just_v3ra) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-13#image-editing-13)** · [원본 게시물](https://x.com/just_v3ra/status/2118243623300993210)
 
@@ -271,7 +273,7 @@ Remove the red circle from the finished image.
 ```
 
 <a id="image-editing-16"></a>
-### 67. 화풍은 그대로, 묘사 밀도 높이기
+### 73. 화풍은 그대로, 묘사 밀도 높이기
 
 작성자 [@notoro_ai](https://x.com/notoro_ai) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-16#image-editing-16)** · [원본 게시물](https://x.com/notoro_ai/status/2118971356578742730)
 
@@ -364,7 +366,7 @@ Remove the red circle from the finished image.
 ```
 
 <a id="image-editing-17"></a>
-### 68. 원본 사진과 스위스 기하학 심볼 분할 포스터
+### 74. 원본 사진과 스위스 기하학 심볼 분할 포스터
 
 작성자 [@ZaraIrahh](https://x.com/ZaraIrahh) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-17#image-editing-17)** · [원본 게시물](https://x.com/ZaraIrahh/status/2124087683983257695)
 
@@ -394,6 +396,88 @@ Mandatory Requirements:
 * The bottom half must feature abstract graphics developed directly from the subject.
 
 * Do not use random decorative shapes or unrelated graphic elements.
+```
+
+<a id="image-editing-18"></a>
+### 75. 위진풍 신중식 교령 원피스 여행 스냅
+
+작성자 [@DeepBlueX0](https://x.com/DeepBlueX0) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-18#image-editing-18)** · [원본 게시물](https://x.com/DeepBlueX0/status/2127585252004806717)
+
+비대칭 오프숄더 위진풍 의상을 입은 여성이 여행 중 미처 정돈하지 못한 찰나를 아이폰 스냅 감성으로 담아낸 9:16 시적 포트레이트입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-18#image-editing-18"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/image-editing-18.webp" width="320" alt="위진풍 신중식 교령 원피스 여행 스냅 – GPT Image 2.6"></a>
+
+**프롬프트:**
+
+```text
+魏晉風交領衫裙 × 新中式剪裁 × iPhone 隨手抓拍 × Oriental Editorial × Poetic Fragility。
+
+整組保持同一位二十多歲成年東亞女性，小巧精緻的五官，白皙粉嫩的肌膚，深色長髮，身材高挑修長，突出上圍曲線，腰身纖細。
+
+身穿輕盈雅致的魏晉風交領衫裙，融合新中式非對稱剪裁，單側露肩，低位交領自然交疊，領口舒展，展現鎖骨與上胸的柔美曲線，自然收腰，含蓄而富有鬆弛感。
+
+配色、材質、衣袖、紋樣、髮型與配飾獨立抽取，同組服飾造型各異。
+
+每張從零構思一件旅行途中正在發生的小事，捕捉人物尚未整理好自己的一瞬間。讓破碎感源於偶然性、細微失序、不完美的細節與未完成的動作，呈現自然的情緒張力與故事餘韻。
+
+人物的表情、情緒、視線、頭部朝向與肢體動作隨事件自然變化，同組各異。
+
+根據事件自由決定場景、天氣、光線、景別、機位與構圖。iPhone 原相機成像，自然曝光、真實色彩與細膩肌膚質感，具有私人旅行相冊的抓拍感。
+
+9:16 原生直式，每張分別生成獨立單圖。
+
+左下深藍小圓點，後接白色極細體 DeepBlue。
+
+n=6
+```
+
+<a id="image-editing-19"></a>
+### 76. 중국 7대 왕조 전통 복식 도감 에디토리얼
+
+작성자 [@DeepBlueX0](https://x.com/DeepBlueX0) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-19#image-editing-19)** · [원본 게시물](https://x.com/DeepBlueX0/status/2126508537883037710)
+
+한나라부터 청나라까지 중국 7개 왕조의 고증된 여성 내의와 치마 복식을 동양 서예 포스터 레이아웃으로 담아낸 역사 복식 화보입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-19#image-editing-19"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/image-editing-19.webp" width="320" alt="중국 7대 왕조 전통 복식 도감 에디토리얼 – GPT Image 2.6"></a>
+
+**프롬프트:**
+
+```text
+《華夏七朝・貼身衣裳》× 歷史服飾圖鑑 × Editorial 人像 × 東方書法海報設計。
+
+本組共生成7張，從以下七種歷史女性內衣及對應下裝中不放回隨機抽取，七種各出現一次，每張只呈現一個朝代。
+
+漢代・抱腹：平面絲帛衣片圍裹腹部，以上下繫帶固定，自然形成布料褶皺。搭配漢代多片拼接的繫腰長裙，裙身自然垂墜。
+
+魏晉・兩當：前後兩片相對平直的衣身，肩部連接，兩側分片繫合。搭配魏晉多幅拼接長裙，裙身舒展，腰間繫束。
+
+唐代・訶子（推測復原）：略具挺度的絲織物圍裹胸部，形成無肩帶胸衣。搭配唐代高腰多幅長裙，裙腰提高至胸下或胸部。
+
+宋代・抹胸：柔軟絲羅胸腹衣片，頸後與腰後分別繫合，衣身向下包覆腹部。搭配宋代兩片式旋裙或細褶長裙，腰間繫帶，裙身修長輕盈。
+
+元代・合歡襟：無肩帶圍裹式衣身，前中襟縱向排列花扣，背部兩條緞帶斜向交叉固定。搭配元代繫腰長裙，採用符合時代特徵的織錦與紋樣。
+
+明代・主腰：有肩背心式衣身，前片完整，背部開合，肩部、腋下及腰部設置多組繫帶。搭配明代馬面裙，前後裙門平整，兩側褶襇清晰，腰部繫束。
+
+清代・肚兜：菱形或近菱形單片衣身，掛頸及腰後繫帶，覆蓋胸腹，傳統絲綢與吉祥刺繡。搭配清代漢族女性寬鬆繫腰長褲或清式裙裝。
+
+二十多歲的成年東亞女性，五官自然且具有個人特色，身形高挑纖長，胸部自然飽滿，腰腹平坦，細腰圓臀，肌膚白皙帶淡粉感。
+
+以相應朝代的出土服飾、歷史繪畫及服飾研究為造型依據，保留傳統平面裁剪、衣片結構、繫合方式及自然布料形態。內衣、下裝、腰線、髮式、妝容、配飾與外搭均符合對應朝代的穿著邏輯。
+
+自由探索符合時代特徵的面料、傳統色彩與織繡紋樣。每張獨立構思人物容貌、神態、姿態、場景、光影、拍攝角度及構圖，清晰展現內衣與下裝的完整制式。
+
+將對應朝代及內衣名稱設計為藝術標題。漢代參考漢隸，魏晉參考魏碑與行楷，唐代參考唐楷，宋代參考宋人書法，元代參考趙孟頫書風，明代參考明代版刻字體，清代參考清代館閣體。
+
+自由設計文字大小、疏密、排列方向、色彩與位置，使書法字形、服飾美學與攝影構圖自然融合，形成具有時代辨識度的藝術海報。
+
+真實肌膚紋理，細膩絲織物質感，人物與環境光影自然協調，兼具歷史文化氣息、女性美學與高級雜誌藝術指導質感。
+
+嚴格9:16直式獨立單圖，每張分別生成，不拼圖、不分屏、不自動裁切。
+
+左下深藍色實心圓點，後接極細字體「DeepBlue」。
+
+n=7
 ```
 
 [← README로 돌아가기](../README_ko.md)
