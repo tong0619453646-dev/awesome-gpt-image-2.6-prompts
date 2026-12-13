@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.6-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.6 提示詞" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-407_cases-111111)](../README_zh-TW.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-476_cases-111111)](../README_zh-TW.md#menu)
 [![Try GPT Image 2.6 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.6-on_APIKO-4F46E5)](https://apiko.app/zh-tw/models/gpt-image-2.6-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=model_try)
 [![GPT Image 2.6 API docs](https://img.shields.io/badge/GPT_Image_2.6-API_docs-111111)](https://apiko.app/zh-tw/docs/api-manual/image-series/gpt-image-2.6-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=docs)
 
@@ -11,13 +11,12 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](portrait-photography_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-Current-111111)](portrait-photography_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](portrait-photography_ko.md)
-[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](portrait-photography_ja.md)
 
 </div>
 
 # 📷 人像與攝影 · Awesome GPT Image 2.6 提示詞
 
-[← 回到 README](../README_zh-TW.md) · 本頁共 41 則。提示詞保持原文，未翻譯。
+[← 回到 README](../README_zh-TW.md) · 本頁共 44 則。提示詞保持原文，未翻譯。
 
 > 照拍攝需求寫人物：鏡頭、光線、取景，以及皮膚或布料的質感。
 
@@ -62,9 +61,12 @@
 - [70 年代泛黃褪色底片幻燈片風格人像](#portrait-photography-41)
 - [臉部投影青色手寫字句的賽博詩意特寫](#portrait-photography-42)
 - [萬物皆可微縮景觀的創意微觀世界](#portrait-photography-43)
+- [洛神賦古典水畔CCD實驗人像](#portrait-photography-44)
+- [沖繩白沙海灘正午外帶街拍](#portrait-photography-45)
+- [極簡JSON池畔正午綁髮隨拍](#portrait-photography-46)
 
 <a id="portrait-photography-01"></a>
-### 132. 漁船上補網的老水手
+### 172. 漁船上補網的老水手
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#control-style-and-lighting) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-01#portrait-photography-01)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#control-style-and-lighting)
 
@@ -83,7 +85,7 @@ The image should feel honest and unposed, with real skin texture, worn materials
 ```
 
 <a id="portrait-photography-02"></a>
-### 133. 1969 年伯特利音樂節人潮
+### 173. 1969 年伯特利音樂節人潮
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#use-historical-and-real-world-context) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-02#portrait-photography-02)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#use-historical-and-real-world-context)
 
@@ -99,7 +101,7 @@ Photorealistic, period-accurate clothing, staging, and environment.
 ```
 
 <a id="portrait-photography-03"></a>
-### 134. 在家捧著茶杯的女子
+### 174. 在家捧著茶杯的女子
 
 作者 [@v3rt0x_](https://x.com/v3rt0x_) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-03#portrait-photography-03)** · [原帖](https://x.com/v3rt0x_/status/2118147596891901957)
 
@@ -114,7 +116,7 @@ a realistic photo of a woman holding a cup of tea inside her home
 ```
 
 <a id="portrait-photography-04"></a>
-### 135. 參考圖角色定時傳自拍訊息
+### 175. 參考圖角色定時傳自拍訊息
 
 作者 [@elle_elle_e](https://x.com/elle_elle_e) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-04#portrait-photography-04)** · [原帖](https://x.com/elle_elle_e/status/2118293441751007660)
 
@@ -173,7 +175,7 @@ CHARACTER = 「DEFAULT」
 ```
 
 <a id="portrait-photography-06"></a>
-### 136. 90 年代底片感隨拍
+### 176. 90 年代底片感隨拍
 
 作者 [@AIwithSarah_](https://x.com/AIwithSarah_) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-06#portrait-photography-06)** · [原帖](https://x.com/AIwithSarah_/status/2118202866448077182)
 
@@ -186,7 +188,7 @@ A young woman with the same unchanged face and soft natural complexion, captured
 ```
 
 <a id="portrait-photography-08"></a>
-### 137. 街頭時尚雜誌特寫
+### 177. 街頭時尚雜誌特寫
 
 作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-08#portrait-photography-08)** · [原帖](https://x.com/Goodmanprotocol/status/2118925189329420653)
 
@@ -220,7 +222,7 @@ Aspect Ratio: 4:5 | Style: Photorealistic Editorial Photography
 ```
 
 <a id="portrait-photography-09"></a>
-### 138. 雜誌棚拍人像·霧氣輪廓光
+### 178. 雜誌棚拍人像·霧氣輪廓光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-09#portrait-photography-09)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-1)
 
@@ -233,7 +235,7 @@ editorial studio portrait, volumetric fog with rim light, 100mm macro, commercia
 ```
 
 <a id="portrait-photography-10"></a>
-### 139. 街頭抓拍人像·柔和窗光
+### 179. 街頭抓拍人像·柔和窗光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-10#portrait-photography-10)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-2)
 
@@ -246,7 +248,7 @@ candid street portrait, soft window light, 85mm lens, shallow depth of field, 4:
 ```
 
 <a id="portrait-photography-11"></a>
-### 140. 商務形象照·硬調主光
+### 180. 商務形象照·硬調主光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-11#portrait-photography-11)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-3)
 
@@ -259,7 +261,7 @@ corporate headshot, hard directional key light with subtle fill, isometric 3D re
 ```
 
 <a id="portrait-photography-12"></a>
-### 141. 雙重曝光人像·黃金時刻逆光
+### 181. 雙重曝光人像·黃金時刻逆光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-12#portrait-photography-12)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-4)
 
@@ -272,7 +274,7 @@ artistic double exposure portrait, golden hour backlight, top-down flat lay, 16:
 ```
 
 <a id="portrait-photography-13"></a>
-### 142. 電影感特寫·暗調氛圍光
+### 182. 電影感特寫·暗調氛圍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-13#portrait-photography-13)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-5)
 
@@ -285,7 +287,7 @@ cinematic close-up, moody low-key lighting, wide angle, architectural compositio
 ```
 
 <a id="portrait-photography-14"></a>
-### 143. 雜誌棚拍人像·均勻棚拍光
+### 183. 雜誌棚拍人像·均勻棚拍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-14#portrait-photography-14)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-6)
 
@@ -298,7 +300,7 @@ editorial studio portrait, even diffused studio light, film grain, analog color 
 ```
 
 <a id="portrait-photography-15"></a>
-### 144. 街頭抓拍人像·霧氣輪廓光
+### 184. 街頭抓拍人像·霧氣輪廓光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-15#portrait-photography-15)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-7)
 
@@ -311,7 +313,7 @@ candid street portrait, volumetric fog with rim light, isometric 3D render look,
 ```
 
 <a id="portrait-photography-16"></a>
-### 145. 商務形象照·柔和窗光
+### 185. 商務形象照·柔和窗光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-16#portrait-photography-16)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-8)
 
@@ -324,7 +326,7 @@ corporate headshot, soft window light, wide angle, architectural composition, 4:
 ```
 
 <a id="portrait-photography-17"></a>
-### 146. 雙重曝光人像·硬調主光
+### 186. 雙重曝光人像·硬調主光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-17#portrait-photography-17)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-9)
 
@@ -337,7 +339,7 @@ artistic double exposure portrait, hard directional key light with subtle fill, 
 ```
 
 <a id="portrait-photography-18"></a>
-### 147. 電影感特寫·黃金時刻逆光
+### 187. 電影感特寫·黃金時刻逆光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-18#portrait-photography-18)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-10)
 
@@ -350,7 +352,7 @@ cinematic close-up, golden hour backlight, 85mm lens, shallow depth of field, 16
 ```
 
 <a id="portrait-photography-19"></a>
-### 148. 雜誌棚拍人像·暗調氛圍光
+### 188. 雜誌棚拍人像·暗調氛圍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-19#portrait-photography-19)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-11)
 
@@ -363,7 +365,7 @@ editorial studio portrait, moody low-key lighting, top-down flat lay, 4:3 compos
 ```
 
 <a id="portrait-photography-20"></a>
-### 149. 街頭抓拍人像·均勻棚拍光
+### 189. 街頭抓拍人像·均勻棚拍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-20#portrait-photography-20)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-12)
 
@@ -376,7 +378,7 @@ candid street portrait, even diffused studio light, wide angle, architectural co
 ```
 
 <a id="portrait-photography-21"></a>
-### 150. 商務形象照·霧氣輪廓光
+### 190. 商務形象照·霧氣輪廓光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-21#portrait-photography-21)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-13)
 
@@ -389,7 +391,7 @@ corporate headshot, volumetric fog with rim light, 85mm lens, shallow depth of f
 ```
 
 <a id="portrait-photography-22"></a>
-### 151. 雙重曝光人像·柔和窗光
+### 191. 雙重曝光人像·柔和窗光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-22#portrait-photography-22)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-14)
 
@@ -402,7 +404,7 @@ artistic double exposure portrait, soft window light, film grain, analog color s
 ```
 
 <a id="portrait-photography-23"></a>
-### 152. 電影感特寫·硬調主光
+### 192. 電影感特寫·硬調主光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-23#portrait-photography-23)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-15)
 
@@ -415,7 +417,7 @@ cinematic close-up, hard directional key light with subtle fill, isometric 3D re
 ```
 
 <a id="portrait-photography-24"></a>
-### 153. 雜誌棚拍人像·黃金時刻逆光
+### 193. 雜誌棚拍人像·黃金時刻逆光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-24#portrait-photography-24)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-16)
 
@@ -428,7 +430,7 @@ editorial studio portrait, golden hour backlight, 100mm macro, commercial produc
 ```
 
 <a id="portrait-photography-25"></a>
-### 154. 街頭抓拍人像·暗調氛圍光
+### 194. 街頭抓拍人像·暗調氛圍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-25#portrait-photography-25)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-17)
 
@@ -441,7 +443,7 @@ candid street portrait, moody low-key lighting, 85mm lens, shallow depth of fiel
 ```
 
 <a id="portrait-photography-26"></a>
-### 155. 商務形象照·均勻棚拍光
+### 195. 商務形象照·均勻棚拍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-26#portrait-photography-26)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-18)
 
@@ -454,7 +456,7 @@ corporate headshot, even diffused studio light, isometric 3D render look, 1:1 co
 ```
 
 <a id="portrait-photography-27"></a>
-### 156. 雙重曝光人像·霧氣輪廓光
+### 196. 雙重曝光人像·霧氣輪廓光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-27#portrait-photography-27)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-19)
 
@@ -467,7 +469,7 @@ artistic double exposure portrait, volumetric fog with rim light, top-down flat 
 ```
 
 <a id="portrait-photography-28"></a>
-### 157. 電影感特寫·柔和窗光
+### 197. 電影感特寫·柔和窗光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-28#portrait-photography-28)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-20)
 
@@ -480,7 +482,7 @@ cinematic close-up, soft window light, wide angle, architectural composition, 4:
 ```
 
 <a id="portrait-photography-29"></a>
-### 158. 雜誌棚拍人像·硬調主光
+### 198. 雜誌棚拍人像·硬調主光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-29#portrait-photography-29)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-21)
 
@@ -493,7 +495,7 @@ editorial studio portrait, hard directional key light with subtle fill, film gra
 ```
 
 <a id="portrait-photography-30"></a>
-### 159. 街頭抓拍人像·黃金時刻逆光
+### 199. 街頭抓拍人像·黃金時刻逆光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-30#portrait-photography-30)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-22)
 
@@ -506,7 +508,7 @@ candid street portrait, golden hour backlight, isometric 3D render look, 16:9 co
 ```
 
 <a id="portrait-photography-31"></a>
-### 160. 商務形象照·暗調氛圍光
+### 200. 商務形象照·暗調氛圍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-31#portrait-photography-31)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-23)
 
@@ -519,7 +521,7 @@ corporate headshot, moody low-key lighting, wide angle, architectural compositio
 ```
 
 <a id="portrait-photography-32"></a>
-### 161. 雙重曝光人像·均勻棚拍光
+### 201. 雙重曝光人像·均勻棚拍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-32#portrait-photography-32)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-24)
 
@@ -532,7 +534,7 @@ artistic double exposure portrait, even diffused studio light, 100mm macro, comm
 ```
 
 <a id="portrait-photography-33"></a>
-### 162. 電影感特寫·霧氣輪廓光
+### 202. 電影感特寫·霧氣輪廓光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-33#portrait-photography-33)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-25)
 
@@ -545,7 +547,7 @@ cinematic close-up, volumetric fog with rim light, 85mm lens, shallow depth of f
 ```
 
 <a id="portrait-photography-34"></a>
-### 163. 雜誌棚拍人像·柔和窗光
+### 203. 雜誌棚拍人像·柔和窗光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-34#portrait-photography-34)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-26)
 
@@ -558,7 +560,7 @@ editorial studio portrait, soft window light, top-down flat lay, 4:5 composition
 ```
 
 <a id="portrait-photography-35"></a>
-### 164. 街頭抓拍人像·硬調主光
+### 204. 街頭抓拍人像·硬調主光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-35#portrait-photography-35)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-27)
 
@@ -571,7 +573,7 @@ candid street portrait, hard directional key light with subtle fill, wide angle,
 ```
 
 <a id="portrait-photography-36"></a>
-### 165. 商務形象照·黃金時刻逆光
+### 205. 商務形象照·黃金時刻逆光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-36#portrait-photography-36)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-28)
 
@@ -584,7 +586,7 @@ corporate headshot, golden hour backlight, 85mm lens, shallow depth of field, 16
 ```
 
 <a id="portrait-photography-37"></a>
-### 166. 日本職場女性：單眼實拍與手機隨拍對比
+### 206. 日本職場女性：單眼實拍與手機隨拍對比
 
 作者 [@buusk4](https://x.com/buusk4) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-37#portrait-photography-37)** · [原帖](https://x.com/buusk4/status/2118543259257712714)
 
@@ -601,7 +603,7 @@ corporate headshot, golden hour backlight, 85mm lens, shallow depth of field, 16
 ```
 
 <a id="portrait-photography-38"></a>
-### 167. 70 年代好萊塢聚光燈復古棚拍人像
+### 207. 70 年代好萊塢聚光燈復古棚拍人像
 
 作者 [@mehvishs25](https://x.com/mehvishs25) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-38#portrait-photography-38)** · [原帖](https://x.com/mehvishs25/status/2123408161449418956)
 
@@ -631,7 +633,7 @@ Maintain the reference woman's exact identity throughout. No cartoon features, n
 ```
 
 <a id="portrait-photography-39"></a>
-### 168. 暗黑煙霧環形光街頭風棚拍人像
+### 208. 暗黑煙霧環形光街頭風棚拍人像
 
 作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-39#portrait-photography-39)** · [原帖](https://x.com/Naiknelofar788/status/2118922441032700283)
 
@@ -665,7 +667,7 @@ Different face, altered identity, distorted facial features, artificial whitenin
 ```
 
 <a id="portrait-photography-40"></a>
-### 169. 深紅側光極簡冷感時尚雜誌人像
+### 209. 深紅側光極簡冷感時尚雜誌人像
 
 作者 [@saniaspeaks_](https://x.com/saniaspeaks_) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-40#portrait-photography-40)** · [原帖](https://x.com/saniaspeaks_/status/2119391748426469769)
 
@@ -690,7 +692,7 @@ Negative Prompt: Cartoon, anime, plastic skin, excessive retouching, distorted h
 ```
 
 <a id="portrait-photography-41"></a>
-### 170. 70 年代泛黃褪色底片幻燈片風格人像
+### 210. 70 年代泛黃褪色底片幻燈片風格人像
 
 作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-41#portrait-photography-41)** · [原帖](https://x.com/Naiknelofar788/status/2124000845410730443)
 
@@ -703,7 +705,7 @@ Preserve the subject’s likeness and surroundings from the reference image, res
 ```
 
 <a id="portrait-photography-42"></a>
-### 171. 臉部投影青色手寫字句的賽博詩意特寫
+### 211. 臉部投影青色手寫字句的賽博詩意特寫
 
 作者 [@iamsofiaijaz](https://x.com/iamsofiaijaz) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-42#portrait-photography-42)** · [原帖](https://x.com/iamsofiaijaz/status/2118561558511132918)
 
@@ -716,7 +718,7 @@ A cinematic, ultra-realistic close-up portrait of a young woman with wet, tousle
 ```
 
 <a id="portrait-photography-43"></a>
-### 172. 萬物皆可微縮景觀的創意微觀世界
+### 212. 萬物皆可微縮景觀的創意微觀世界
 
 作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:2 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-43#portrait-photography-43)** · [原帖](https://x.com/Goodmanprotocol/status/2120926383442735351)
 
@@ -740,6 +742,92 @@ Render everything with premium handcrafted diorama craftsmanship, realistic mate
 Creative freedom: Adapt the entire scene to the chosen subject. Do not force unrelated elements, repetitive layouts, or predefined compositions. Every generation should have its own original concept, environment, storytelling, and visual arrangement.
 
 FINAL STYLE: Museum-quality miniature artistry, photorealistic macro photography, imaginative storytelling, exceptional craftsmanship, and a visually captivating result. Generate for repairing of the car
+```
+
+<a id="portrait-photography-44"></a>
+### 213. 洛神賦古典水畔CCD實驗人像
+
+作者 [@DeepBlueX0](https://x.com/DeepBlueX0) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-44#portrait-photography-44)** · [原帖](https://x.com/DeepBlueX0/status/2121230469882871858)
+
+圍繞同一位著交領絲羅的洛河神女，以貼水仰拍、水面倒影與遮擋裁切等實驗鏡頭捕捉清麗生動的CCD寫真。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-44#portrait-photography-44"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/portrait-photography-44.webp" width="320" alt="洛神賦古典水畔CCD實驗人像 – GPT Image 2.6"></a>
+
+> 📎 這則需要你自己上傳參考圖。
+
+**提示詞:**
+
+```text
+《洛神赋》写真集 × 同一位洛河神女 × 随机镜头 × CCD柔焦。
+
+每张独立创作一张严格 9:16 竖版单图，满幅取景，逐张输出。景别、机位、构图和事件开放抽取。每张都能清楚辨认洛神的脸和神态，全身照也要近到能读出表情。
+
+【人物与服装】
+全组为同一位二十多岁的成年东亚女性。五官清丽柔和，黑色长发梳成简洁古典高髻，佩戴细金簪、小青玉与少量珍珠饰物。若提供参考图，以脸部、发髻和服饰作为人物身份依据。
+
+她身形高挑，肩颈舒展，四肢纤长。上围丰满突出，胸部轮廓圆润立体，腰线纤细，胸腰对比明显，整体比例自然。身穿米白交领丝罗长衣，系淡青衣带。交领服帖，内层自然承托，外层沿胸前弧度垂向收束的腰间。转身、抬手或坐下时，衣褶随身体受力自然变化。保留真实肌肤纹理、自然色差和柔和血色。
+
+【事件与神态抽卡】
+每张只抓一个正在发生的小事件。河风卷起袖口、衣带被岸草勾住、水光突然映上眼睛、踩稳湿石后松一口气，皆可作为灵感。让视线、手势、重心和表情回应同一件事，捕捉反应刚起、动作进行中或余波尚在的瞬间。自由探索专注、俏皮、意外、留恋、欲言又止等神态。
+
+【实验镜头抽卡】
+根据现场事件自由决定怎么拍。可贴水仰拍，让近处水纹擦过画面下沿；可借浅水倒影，让清晰的面孔从倒影里出现；可隔着湿石、岸草或掠过镜头的衣袖取景；也可用高位斜俯、贴近广角、偏心裁切、随动拖影或水面反光，自由探索其他拍法。
+
+每张选一种主导手法。遮挡与裁切给脸留出辨识空间，拖影可留在发梢、衣带或背景，广角透视可落在靠近镜头的衣袖和岩石上。全身、中景、近景和面部特写自由穿插。相邻照片拉开人物大小、观察方向、动作轮廓和留白位置，减少重复的提裙回头与半蹲伸手。
+
+【洛河与光线】
+清水、湿石、浅滩、疏草和远山构成自然河岸。阴天柔光、薄云侧光、夕照或蓝调暮色均可自由抽取，始终保留五官细节。人物、丝罗、岩石和水面共享现场光照。以真实织纹、衣料垂坠和河水反光呈现洛神的轻盈感。画面文字仅保留签名。
+
+左下签名：深蓝色实心圆点在前，白色手写体 DeepBlue 在后
+
+n=10
+```
+
+<a id="portrait-photography-45"></a>
+### 214. 沖繩白沙海灘正午外帶街拍
+
+作者 [@sdjn_wgc](https://x.com/sdjn_wgc) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-45#portrait-photography-45)** · [原帖](https://x.com/sdjn_wgc/status/2118901753923965090)
+
+以35mm鏡頭在正午硬光與白沙反光下跟拍剛游完泳的東亞女性，身穿比基尼與敞開亞麻襯衫提著外帶餐袋開懷前行。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-45#portrait-photography-45"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/portrait-photography-45.webp" width="320" alt="沖繩白沙海灘正午外帶街拍 – GPT Image 2.6"></a>
+
+**提示詞:**
+
+```text
+场景：
+虚构创意时尚摄影，冲绳白沙海滩的正午。她刚游完泳，带着麦当劳外带午餐往遮阳伞走，红色纸袋上的金色拱门与薯条盒清楚可辨，海面和礁石退在背景，画面只有她一人。
+
+人物：
+绝美23岁东亚成年女性，身材匀称丰满，上围自然饱满圆润，与纤细腰部形成明显而真实的比例，不夸张。湿发扎成高马尾，橘调唇，鼻尖微红，被海风吹乱额发，忍不住笑出声。
+
+服装：
+上身穿着纯白细绳三角杯比基尼，颈后蝴蝶结系带，杯缘有细密罗纹包边。下身是做旧浅蓝低腰牛仔热裤，裤脚毛边，腰侧挂着细金链。外面一件奶油色亚麻衬衫完全敞开，下摆被风吹向身后。
+
+姿态与构图：
+4:5竖幅，35毫米镜头平视跟拍，从头顶拍至膝上，人物占满画面大半。身体朝左前方迈步，脸转回镜头，一手拎纸袋，另一手握着薯条盒；包装留在身侧，不遮挡泳装。
+
+环境与光：
+正午硬光在沙地投下利落影子，白沙反光照亮脸部，肤色自然。超写实海滨生活摄影，光圈f/4，泳衣罗纹、牛仔毛边与亚麻纤维分别清楚呈现。
+```
+
+<a id="portrait-photography-46"></a>
+### 215. 極簡JSON池畔正午綁髮隨拍
+
+作者 [@Livvux](https://x.com/Livvux) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-46#portrait-photography-46)** · [原帖](https://x.com/Livvux/status/2130253321751441659)
+
+以三行精簡 JSON 描述陶土色泳池邊身穿青綠泳衣、在正午硬光下自然綁起頭髮的手機直出隨拍畫面。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=portrait-photography-46#portrait-photography-46"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/portrait-photography-46.webp" width="320" alt="極簡JSON池畔正午綁髮隨拍 – GPT Image 2.6"></a>
+
+**提示詞:**
+
+```text
+{
+  "scene": "Adult woman in a teal swimsuit on a striped towel by a terracotta hotel pool, tying up her hair.",
+  "camera": "Candid vertical smartphone photo, eye-level, slight wide angle.",
+  "light": "Hard noon sun, crisp shadows, natural skin texture."
+}
 ```
 
 [← 回到 README](../README_zh-TW.md)

@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.6-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.6 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-407_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-476_cases-111111)](../README_ko.md#menu)
 [![Try GPT Image 2.6 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.6-on_APIKO-4F46E5)](https://apiko.app/ko/models/gpt-image-2.6-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=model_try)
 [![GPT Image 2.6 API docs](https://img.shields.io/badge/GPT_Image_2.6-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2.6-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=docs)
 
@@ -11,13 +11,12 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](infographics-ui_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](infographics-ui_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-Current-111111)](infographics-ui_ko.md)
-[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](infographics-ui_ja.md)
 
 </div>
 
 # 📊 인포그래픽과 UI · Awesome GPT Image 2.6 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 56개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 69개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
 > 라벨까지 정해 둔 도해, 타임라인, 레시피 카드, 슬라이드, 앱 화면.
 
@@ -77,9 +76,22 @@
 - [2×2 빈티지 폴라로이드 여행 스크랩북 콜라주](#infographics-ui-62)
 - [목탄과 주홍빛의 일상 골목길 여행 포스터](#infographics-ui-63)
 - [4대 대멸종 사건의 2×2 '기하학적 영혼 다이어그램'](#infographics-ui-64)
+- [레트로 플랫 벡터 여행 포스터](#infographics-ui-65)
+- [바우하우스 기하학 여행 포스터](#infographics-ui-66)
+- [스위스 모더니즘 여행 포스터](#infographics-ui-67)
+- [3D 입체 페이퍼컷 도시 디오라마](#infographics-ui-68)
+- [지중해 순백 기하학 건축 사진](#infographics-ui-69)
+- [손그림 수채화 도시 여행 지도](#infographics-ui-70)
+- [원형 스크랩북 여행 사진 콜라주](#infographics-ui-71)
+- [3D 페이퍼 퀼링 건축 아트 액자](#infographics-ui-72)
+- [세계 명소 빈티지 우표 3x3](#infographics-ui-73)
+- [펜화 수채 여행 스케치북 콜라주](#infographics-ui-74)
+- [빈티지 동화풍 미니어처 유럽 도시](#infographics-ui-75)
+- [매스매티카 코드형 개념 워드마크](#infographics-ui-76)
+- [이스탄불 판화풍 여행 포스터](#infographics-ui-77)
 
 <a id="infographics-ui-01"></a>
-### 241. 전자동 커피머신 작동 인포그래픽
+### 294. 전자동 커피머신 작동 인포그래픽
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#explain-a-process-visually) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-01#infographics-ui-01)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#explain-a-process-visually)
 
@@ -96,7 +108,7 @@ I'd like to understand technically and visually the flow.
 ```
 
 <a id="infographics-ui-02"></a>
-### 242. 파머스 마켓 모바일 앱 화면
+### 295. 파머스 마켓 모바일 앱 화면
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#create-an-interface-preview) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-02#infographics-ui-02)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#create-an-interface-preview)
 
@@ -115,7 +127,7 @@ Place the UI mockup in an iPhone frame.
 ```
 
 <a id="infographics-ui-03"></a>
-### 243. 고등학생용 세포 호흡 도해
+### 296. 고등학생용 세포 호흡 도해
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#create-scientific-and-educational-visuals) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-03#infographics-ui-03)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#create-scientific-and-educational-visuals)
 
@@ -136,7 +148,7 @@ Avoid tiny text, extra decoration, or anything that makes the diagram hard to un
 ```
 
 <a id="infographics-ui-04"></a>
-### 244. 투자 피치덱 '시장 기회' 슬라이드
+### 297. 투자 피치덱 '시장 기회' 슬라이드
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#build-slides-diagrams-and-charts) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-04#infographics-ui-04)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#build-slides-diagrams-and-charts)
 
@@ -167,7 +179,7 @@ Avoid clip art, stock photography, gradients, shadows, decorative elements, or a
 ```
 
 <a id="infographics-ui-06"></a>
-### 245. 3단계 레시피 카드, 균일한 스튜디오 조명
+### 298. 3단계 레시피 카드, 균일한 스튜디오 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-06#infographics-ui-06)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-86)
 
@@ -180,7 +192,7 @@ three-step recipe card, even diffused studio light, 85mm lens, shallow depth of 
 ```
 
 <a id="infographics-ui-07"></a>
-### 246. 타임라인 인포그래픽, 안개와 림 라이트
+### 299. 타임라인 인포그래픽, 안개와 림 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-07#infographics-ui-07)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-87)
 
@@ -193,7 +205,7 @@ timeline infographic, volumetric fog with rim light, 85mm lens, shallow depth of
 ```
 
 <a id="infographics-ui-08"></a>
-### 247. 과학 단면도, 부드러운 창문 빛
+### 300. 과학 단면도, 부드러운 창문 빛
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-08#infographics-ui-08)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-88)
 
@@ -206,7 +218,7 @@ scientific cross-section, soft window light, 85mm lens, shallow depth of field, 
 ```
 
 <a id="infographics-ui-09"></a>
-### 248. 아이콘 비교 차트, 강한 키 라이트
+### 301. 아이콘 비교 차트, 강한 키 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-09#infographics-ui-09)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-89)
 
@@ -219,7 +231,7 @@ comparison chart with icons, hard directional key light with subtle fill, film g
 ```
 
 <a id="infographics-ui-11"></a>
-### 249. 3단계 레시피 카드, 무디한 로우키 조명
+### 302. 3단계 레시피 카드, 무디한 로우키 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-11#infographics-ui-11)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-91)
 
@@ -232,7 +244,7 @@ three-step recipe card, moody low-key lighting, isometric 3D render look, 3:4 co
 ```
 
 <a id="infographics-ui-12"></a>
-### 250. 타임라인 인포그래픽, 균일한 스튜디오 조명
+### 303. 타임라인 인포그래픽, 균일한 스튜디오 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-12#infographics-ui-12)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-92)
 
@@ -245,7 +257,7 @@ timeline infographic, even diffused studio light, isometric 3D render look, 4:5 
 ```
 
 <a id="infographics-ui-13"></a>
-### 251. 과학 단면도, 안개와 림 라이트
+### 304. 과학 단면도, 안개와 림 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-13#infographics-ui-13)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-93)
 
@@ -258,7 +270,7 @@ scientific cross-section, volumetric fog with rim light, isometric 3D render loo
 ```
 
 <a id="infographics-ui-14"></a>
-### 252. 아이콘 비교 차트, 부드러운 창문 빛
+### 305. 아이콘 비교 차트, 부드러운 창문 빛
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-14#infographics-ui-14)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-94)
 
@@ -271,7 +283,7 @@ comparison chart with icons, soft window light, top-down flat lay, 16:9 composit
 ```
 
 <a id="infographics-ui-16"></a>
-### 253. 3단계 레시피 카드, 골든아워 역광
+### 306. 3단계 레시피 카드, 골든아워 역광
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-16#infographics-ui-16)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-96)
 
@@ -284,7 +296,7 @@ three-step recipe card, golden hour backlight, wide angle, architectural composi
 ```
 
 <a id="infographics-ui-17"></a>
-### 254. 타임라인 인포그래픽, 무디한 로우키 조명
+### 307. 타임라인 인포그래픽, 무디한 로우키 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-17#infographics-ui-17)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-97)
 
@@ -297,7 +309,7 @@ timeline infographic, moody low-key lighting, wide angle, architectural composit
 ```
 
 <a id="infographics-ui-18"></a>
-### 255. 과학 단면도, 균일한 스튜디오 조명
+### 308. 과학 단면도, 균일한 스튜디오 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-18#infographics-ui-18)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-98)
 
@@ -310,7 +322,7 @@ scientific cross-section, even diffused studio light, wide angle, architectural 
 ```
 
 <a id="infographics-ui-21"></a>
-### 256. 3단계 레시피 카드, 강한 키 라이트
+### 309. 3단계 레시피 카드, 강한 키 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-21#infographics-ui-21)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-101)
 
@@ -323,7 +335,7 @@ three-step recipe card, hard directional key light with subtle fill, 85mm lens, 
 ```
 
 <a id="infographics-ui-22"></a>
-### 257. 타임라인 인포그래픽, 골든아워 역광
+### 310. 타임라인 인포그래픽, 골든아워 역광
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-22#infographics-ui-22)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-102)
 
@@ -336,7 +348,7 @@ timeline infographic, golden hour backlight, 85mm lens, shallow depth of field, 
 ```
 
 <a id="infographics-ui-23"></a>
-### 258. 과학 단면도, 무디한 로우키 조명
+### 311. 과학 단면도, 무디한 로우키 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-23#infographics-ui-23)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-103)
 
@@ -349,7 +361,7 @@ scientific cross-section, moody low-key lighting, 85mm lens, shallow depth of fi
 ```
 
 <a id="infographics-ui-26"></a>
-### 259. 3단계 레시피 카드, 부드러운 창문 빛
+### 312. 3단계 레시피 카드, 부드러운 창문 빛
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-26#infographics-ui-26)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-106)
 
@@ -362,7 +374,7 @@ three-step recipe card, soft window light, isometric 3D render look, 16:9 compos
 ```
 
 <a id="infographics-ui-27"></a>
-### 260. 타임라인 인포그래픽, 강한 키 라이트
+### 313. 타임라인 인포그래픽, 강한 키 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-27#infographics-ui-27)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-107)
 
@@ -375,7 +387,7 @@ timeline infographic, hard directional key light with subtle fill, isometric 3D 
 ```
 
 <a id="infographics-ui-28"></a>
-### 261. 과학 단면도, 골든아워 역광
+### 314. 과학 단면도, 골든아워 역광
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-28#infographics-ui-28)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-108)
 
@@ -388,7 +400,7 @@ scientific cross-section, golden hour backlight, isometric 3D render look, 1:1 c
 ```
 
 <a id="infographics-ui-29"></a>
-### 262. 아이콘 비교 차트, 무디한 로우키 조명
+### 315. 아이콘 비교 차트, 무디한 로우키 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-29#infographics-ui-29)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-109)
 
@@ -401,7 +413,7 @@ comparison chart with icons, moody low-key lighting, top-down flat lay, 3:4 comp
 ```
 
 <a id="infographics-ui-31"></a>
-### 263. 3단계 레시피 카드, 안개와 림 라이트
+### 316. 3단계 레시피 카드, 안개와 림 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-31#infographics-ui-31)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-111)
 
@@ -414,7 +426,7 @@ three-step recipe card, volumetric fog with rim light, wide angle, architectural
 ```
 
 <a id="infographics-ui-32"></a>
-### 264. 타임라인 인포그래픽, 부드러운 창문 빛
+### 317. 타임라인 인포그래픽, 부드러운 창문 빛
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-32#infographics-ui-32)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-112)
 
@@ -427,7 +439,7 @@ timeline infographic, soft window light, wide angle, architectural composition, 
 ```
 
 <a id="infographics-ui-33"></a>
-### 265. 합성곱 신경망(CNN) 구조 모식도
+### 318. 합성곱 신경망(CNN) 구조 모식도
 
 작성자 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-33#infographics-ui-33)** · [원본 게시물](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/ai-computing/cnn-architecture-en.jpg)
 
@@ -444,7 +456,7 @@ Style: journal-style schematic diagram. Clean flat vector graphics on a white ba
 ```
 
 <a id="infographics-ui-34"></a>
-### 266. 6단계 데이터 어노테이션 파이프라인 워크플로우
+### 319. 6단계 데이터 어노테이션 파이프라인 워크플로우
 
 작성자 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-34#infographics-ui-34)** · [원본 게시물](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/ai-computing/data-annotation-pipeline-en.jpg)
 
@@ -467,7 +479,7 @@ Style: journal-style experimental workflow figure. Clean flat vector icons on a 
 ```
 
 <a id="infographics-ui-35"></a>
-### 267. 연속 흐름 화학 반응 장치 도해
+### 320. 연속 흐름 화학 반응 장치 도해
 
 작성자 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-35#infographics-ui-35)** · [원본 게시물](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/chemistry-instruments/continuous-flow-chemistry-en.jpg)
 
@@ -490,7 +502,7 @@ Style: journal-style scientific illustration. Clean semi-realistic vector illust
 ```
 
 <a id="infographics-ui-36"></a>
-### 268. 스즈키 교차 짝지음 촉매 순환 회로도
+### 321. 스즈키 교차 짝지음 촉매 순환 회로도
 
 작성자 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-36#infographics-ui-36)** · [원본 게시물](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/chemistry-instruments/cross-coupling-cycle-en.jpg)
 
@@ -510,7 +522,7 @@ Style: journal-style schematic diagram. Clean flat vector graphics on a white ba
 ```
 
 <a id="infographics-ui-37"></a>
-### 269. 탄소 포집 및 저장(CCS) 단면 도해
+### 322. 탄소 포집 및 저장(CCS) 단면 도해
 
 작성자 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-37#infographics-ui-37)** · [원본 게시물](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/earth-environment/carbon-capture-storage-en.jpg)
 
@@ -533,7 +545,7 @@ Style: journal-style scientific illustration. Clean semi-realistic vector illust
 ```
 
 <a id="infographics-ui-38"></a>
-### 270. 지구 탄소 순환 단면 인포그래픽
+### 323. 지구 탄소 순환 단면 인포그래픽
 
 작성자 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-38#infographics-ui-38)** · [원본 게시물](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/earth-environment/carbon-cycle-en.jpg)
 
@@ -549,7 +561,7 @@ Style: journal-style scientific illustration. Clean semi-realistic vector illust
 ```
 
 <a id="infographics-ui-39"></a>
-### 271. 자율주행 인지·판단·제어 시스템 도해
+### 324. 자율주행 인지·판단·제어 시스템 도해
 
 작성자 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-39#infographics-ui-39)** · [원본 게시물](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/engineering-systems/autonomous-driving-stack-en.jpg)
 
@@ -568,7 +580,7 @@ Style: journal-style schematic diagram. Clean flat vector graphics on a white ba
 ```
 
 <a id="infographics-ui-40"></a>
-### 272. 사장교 구조 건전성 모니터링 시스템 도해
+### 325. 사장교 구조 건전성 모니터링 시스템 도해
 
 작성자 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-40#infographics-ui-40)** · [원본 게시물](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/engineering-systems/bridge-health-monitoring-en.jpg)
 
@@ -590,7 +602,7 @@ Style: journal-style scientific illustration. Clean semi-realistic vector illust
 ```
 
 <a id="infographics-ui-41"></a>
-### 273. 마우스 종양 실험: 군 분리·투여·채취 워크플로우
+### 326. 마우스 종양 실험: 군 분리·투여·채취 워크플로우
 
 작성자 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-41#infographics-ui-41)** · [원본 게시물](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/experimental-workflow/mouse-model-dosing-en.jpg)
 
@@ -611,7 +623,7 @@ Style: journal-style experimental workflow figure. Clean flat vector icons on a 
 ```
 
 <a id="infographics-ui-42"></a>
-### 274. 16S rRNA 마이크로바이옴 시퀀싱 워크플로우
+### 327. 16S rRNA 마이크로바이옴 시퀀싱 워크플로우
 
 작성자 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-42#infographics-ui-42)** · [원본 게시물](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/experimental-workflow/16s-microbiome-en.jpg)
 
@@ -633,7 +645,7 @@ Style: journal-style experimental workflow figure. Clean flat vector icons on a 
 ```
 
 <a id="infographics-ui-43"></a>
-### 275. 고형암 표적 CAR-T 세포 치료 작용 도해
+### 328. 고형암 표적 CAR-T 세포 치료 작용 도해
 
 작성자 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-43#infographics-ui-43)** · [원본 게시물](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/graphical-abstract/car-t-solid-tumor-en.jpg)
 
@@ -652,7 +664,7 @@ Style: journal graphical-abstract illustration. Soft semi-realistic medical illu
 ```
 
 <a id="infographics-ui-44"></a>
-### 276. 항체-약물 접합체(ADC) 세포 사멸 기전 도해
+### 329. 항체-약물 접합체(ADC) 세포 사멸 기전 도해
 
 작성자 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-44#infographics-ui-44)** · [원본 게시물](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/graphical-abstract/antibody-drug-conjugate-en.jpg)
 
@@ -674,7 +686,7 @@ Style: journal graphical-abstract illustration. Soft semi-realistic medical illu
 ```
 
 <a id="infographics-ui-45"></a>
-### 277. 골 재생 3D 프린팅 조직공학 지지체 도해
+### 330. 골 재생 3D 프린팅 조직공학 지지체 도해
 
 작성자 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-45#infographics-ui-45)** · [원본 게시물](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/materials-energy/3d-printed-scaffold-en.jpg)
 
@@ -695,7 +707,7 @@ Style: journal-style scientific illustration. Clean semi-realistic vector illust
 ```
 
 <a id="infographics-ui-46"></a>
-### 278. 6단계 코인셀 배터리 조립 워크플로우
+### 331. 6단계 코인셀 배터리 조립 워크플로우
 
 작성자 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-46#infographics-ui-46)** · [원본 게시물](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/materials-energy/coin-cell-assembly-en.jpg)
 
@@ -718,7 +730,7 @@ Style: journal-style experimental workflow figure. Clean flat vector icons on a 
 ```
 
 <a id="infographics-ui-47"></a>
-### 279. 정상 뇌와 알츠하이머병 뇌 비교 의학 도해
+### 332. 정상 뇌와 알츠하이머병 뇌 비교 의학 도해
 
 작성자 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-47#infographics-ui-47)** · [원본 게시물](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/medical-illustration/alzheimers-brain-en.jpg)
 
@@ -736,7 +748,7 @@ Style: journal graphical-abstract illustration. Soft semi-realistic medical illu
 ```
 
 <a id="infographics-ui-48"></a>
-### 280. 폐포와 모세혈관의 가스 교환 의학 도해
+### 333. 폐포와 모세혈관의 가스 교환 의학 도해
 
 작성자 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-48#infographics-ui-48)** · [원본 게시물](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/medical-illustration/alveolar-gas-exchange-en.jpg)
 
@@ -753,7 +765,7 @@ Style: journal-style scientific illustration. Clean semi-realistic vector illust
 ```
 
 <a id="infographics-ui-49"></a>
-### 281. C3·C4 식물 잎 광합성 경로 비교 도해
+### 334. C3·C4 식물 잎 광합성 경로 비교 도해
 
 작성자 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-49#infographics-ui-49)** · [원본 게시물](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/plant-agriculture/c3-vs-c4-photosynthesis-en.jpg)
 
@@ -773,7 +785,7 @@ Style: journal-style scientific illustration. Clean semi-realistic vector illust
 ```
 
 <a id="infographics-ui-50"></a>
-### 282. 난괴법 기반 포장 시험 구획 배치도
+### 335. 난괴법 기반 포장 시험 구획 배치도
 
 작성자 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-50#infographics-ui-50)** · [원본 게시물](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/plant-agriculture/field-trial-rcbd-en.jpg)
 
@@ -789,7 +801,7 @@ Style: journal-style schematic diagram. Clean flat vector graphics on a white ba
 ```
 
 <a id="infographics-ui-51"></a>
-### 283. 기초연구에서 임상까지의 중개연구 경로
+### 336. 기초연구에서 임상까지의 중개연구 경로
 
 작성자 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-51#infographics-ui-51)** · [원본 게시물](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/research-design/bench-to-bedside-en.jpg)
 
@@ -808,7 +820,7 @@ Style: journal-style schematic diagram. Clean flat vector graphics on a white ba
 ```
 
 <a id="infographics-ui-52"></a>
-### 284. 후향적 환자-대조군 연구 설계 도해
+### 337. 후향적 환자-대조군 연구 설계 도해
 
 작성자 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-52#infographics-ui-52)** · [원본 게시물](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/research-design/case-control-design-en.jpg)
 
@@ -827,7 +839,7 @@ Style: journal-style schematic diagram. Clean flat vector graphics on a white ba
 ```
 
 <a id="infographics-ui-53"></a>
-### 285. cGAS-STING 선천면역 신호 전달 경로 도해
+### 338. cGAS-STING 선천면역 신호 전달 경로 도해
 
 작성자 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-53#infographics-ui-53)** · [원본 게시물](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/signaling-pathway/cgas-sting-en.jpg)
 
@@ -850,7 +862,7 @@ Style: journal-style scientific schematic. Clean flat vector illustration on a w
 ```
 
 <a id="infographics-ui-54"></a>
-### 286. 세포 자가포식 조절 및 소포체 경로 도해
+### 339. 세포 자가포식 조절 및 소포체 경로 도해
 
 작성자 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-54#infographics-ui-54)** · [원본 게시물](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/signaling-pathway/autophagy-en.jpg)
 
@@ -871,7 +883,7 @@ Style: journal-style scientific schematic. Clean flat vector illustration on a w
 ```
 
 <a id="infographics-ui-55"></a>
-### 287. ADDIE 교수설계 5단계 순환 모델 도해
+### 340. ADDIE 교수설계 5단계 순환 모델 도해
 
 작성자 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-55#infographics-ui-55)** · [원본 게시물](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/social-science/addie-model-en.jpg)
 
@@ -891,7 +903,7 @@ Style: journal-style schematic diagram. Clean flat vector graphics on a white ba
 ```
 
 <a id="infographics-ui-56"></a>
-### 288. AI 기반 교육 3계층 프레임워크 도해
+### 341. AI 기반 교육 3계층 프레임워크 도해
 
 작성자 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-56#infographics-ui-56)** · [원본 게시물](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/social-science/ai-enabled-education-framework-en.jpg)
 
@@ -913,7 +925,7 @@ Style: journal-style schematic diagram. Clean flat vector graphics on a white ba
 ```
 
 <a id="infographics-ui-57"></a>
-### 289. 미니멀 건축 사진과 여백의 에디토리얼 포스터
+### 342. 미니멀 건축 사진과 여백의 에디토리얼 포스터
 
 작성자 [@Maercihh](https://x.com/Maercihh) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-57#infographics-ui-57)** · [원본 게시물](https://x.com/Maercihh/status/2127394792141476137)
 
@@ -1027,7 +1039,7 @@ Style: journal-style schematic diagram. Clean flat vector graphics on a white ba
 ```
 
 <a id="infographics-ui-58"></a>
-### 290. 밝은 톤의 추상 기하학 비주얼 아이덴티티 포스터
+### 343. 밝은 톤의 추상 기하학 비주얼 아이덴티티 포스터
 
 작성자 [@Ziha_ai](https://x.com/Ziha_ai) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-58#infographics-ui-58)** · [원본 게시물](https://x.com/Ziha_ai/status/2122922665958899970)
 
@@ -1146,7 +1158,7 @@ Make it quality for the frame printing 50x70 centimeters
 ```
 
 <a id="infographics-ui-59"></a>
-### 291. 레트로 그린 헤드폰을 쓴 35mm 도심 스트리트 스냅
+### 344. 레트로 그린 헤드폰을 쓴 35mm 도심 스트리트 스냅
 
 작성자 [@johnAGI168](https://x.com/johnAGI168) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-59#infographics-ui-59)** · [원본 게시물](https://x.com/johnAGI168/status/2118581030781382805)
 
@@ -1167,7 +1179,7 @@ Shot on a 35mm prime lens at f/2.2 with gentle highlight halation and fine organ
 ```
 
 <a id="infographics-ui-60"></a>
-### 292. 3도 실크스크린 가을 여행지 포스터
+### 345. 3도 실크스크린 가을 여행지 포스터
 
 작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-60#infographics-ui-60)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2126526376518033542)
 
@@ -1239,7 +1251,7 @@ FINAL RESULT: An authentic, minimalist, three-ink autumn travel poster that capt
 ```
 
 <a id="infographics-ui-61"></a>
-### 293. 얼음과 물보라가 튀는 럭셔리 윈터 음료 3D 광고
+### 346. 얼음과 물보라가 튀는 럭셔리 윈터 음료 3D 광고
 
 작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-61#infographics-ui-61)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2125636346048053529)
 
@@ -1330,7 +1342,7 @@ Important: Maintain a clear visual hierarchy. The product must remain the hero, 
 ```
 
 <a id="infographics-ui-62"></a>
-### 294. 2×2 빈티지 폴라로이드 여행 스크랩북 콜라주
+### 347. 2×2 빈티지 폴라로이드 여행 스크랩북 콜라주
 
 작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-62#infographics-ui-62)** · [원본 게시물](https://x.com/Naiknelofar788/status/2128720834676359525)
 
@@ -1379,7 +1391,7 @@ Vertical 4:5 composition, high-resolution, realistic travel photography.
 ```
 
 <a id="infographics-ui-63"></a>
-### 295. 목탄과 주홍빛의 일상 골목길 여행 포스터
+### 348. 목탄과 주홍빛의 일상 골목길 여행 포스터
 
 작성자 [@Ziha_ai](https://x.com/Ziha_ai) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-63#infographics-ui-63)** · [원본 게시물](https://x.com/Ziha_ai/status/2127241926969872799)
 
@@ -1412,7 +1424,7 @@ Keep signs and inscriptions blank. No other lettering, logos, borders, signature
 ```
 
 <a id="infographics-ui-64"></a>
-### 296. 4대 대멸종 사건의 2×2 '기하학적 영혼 다이어그램'
+### 349. 4대 대멸종 사건의 2×2 '기하학적 영혼 다이어그램'
 
 작성자 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-64#infographics-ui-64)** · [원본 게시물](https://x.com/Gdgtify/status/2128860124328628695)
 
@@ -1597,6 +1609,855 @@ Avoid text unless it performs structural work.
 Avoid arbitrary symmetry.
 Avoid losing the emotional gesture of the input.
 </avoid> }
+```
+
+<a id="infographics-ui-65"></a>
+### 350. 레트로 플랫 벡터 여행 포스터
+
+작성자 [@Ziha_ai](https://x.com/Ziha_ai) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-65#infographics-ui-65)** · [원본 게시물](https://x.com/Ziha_ai/status/2130169918880674250)
+
+업로드한 사진을 굵은 윤곽선과 스크린 프린트 질감, 동아시아풍 색감이 돋보이는 레트로 플랫 벡터 여행 포스터로 변환합니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-65#infographics-ui-65"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-65.webp" width="320" alt="레트로 플랫 벡터 여행 포스터 – GPT Image 2.6"></a>
+
+> 📎 이 예시는 참조 이미지를 직접 올려야 합니다.
+
+**프롬프트:**
+
+```text
+Transform the uploaded photograph into a beautiful retro flat vector travel poster illustration, inspired by modern Japanese and East Asian travel art.
+
+Style & Illustration:
+Convert the original photograph into a clean, colorful, hand-drawn vector illustration. Use bold, smooth outlines, simplified geometric shapes, crisp edges, subtle vintage paper grain, and a charming screen-printed texture.
+
+Color Palette:
+Use a vibrant but balanced palette of deep teal blue, turquoise, mustard yellow, burnt orange, warm red, forest green, cream, and white. Apply flat colors with minimal shading and strong color contrast.
+
+Preserve the Original:
+Keep the main subject, buildings, architecture, landmarks, composition, recognizable structures, and important details from the original photograph. Maintain the original camera angle and overall layout so the illustration remains clearly recognizable as the same location or subject.
+
+Artistic Background:
+Add tasteful decorative elements that complement the scene, such as large overlapping circular suns, stylized clouds, geometric trees, small dotted patterns, abstract landscape shapes, and flowing horizontal lines. These elements should enhance the composition without distracting from the main subject.
+
+Visual Composition:
+Create a polished, balanced illustration with the main subject prominently displayed in the center. Simplify complex photographic details into elegant vector shapes while retaining recognizable architectural features and proportions.
+
+Final Output:
+A premium editorial-style travel poster, colorful retro vector artwork, clean white background, beautiful flat illustration, bold outlines, harmonious colors, subtle vintage print texture, professional graphic design quality.
+
+Important: Do not retain the original photographic appearance. Completely transform the photograph into an illustrated artwork. No photorealism, no 3D rendering, no unnecessary text, no typography, no logos, no watermark, and no collage. The final image must contain only the transformed illustration.
+```
+
+<a id="infographics-ui-66"></a>
+### 351. 바우하우스 기하학 여행 포스터
+
+작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-66#infographics-ui-66)** · [원본 게시물](https://x.com/Naiknelofar788/status/2121823699041157587)
+
+유명 건축 랜드마크를 종이 오리기 같은 기하학 도형과 지역 맞춤 컬러 팔레트로 단순화한 바우하우스 스타일 포스터입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-66#infographics-ui-66"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-66.webp" width="320" alt="바우하우스 기하학 여행 포스터 – GPT Image 2.6"></a>
+
+**프롬프트:**
+
+```text
+Create an exceptionally beautiful, ultra-minimalist Bauhaus-inspired architectural travel poster featuring [LANDMARK NAME], [CITY], [COUNTRY].
+
+1. ICONIC ARCHITECTURAL SILHOUETTE
+
+Feature the destination’s most recognisable landmark as the central artistic subject.
+
+Preserve its authentic architectural identity and instantly recognisable silhouette.
+Simplify the structure into clean geometric lines, rectangles, circles, triangles and elegant architectural proportions.
+Use minimal details to communicate the landmark’s character.
+Make the architecture appear as though it has been constructed from carefully arranged geometric paper cutouts.
+Avoid photorealism, excessive details and complicated textures.
+
+2. GEOMETRIC ARTISTIC COMPOSITION
+
+Build the entire poster around a striking arrangement of oversized geometric shapes.
+
+Large semicircles and circles representing the sun or moon.
+Bold rectangular architectural foundations.
+Angular trapezoids and triangular landscape forms.
+Layered geometric platforms supporting the landmark.
+Carefully overlapping shapes creating depth.
+Simple curved forms and architectural abstractions.
+
+Use only shapes that complement the landmark’s natural structure.
+
+3. UNIQUE DESTINATION-INSPIRED COLOURS
+
+This is the most important part of the collection.
+
+Create a completely different 4–6 colour palette for every destination.
+
+Choose colours inspired by the destination’s architecture, history, cultural identity and natural surroundings.
+
+Use bold primary or complementary colours, balanced with warm ivory or soft neutral backgrounds.
+
+Never repeat the same colour combinations between destinations.
+
+4. MINIMALIST GRAPHIC STYLE
+
+Flat vector illustration.
+Solid colour blocks.
+Crisp architectural outlines.
+Strong geometric contrast.
+Subtle vintage paper texture.
+Perfectly controlled negative space.
+Clean, sophisticated modernist aesthetic.
+No gradients unless absolutely necessary.
+No unnecessary decorative elements.
+
+5. TYPOGRAPHY AND LAYOUT
+
+At the top, display the destination name in oversized, bold, uppercase geometric sans-serif typography.
+
+[DESTINATION NAME]
+
+At the bottom, add a small artistic caption:
+
+[COUNTRY]
+
+Include a discreet design movement label such as BAUHAUS.
+
+Keep the typography exceptionally clean, balanced and beautifully spaced.
+
+6. SIGNATURE ART DIRECTION
+
+Inspired by original Bauhaus graphic design, Swiss modernism, mid-century travel advertising and minimalist architectural illustration.
+
+The poster must look like a timeless collectible from an international design exhibition.
+
+The composition should be instantly recognisable even from a distance.
+
+Portrait 2:3 aspect ratio. Warm ivory background. No borders, no photographs, no people, no flowers, no leaves, no watermarks and no unnecessary text.
+```
+
+<a id="infographics-ui-67"></a>
+### 352. 스위스 모더니즘 여행 포스터
+
+작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-67#infographics-ui-67)** · [원본 게시물](https://x.com/Naiknelofar788/status/2121645147356270754)
+
+랜드마크의 특징적 실루엣을 유기적 기하학 형태와 세련된 5~7가지 맞춤 배색으로 엮어낸 스위스 그래픽 스타일 포스터입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-67#infographics-ui-67"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-67.webp" width="320" alt="스위스 모더니즘 여행 포스터 – GPT Image 2.6"></a>
+
+**프롬프트:**
+
+```text
+Create an exceptionally beautiful, sophisticated minimalist geometric architectural travel poster featuring [LANDMARK NAME], [CITY], [COUNTRY].
+
+1. CENTRAL ARCHITECTURAL SUBJECT
+
+Feature the iconic landmark as the dominant central attraction.
+
+Illustrate its recognisable architectural structure using simplified geometric shapes, clean silhouettes, elegant curves and carefully constructed flat-colour forms.
+Preserve the landmark’s distinctive architectural identity, proportions and signature details.
+Transform complex architectural details into beautifully simplified artistic elements.
+Integrate the architecture naturally into the surrounding abstract landscape.
+
+2. ORGANIC GEOMETRIC LANDSCAPE
+
+Create an imaginative environment using a combination of abstract geometric and organic forms.
+
+Oversized circles, semicircles and curved shapes representing the sun and moon.
+Flowing hills, layered mountains and abstract landscape formations.
+Architectural arches, rectangular frames and sculptural platforms.
+Overlapping organic shapes creating beautiful depth and dimension.
+Simplified trees, water bodies, pathways and natural elements.
+Large geometric foreground elements framing the landmark.
+
+Every shape should feel intentional, balanced and artistically connected.
+
+3. DISTINCTIVE COMPOSITION
+
+Create a visually striking composition inspired by contemporary Swiss graphic design, Bauhaus principles and modern editorial illustration.
+
+Strong central architectural arrangement.
+Beautiful interaction between positive and negative space.
+Layered foreground, middle ground and background.
+Oversized abstract forms framing the architecture.
+Elegant asymmetrical balance.
+Bold shapes with carefully controlled proportions.
+Avoid unnecessary details and visual clutter.
+
+4. UNIQUE DESTINATION COLOUR PALETTE
+
+Develop a completely distinctive colour identity inspired by the destination’s cultural character, architecture and natural environment.
+
+Use approximately 5–7 carefully coordinated colours.
+
+Combine bold contrasting tones with sophisticated muted shades, warm neutrals and occasional unexpected accents.
+
+Every destination must receive its own original palette. Never repeat colour combinations across the collection.
+
+5. COLOUR AND SHAPE INTERACTION
+
+Use large areas of solid colour, subtle overlapping forms and beautifully controlled tonal transitions.
+
+Crisp, clean edges.
+Smooth organic curves.
+Flat graphic illustration.
+Subtle paper-grain texture.
+Minimal gradients used selectively.
+Beautiful colour blocking.
+No excessive photorealism or 3D effects.
+
+6. POSTER TYPOGRAPHY
+
+Include sophisticated editorial typography.
+
+Main title: [DESTINATION NAME]
+
+Secondary text: [COUNTRY]
+
+Add a small poetic tagline inspired by the destination.
+
+Use elegant oversized contemporary serif or refined modern sans-serif typography.
+
+Typography should feel like an integral part of the composition rather than an afterthought.
+
+7. FINAL ART DIRECTION
+
+A beautiful fusion of minimalist architecture, organic geometry, contemporary graphic design, modernist illustration and premium international travel poster aesthetics.
+
+The finished artwork should feel timeless, intelligent, artistic, visually memorable and suitable for a prestigious design exhibition.
+
+Museum-quality graphic composition, exceptional colour harmony, clean silhouettes, refined details and sophisticated visual storytelling.
+
+Portrait 2:3 format. No borders, no watermark, no unnecessary text. Preserve the authentic recognisable identity of the landmark.
+```
+
+<a id="infographics-ui-68"></a>
+### 353. 3D 입체 페이퍼컷 도시 디오라마
+
+작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-68#infographics-ui-68)** · [원본 게시물](https://x.com/Naiknelofar788/status/2122013679248159226)
+
+여러 겹의 색지를 정교하게 오려 쌓아 올린 입체 종이 공예로 도시 랜드마크와 풍경을 미니어처 디오라마 포스터로 만듭니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-68#infographics-ui-68"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-68.webp" width="320" alt="3D 입체 페이퍼컷 도시 디오라마 – GPT Image 2.6"></a>
+
+**프롬프트:**
+
+```text
+Create an extraordinarily beautiful 3D layered paper-cut architectural travel poster featuring [LANDMARK NAME], [CITY], [COUNTRY].
+
+Transform the destination into an enchanting miniature architectural world, crafted entirely from intricately layered, sculpted and cut coloured paper.
+
+1. CENTRAL ARCHITECTURAL SCENE
+
+Feature the destination’s most iconic landmark as the main attraction.
+Preserve its authentic and recognisable architectural identity.
+Recreate buildings using multiple layers of carefully cut paper.
+Include distinctive rooftops, windows, arches, towers, domes, bridges or architectural details specific to the destination.
+Arrange smaller surrounding buildings to create a charming miniature cityscape.
+Make the entire scene resemble a beautifully handcrafted architectural diorama.
+
+2. LAYERED PAPER LANDSCAPE
+
+Build an extraordinary three-dimensional environment.
+
+Flowing paper-cut hills and sculpted mountains.
+Layered rivers, lakes, coastlines or ocean waves where appropriate.
+Curved bridges, winding pathways and miniature staircases.
+Overlapping paper clouds, hills and architectural backgrounds.
+Intricate foreground elements framing the composition.
+Beautiful irregular paper-cut edges surrounding the scene.
+
+Every layer should have visible depth, delicate edges and realistic cast shadows.
+
+3. UNIQUE DESTINATION DETAILS
+
+Include small architectural and cultural elements that make each destination instantly recognisable.
+
+Select details according to the location rather than repeating the same decorations.
+
+4. DESTINATION-SPECIFIC COLOUR PALETTE
+
+Create a completely original colour identity for every destination.
+
+Use 6–9 harmonious shades inspired by its architecture, culture, landscape and atmosphere.
+
+Combine rich colours, soft pastels, contrasting paper layers and carefully selected neutral tones.
+
+Never repeat the same palette between different destinations.
+
+5. THREE-DIMENSIONAL PAPER ART
+
+Authentic handmade paper-cut aesthetic.
+Multiple overlapping cardstock layers.
+Sculpted paper architecture.
+Delicate folded and curved paper details.
+Visible paper thickness.
+Soft realistic shadows between layers.
+Beautiful tactile textures.
+Intricate miniature craftsmanship.
+Gentle studio lighting.
+
+The artwork must look like a real handcrafted paper sculpture photographed professionally, not a flat illustration or plastic 3D render.
+
+6. DISTINCTIVE POSTER COMPOSITION
+
+Place the entire architectural scene inside an elegant irregular organic paper-cut frame.
+
+Use a balanced vertical composition with:
+
+Large miniature architectural scene in the centre.
+Beautiful layered foreground.
+Subtle surrounding negative space.
+Soft neutral background.
+Realistic depth and dimensional shadows.
+
+7. MINIMAL TYPOGRAPHY
+
+Below the artwork, write:
+
+[CITY / DESTINATION NAME]
+
+[COUNTRY]
+
+Add one short, elegant poetic tagline of approximately 3–6 words inspired by the destination.
+
+Use elegant uppercase modern typography for the destination name and a delicate refined serif font for the tagline.
+
+Keep typography minimal, correctly spelled and beautifully positioned.
+
+8. FINAL ART DIRECTION
+
+A breathtaking fusion of miniature architecture, layered paper sculpture, handcrafted papercraft, whimsical storytelling and premium contemporary travel poster design.
+
+Extremely intricate craftsmanship, sophisticated colour harmony, realistic paper shadows, beautiful depth, exquisite architectural details and museum-quality presentation.
+
+Portrait 2:3 composition. No watermark, no unnecessary text, no photorealistic buildings, no plastic appearance.
+```
+
+<a id="infographics-ui-69"></a>
+### 354. 지중해 순백 기하학 건축 사진
+
+작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-69#infographics-ui-69)** · [원본 게시물](https://x.com/Naiknelofar788/status/2122910229214167504)
+
+깊은 코발트블루 하늘 아래 햇빛을 받은 하얀 입방체 건축의 직선미와 여백을 강조한 미니멀 파인아트 건축 사진입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-69#infographics-ui-69"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-69.webp" width="320" alt="지중해 순백 기하학 건축 사진 – GPT Image 2.6"></a>
+
+**프롬프트:**
+
+```text
+Create an exceptionally beautiful fine-art architectural photograph featuring LANDMARK / BUILDING / CITY, COUNTRY.
+
+1. Architectural composition
+
+Feature striking white geometric architecture with clean cubic forms, sharp edges and sculptural volumes.
+Incorporate asymmetrical walls, recessed windows, rectangular openings and minimal architectural details.
+Use overlapping structures to create interesting depth and perspective.
+Highlight the contrast between solid architectural forms and open sky.
+Preserve the distinctive identity of the chosen landmark.
+
+2. Colour and atmosphere
+
+Brilliant Mediterranean cobalt-blue sky.
+Pure white and soft ivory architectural surfaces.
+Subtle cool grey shadows.
+Natural sunlight creating beautiful tonal transitions.
+A restrained palette with no unnecessary colours.
+
+3. Photography style
+
+High-end architectural fine-art photography.
+Minimalist editorial composition.
+Strong geometric lines and negative space.
+Crisp details and realistic plaster textures.
+Beautiful natural daylight.
+Slightly dreamy yet photorealistic atmosphere.
+Sophisticated contemporary art-gallery aesthetic.
+
+4. Composition
+
+Portrait 4:5 format.
+Architectural structure occupying the right and lower portions.
+Large uninterrupted blue sky providing negative space.
+Interesting close-up perspective, slightly looking upwards.
+No people, cars, flowers or unnecessary decorations.
+
+Overall aesthetic: Mediterranean modernism meets contemporary fine-art photography. Timeless, serene, elegant, minimal and visually captivating.
+```
+
+<a id="infographics-ui-70"></a>
+### 355. 손그림 수채화 도시 여행 지도
+
+작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-70#infographics-ui-70)** · [원본 게시물](https://x.com/Naiknelofar788/status/2125072697982091620)
+
+12~16곳의 실제 명소 이름과 소소한 거리 풍경을 파스텔 수채화 터치로 아기자기하게 담아낸 조감도 여행 지도입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-70#infographics-ui-70"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-70.webp" width="480" alt="손그림 수채화 도시 여행 지도 – GPT Image 2.6"></a>
+
+**프롬프트:**
+
+```text
+Create an exceptionally charming, whimsical, hand-illustrated tourist map of [CITY], [COUNTRY], featuring its most famous landmarks, historic attractions, neighbourhoods and cultural treasures.
+
+1. OVERALL MAP DESIGN
+
+Create a beautifully illustrated bird’s-eye-view city map on a soft, pale pastel background.
+
+The composition should resemble a hand-painted travel guide or an illustrated page from a vintage children’s atlas.
+
+Include winding white streets, curved roads, a flowing river where geographically appropriate, little bridges, parks, gardens, trees and charming urban details.
+
+The map should feel organic, playful and full of discoveries.
+
+2. ICONIC LANDMARKS — MOST IMPORTANT
+
+Feature 12–16 recognisable attractions distributed throughout the map.
+
+Include a carefully selected combination of:
+
+Famous historical monuments.
+Iconic architectural buildings.
+Museums and cultural attractions.
+Historic squares and streets.
+Religious and heritage sites.
+Beautiful gardens and parks.
+Famous bridges and towers.
+Distinctive neighbourhoods.
+
+Illustrate every attraction as a small, individually detailed architectural vignette, viewed from an attractive elevated perspective.
+
+Preserve the recognisable architectural identity of each landmark.
+
+3. LABEL EVERY PLACE
+
+This is an essential feature.
+
+Write the actual, correct name of every illustrated landmark directly beside or underneath its illustration.
+
+Use neat, small, hand-lettered typography in dark charcoal or black.
+
+Make every label readable, correctly spelled and associated with the correct attraction.
+
+Do not use generic labels or invent landmark names.
+
+4. LITTLE CITY DETAILS
+
+Add charming miniature details throughout the map:
+
+Tiny cars, bicycles and buses.
+Walking people.
+Street trees and benches.
+Local food and cafés.
+Small boats where appropriate.
+Local cultural symbols.
+Traditional architecture.
+Little market scenes.
+
+Include details that make the destination feel alive and authentic.
+
+5. DESTINATION-INSPIRED COLOURS
+
+Use a beautiful muted colour palette inspired by the city’s character.
+
+Soft sage green, dusty blue, warm beige, pale terracotta, muted mustard and gentle pastel shades.
+
+Adapt the colours to each destination rather than repeating exactly the same palette.
+
+6. CITY TITLE
+
+At the bottom centre, display the destination name in beautiful, elegant lettering:
+
+[ CITY NAME ]
+
+Below it, in smaller lettering:
+
+[ COUNTRY NAME ]
+
+7. ARTISTIC FINISH
+
+Delicate hand-drawn outlines, soft watercolor washes, subtle paper texture, charming imperfect illustration, simplified architectural details and beautiful visual storytelling.
+
+The overall result should feel like a collectible illustrated tourist map created by a talented travel illustrator.
+
+Landscape 4:3 composition, clean artistic layout, sophisticated yet playful, plenty of breathing space.
+
+Avoid photorealism, 3D effects, excessive decoration, crowded labels and inaccurate architecture.
+```
+
+<a id="infographics-ui-71"></a>
+### 356. 원형 스크랩북 여행 사진 콜라주
+
+작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-71#infographics-ui-71)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2122203670779748583)
+
+아이보리 배경 중앙에 찢은 듯한 여행 사진, 우표, 비행 경로 낙서와 필기체 지명을 둥글게 엮은 스크랩북 콜라주입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-71#infographics-ui-71"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-71.webp" width="480" alt="원형 스크랩북 여행 사진 콜라주 – GPT Image 2.6"></a>
+
+**프롬프트:**
+
+```text
+Create a beautiful, highly detailed travel-inspired scrapbook collage featuring [YOUR DESTINATION / COUNTRY / CITY / THEME], designed as an elegant circular composition on a clean, warm ivory background.
+
+COMPOSITION & VISUAL STYLE
+
+Build a large, perfectly balanced circular collage filled with multiple overlapping, realistic photographs showcasing the destination's most iconic landmarks, beautiful landscapes, architecture, local culture, street scenes, and signature food. Arrange the photographs like carefully layered vintage travel magazine cutouts, with subtle torn-paper edges and natural transitions.
+
+DESIGN DETAILS
+
+Place the destination name prominently in the centre using elegant handwritten cursive typography. Incorporate small decorative elements such as the country's flag, vintage postage stamps, miniature airplane illustrations with dotted flight paths, tiny hearts, handwritten travel notes, botanical leaves, flowers, and playful travel doodles.
+
+COLOUR & AESTHETIC
+
+Use a soft, sophisticated palette of warm cream, muted pastels, natural greens, gentle blues, and sunlit photographic tones. Add subtle paper textures, delicate shadows, and fine hand-drawn outlines to create a charming, handcrafted editorial appearance.
+
+FINAL PRESENTATION
+
+Keep the entire circular artwork clearly visible, centred, and surrounded by generous ivory negative space. Maintain a polished, cohesive composition with realistic photography and artistic scrapbook layering. Every destination should have its own unique visual identity while retaining the same elegant aesthetic.
+
+Aspect ratio: 1:1.
+Quality: Ultra-detailed, high-resolution, premium editorial design.
+```
+
+<a id="infographics-ui-72"></a>
+### 357. 3D 페이퍼 퀼링 건축 아트 액자
+
+작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-72#infographics-ui-72)** · [원본 게시물](https://x.com/Naiknelofar788/status/2122181627057209426)
+
+돌돌 만 종이 띠로 입체적인 랜드마크를 빚어내고 미니멀한 기하학 배경과 손글씨 제목을 더한 갤러리 스타일 페이퍼 퀼링 작품입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-72#infographics-ui-72"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-72.webp" width="480" alt="3D 페이퍼 퀼링 건축 아트 액자 – GPT Image 2.6"></a>
+
+> 📎 이 예시는 참조 이미지를 직접 올려야 합니다.
+
+**프롬프트:**
+
+```text
+Create an exceptionally beautiful, sophisticated 3D paper-quilling architectural artwork featuring [LANDMARK NAME], [CITY], [COUNTRY], inspired by the reference image.
+
+1. CENTRAL LANDMARK
+
+Feature one iconic landmark as the dominant subject.
+Preserve its authentic architectural silhouette and recognisable details.
+Recreate the architecture using intricate rolled-paper strips, delicate paper coils and carefully arranged quilled shapes.
+Give the structure beautiful raised, sculptural dimensions.
+Make the landmark appear handcrafted from individually shaped and assembled paper.
+
+2. MINIMALIST GEOMETRIC LANDSCAPE
+
+Surround the landmark with a simple, elegant abstract landscape.
+
+Large circular sun or moon behind the architecture.
+Layered geometric mountains and hills.
+Simple curved foreground shapes.
+Minimal architectural platforms or steps.
+Clean overlapping paper layers.
+No unnecessary decorative elements.
+
+Keep the landscape flat and geometric while making the landmark richly detailed through paper quilling.
+
+3. SIGNATURE PAPER-QUILLING TECHNIQUE
+
+This is the defining feature.
+
+Intricately rolled and curled paper strips.
+Fine spiral coils and delicate loops.
+Precisely arranged parallel paper lines.
+Raised paper edges and visible thickness.
+Beautifully sculpted architectural curves.
+Realistic miniature paper craftsmanship.
+Subtle natural shadows between individual paper pieces.
+
+The quilling should be most detailed on the landmark, while the surrounding landscape remains clean and minimal.
+
+4. UNIQUE COLOUR IDENTITY
+
+Choose a completely different colour palette for every destination.
+
+Use 4–6 coordinated colours inspired by the landmark’s architecture, culture and surroundings.
+
+Change the colours of:
+
+Landmark paper coils.
+Background sun.
+Geometric mountains.
+Foreground landscape.
+Supporting paper details.
+
+Avoid repeating colour combinations across destinations.
+
+5. PRESENTATION AND LAYOUT
+
+Square or near-square central artwork.
+Soft, pale neutral background.
+Generous white space around the composition.
+Elegant white mounting paper.
+Deep navy or destination-inspired contrasting outer mat.
+Realistic soft shadows.
+Professional gallery-style presentation.
+Front-facing, perfectly balanced composition.
+
+6. HANDWRITTEN TYPOGRAPHY
+
+Write the actual landmark name beneath the artwork.
+
+[LANDMARK NAME]
+
+Use a beautiful, natural handwritten script font, as though the name has been personally written by an artist with a fine calligraphy pen.
+
+Keep the lettering elegant, slightly flowing and artistic.
+
+Do not use bold block letters or mechanical typography.
+
+7. FINAL ART DIRECTION
+
+Premium handmade paper-quilling artwork, minimalist architectural illustration, geometric landscape design, intricate paper sculpture, tactile cardstock texture and sophisticated gallery presentation.
+
+The result should look like a real handcrafted paper artwork photographed in a professional art studio.
+
+No photographic architecture, no plastic 3D appearance, no flowers, no unnecessary leaves, no watermark, no extra text.
+```
+
+<a id="infographics-ui-73"></a>
+### 358. 세계 명소 빈티지 우표 3x3
+
+작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-73#infographics-ui-73)** · [원본 게시물](https://x.com/Naiknelofar788/status/2125437183528202247)
+
+민트색 노트 배경 위에 각국의 랜드마크를 수채화로 담은 9개의 톱니 우표와 소인을 정갈하게 배치한 빈티지 일러스트입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-73#infographics-ui-73"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-73.webp" width="480" alt="세계 명소 빈티지 우표 3x3 – GPT Image 2.6"></a>
+
+**프롬프트:**
+
+```text
+Create an exceptionally beautiful vintage-inspired illustrated travel postcard collage titled “THE WORLD IN POSTAGE STAMPS” featuring iconic landmarks from different countries.
+
+1. OVERALL COMPOSITION
+
+Create a charming collection of nine beautifully illustrated vintage postage stamps arranged in a sophisticated 3 × 3 scrapbook-style grid.
+
+Place the stamps on a pale mint-green vintage stationery background featuring delicate horizontal notebook lines.
+
+Each stamp should have:
+
+Authentic perforated postage-stamp edges.
+Individual rectangular or square proportions.
+Delicate vintage postal borders.
+Beautifully illustrated architectural subjects.
+Subtle paper texture and nostalgic printed details.
+
+2. LANDMARK COLLECTION
+
+Feature nine different iconic destinations, each represented by its most recognisable landmark.
+
+Automatically select a beautiful international combination or use these destinations:
+
+3. ILLUSTRATION STYLE
+
+Illustrate every landmark in a beautiful vintage travel-stamp aesthetic.
+
+Use:
+
+Delicate hand-painted watercolour illustrations.
+Retro vintage travel-poster artwork.
+Fine architectural detailing.
+Soft pastel colour washes.
+Elegant engraved-style borders.
+Subtle aged-paper printing textures.
+Charming miniature landscape details.
+
+Each stamp should have its own unique artistic colour palette inspired by its destination.
+
+4. COLOUR PALETTE
+
+Use a harmonious combination of:
+
+Pastel mint green.
+Dusty rose pink.
+Warm ivory.
+Powder blue.
+Soft lavender.
+Vintage coral.
+Muted golden yellow.
+Pale turquoise.
+
+Keep the background consistent while allowing each stamp to have its own individual personality.
+
+5. VINTAGE POSTAL DETAILS
+
+Include subtle authentic-looking postal elements such as:
+
+Faded cancellation marks.
+Tiny decorative postal numbers.
+Delicate ornamental borders.
+Small country identifiers.
+Vintage engraved patterns.
+
+Keep the artwork uncluttered and elegant.
+
+6. FINAL PRESENTATION
+
+The final result should resemble a beautifully curated vintage travel stamp collection from an old international travel journal.
+
+Nostalgic, artistic, charming, colourful, sophisticated and collectible.
+
+Square 1:1 composition, perfectly balanced 3 × 3 layout, high-resolution illustration.
+
+IMPORTANT: Every stamp must feature a different destination and its correctly recognisable landmark. Avoid repeating architecture. Keep the perforated edges visible and make the stamps look like individually printed collectible postage stamps.
+```
+
+<a id="infographics-ui-74"></a>
+### 359. 펜화 수채 여행 스케치북 콜라주
+
+작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-74#infographics-ui-74)** · [원본 게시물](https://x.com/Naiknelofar788/status/2124843499841548545)
+
+유럽 여행 스케치북의 한 페이지처럼 5~7곳의 도시 명소를 세밀한 펜선과 옅은 수채화, 손글씨 이름표로 엮어냅니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-74#infographics-ui-74"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-74.webp" width="480" alt="펜화 수채 여행 스케치북 콜라주 – GPT Image 2.6"></a>
+
+**프롬프트:**
+
+```text
+Create an exquisite hand-illustrated architectural travel sketch collage featuring the most iconic landmarks of [CITY], [COUNTRY].
+
+1. COMPOSITION
+
+Arrange 5–7 separate landmark illustrations across a spacious, pure white background. Each landmark should appear as an independent hand-drawn vignette, distributed organically like a beautiful page from an artist’s travel journal.
+
+Vary the scale, angle and perspective of each illustration. Leave generous white space between the sketches.
+
+2. LANDMARKS WITH THEIR NAMES
+
+Include these specific locations, accurately illustrated and individually labelled:
+
+[LANDMARK 1] — [NAME]
+Write the correct landmark name directly beneath or beside each illustration in elegant, delicate handwritten lettering.
+
+3. ILLUSTRATION STYLE
+
+Fine architectural pen sketches combined with loose watercolor washes.
+
+Use delicate black and grey outlines, subtle pencil strokes, soft imperfect ink details and gentle watercolor fills.
+
+Capture authentic architectural details, distinctive silhouettes, surrounding gardens, fountains, streets and geographical features.
+
+4. COLOUR PALETTE
+
+Use a sophisticated destination-inspired palette. Muted terracotta, warm beige, dusty sage green, faded blue, soft ochre and subtle rose.
+
+Colours should look naturally brushed onto textured paper rather than digitally filled.
+
+5. SPECIAL DETAILS
+
+Include one small cultural symbol or iconic emblem associated with the destination.
+
+At the top, write the city name in elegant vintage calligraphy.
+
+Add a tiny handwritten travel-inspired phrase near the bottom.
+
+6. FINAL PRESENTATION
+
+An elegant illustrated travel atlas page, museum-quality architectural sketchbook, vintage European travel journal aesthetic, delicate watercolor and ink technique.
+
+Landscape 3:2 composition, clean white background, sophisticated artistic balance, beautiful negative space.
+
+No photographs, no 3D rendering, no heavy borders, no clutter, no incorrect landmark architecture.
+
+Ensure every landmark label is correctly spelled and clearly readable.
+```
+
+<a id="infographics-ui-75"></a>
+### 360. 빈티지 동화풍 미니어처 유럽 도시
+
+작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-75#infographics-ui-75)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2121291447706255657)
+
+특정 도시의 실제 랜드마크를 크림색과 파스텔 블루 건물이 어우러진 몽환적인 유럽 동화책 미니어처 풍경으로 재구성합니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-75#infographics-ui-75"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-75.webp" width="320" alt="빈티지 동화풍 미니어처 유럽 도시 – GPT Image 2.6"></a>
+
+**프롬프트:**
+
+```text
+DREAMLIKE MINIATURE CITY | VINTAGE EUROPEAN ARCHITECTURAL WORLD GENERATOR
+
+Create an enchanting, ultra-detailed miniature interpretation of [CITY NAME], transforming its real-world architecture, iconic landmarks, streets and atmosphere into a beautiful vintage European storybook cityscape.
+
+Recreate the city's recognizable skyline and architectural identity using elegant cream-white and powder-blue buildings, intricate classical facades, domes, towers, arched windows, ornate rooftops and charming narrow streets. Add delicate flowering trees, tiny vintage cars, miniature pedestrians dressed in elegant retro fashion, and subtle golden petals floating through the air.
+
+VISUAL STYLE: A sophisticated blend of vintage European illustration, handcrafted miniature architecture and whimsical storybook aesthetics. Soft pastel blue, ivory, warm beige and muted gold palette. Beautiful natural daylight, gentle atmospheric depth, intricate architectural details and a slightly painterly finish while maintaining photorealistic miniature craftsmanship.
+
+COMPOSITION: A cinematic elevated street-level perspective looking into the heart of the city, with buildings framing both sides and iconic architecture creating depth in the background. Fill the entire frame with an immersive miniature world.
+
+IMPORTANT: Preserve the actual identity of the entered city. Feature its most recognizable landmarks and architectural characteristics rather than generating a generic European city. Every building, street, vehicle and detail should feel like part of one cohesive miniature world.
+
+OUTPUT: Vertical 4:5 composition, exceptionally detailed, dreamy, elegant, nostalgic and visually captivating. No text, no labels, no watermarks.
+```
+
+<a id="infographics-ui-76"></a>
+### 361. 매스매티카 코드형 개념 워드마크
+
+작성자 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-76#infographics-ui-76)** · [원본 게시물](https://x.com/Gdgtify/status/2130985880764743781)
+
+울프람 매스매티카 코드 형식의 지시문으로 각 글자가 주제의 다이어그램 역할을 하는 고대비 2D 벡터 워드마크를 생성합니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-76#infographics-ui-76"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-76.webp" width="480" alt="매스매티카 코드형 개념 워드마크 – GPT Image 2.6"></a>
+
+**프롬프트:**
+
+```text
+2x2 grid, 16:9, do this for hard decades: (* WOLFRAM MATHEMATICA: CONCEPTUAL WORDMARK *)
+(* SUBJECT = "[SUBJECT]" *)
+
+Graphics[{
+  Black, Thickness[0.003],
+  
+  (* AI_INFERENCE: Evaluate each character of [SUBJECT] as a mathematical/conceptual diagram *)
+  Table[
+    Module[{concept = AI_INFER("Select unique sub-topic of [SUBJECT] for letter " <> char)},
+      {
+        Arrow[AI_INFER("Directional flow/vector lines shaping " <> char)],
+        Dashed, Line[AI_INFER("Trajectory/wave paths shaping " <> char)],
+        Circle[AI_INFER("Orbital/curved geometry shaping " <> char)]
+      }
+    ],
+    {char, Characters["[SUBJECT]"]}
+  ]
+  
+}, Background -> White, AspectRatio -> 1/3]
+
+(* VISUAL EXECUTION: Render this code as a flat, high-contrast 2D vector graphic. Every letter must remain instantly readable while functioning as a clever, fine-line conceptual diagram of [SUBJECT]. *)
+```
+
+<a id="infographics-ui-77"></a>
+### 362. 이스탄불 판화풍 여행 포스터
+
+작성자 [@Alyssa4aicreate](https://x.com/Alyssa4aicreate) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-77#infographics-ui-77)** · [원본 게시물](https://x.com/Alyssa4aicreate/status/2131546099340955935)
+
+모스크 돔과 첨탑, 그랜드 바자르, 보스포루스 페리를 강렬한 흑백 잉크 일러스트와 깊은 청록 테두리로 엮은 빈티지 포스터입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-77#infographics-ui-77"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-77.webp" width="320" alt="이스탄불 판화풍 여행 포스터 – GPT Image 2.6"></a>
+
+**프롬프트:**
+
+```text
+VINTAGE CITYSCAPE ILLUSTRATION | UNIVERSAL TRAVEL POSTER.
+
+Create a distinctive, handcrafted vintage travel poster celebrating Istanbul, Turkey, transforming its most recognizable landmarks, architecture, streets and local transportation into an artistic graphic illustration.
+
+CITY IDENTITY & LANDMARKS: feature a carefully composed collection of domed mosques, slender minarets, a grand covered bazaar entrance and a waterside clock tower associated with Istanbul. Select structures that genuinely represent the destination and make the illustration instantly recognizable. Arrange the landmarks as an imaginative architectural collage, with overlapping buildings, varied heights, interesting silhouettes and slightly exaggerated proportions. Preserve their defining architectural characteristics while simplifying them into bold graphic shapes.
+
+ILLUSTRATION STYLE: use a distinctive hand-drawn, screen-printed vintage poster aesthetic inspired by mid-century European travel illustrations — predominantly black architectural outlines and intricate hand-drawn details, repetitive geometric patterns, windows, brickwork, roof textures, arches and decorative linework, slightly irregular shapes and imperfect ink strokes, flat graphic compositions with minimal shading, strong contrast between black illustrations and a warm ivory background.
+
+CITY TYPOGRAPHY: display "ISTANBUL" prominently across the middle of the composition in large, bold, hand-lettered uppercase vintage poster lettering, integrated naturally into the architectural composition.
+
+LOCAL TRANSPORTATION & FOREGROUND: include a small wooden Bosphorus ferry positioned prominently across the lower portion of the artwork, illustrated using clean geometric shapes, bold outlines, minimal colors and a simplified retro graphic appearance.
+
+COMPOSITION & LAYOUT: vertical portrait travel poster; a balanced architectural collage in the upper and middle sections; large destination typography integrated into the composition; the ferry featured in the foreground; a thin ivory poster border; a solid, vibrant deep-teal colored background surrounding the central cream-colored artwork.
+
+COLOUR PALETTE: predominantly black, warm ivory, muted cream, and deep teal with one small copper accent. Avoid gradients, photorealistic textures, excessive colours and glossy digital effects.
+
+FINAL OUTPUT: the result should resemble an authentic collectible illustrated travel poster designed by a skilled mid-century graphic artist — artistic, architectural, locally recognizable, intricate and timeless. No watermarks, no signatures, no additional captions, no slogans and no decorative text beyond the correctly spelled destination name.
+
+—
+
+Goodman
 ```
 
 [← README로 돌아가기](../README_ko.md)

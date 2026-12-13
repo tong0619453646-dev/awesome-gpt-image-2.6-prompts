@@ -3,7 +3,7 @@
 <a href="https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.6-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.6 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-407_cases-111111)](../README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-476_cases-111111)](../README.md#menu)
 [![Try GPT Image 2.6 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.6-on_APIKO-4F46E5)](https://apiko.app/models/gpt-image-2.6-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=model_try)
 [![GPT Image 2.6 API docs](https://img.shields.io/badge/GPT_Image_2.6-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2.6-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=docs)
 
@@ -11,13 +11,12 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](image-editing_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](image-editing_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](image-editing_ko.md)
-[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](image-editing_ja.md)
 
 </div>
 
 # ✏️ Image editing and markup · Awesome GPT Image 2.6 Prompts
 
-[← Back to the README](../README.md) · 17 cases on this page. The prompts are not translated.
+[← Back to the README](../README.md) · 25 cases on this page. The prompts are not translated.
 
 > Prompts that change one part of an uploaded image, often marked with a circle, and leave the rest alone.
 
@@ -38,9 +37,17 @@
 - [50/50 split poster: photo and Swiss geometric symbols](#image-editing-17)
 - [Wei-Jin Cross-Collar Dress Candid Travel Snapshot](#image-editing-18)
 - [Seven Dynasties Historical Chinese Undergarments Editorial](#image-editing-19)
+- [High-Angle Meadow Smartphone Selfie Edit](#image-editing-20)
+- [Two-Pose Studio Portrait Consistency Series](#image-editing-21)
+- [Warm Indoor Sage-Dress Portrait Edit](#image-editing-22)
+- [JSON Structured Park Denim Selfie Edit](#image-editing-23)
+- [Prose Prompt Park Denim Selfie Edit](#image-editing-24)
+- [35mm Studio Three-Quarter Menswear Portrait](#image-editing-25)
+- [Golden-Hour Soap Bubble Summer Portrait](#image-editing-26)
+- [Three-Panel Plum-Top Instagram Fashion Collage](#image-editing-27)
 
 <a id="image-editing-01"></a>
-### 60. Circle a vase and recolor it cobalt blue
+### 69. Circle a vase and recolor it cobalt blue
 
 by [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#guide-an-edit-with-markup) · 4:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-01#image-editing-01)** · [Original post](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#guide-an-edit-with-markup)
 
@@ -57,7 +64,7 @@ Recolor the striped vase inside the red circle to solid cobalt blue ceramic. Kee
 ```
 
 <a id="image-editing-02"></a>
-### 61. Infographic translated to Spanish, layout kept
+### 70. Infographic translated to Spanish, layout kept
 
 by [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#translate-while-preserving-layout) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-02#image-editing-02)** · [Original post](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#translate-while-preserving-layout)
 
@@ -74,7 +81,7 @@ Translate the text in the infographic to Spanish. Do not change any other aspect
 ```
 
 <a id="image-editing-03"></a>
-### 62. Pixel-art style copied onto a motorcyclist
+### 71. Pixel-art style copied onto a motorcyclist
 
 by [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#transfer-a-visual-style) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-03#image-editing-03)** · [Original post](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#transfer-a-visual-style)
 
@@ -91,7 +98,7 @@ Use the same style from the input image and generate a man riding a motorcycle o
 ```
 
 <a id="image-editing-04"></a>
-### 63. Swap the outfit, keep the face
+### 72. Swap the outfit, keep the face
 
 by [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#preserve-identity-and-change-clothing) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-04#image-editing-04)** · [Original post](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#preserve-identity-and-change-clothing)
 
@@ -108,7 +115,7 @@ Edit the image to dress the woman using the provided clothing images. Do not cha
 ```
 
 <a id="image-editing-05"></a>
-### 64. The dog from photo 2 placed into photo 1
+### 73. The dog from photo 2 placed into photo 1
 
 by [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#combine-references) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-05#image-editing-05)** · [Original post](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#combine-references)
 
@@ -125,7 +132,7 @@ Place the dog from the second image into the setting of image 1, right next to t
 ```
 
 <a id="image-editing-06"></a>
-### 65. Valley sketch turned into a photo
+### 74. Valley sketch turned into a photo
 
 by [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#turn-a-drawing-into-a-realistic-image) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-06#image-editing-06)** · [Original post](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#turn-a-drawing-into-a-realistic-image)
 
@@ -145,7 +152,7 @@ Do not add new elements or text.
 ```
 
 <a id="image-editing-07"></a>
-### 66. Remove the flower, change nothing else
+### 75. Remove the flower, change nothing else
 
 by [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#remove-an-object) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-07#image-editing-07)** · [Original post](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#remove-an-object)
 
@@ -162,7 +169,7 @@ Remove the flower from man's hand. Do not change anything else.
 ```
 
 <a id="image-editing-08"></a>
-### 67. Person fleeing a bear at a campsite
+### 76. Person fleeing a bear at a campsite
 
 by [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#insert-a-person-into-a-scene) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-08#image-editing-08)** · [Original post](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#insert-a-person-into-a-scene)
 
@@ -179,7 +186,7 @@ The campsite is in Yosemite National Park, with believable natural details. The 
 ```
 
 <a id="image-editing-09"></a>
-### 68. Same billboard turned into a snowy evening
+### 77. Same billboard turned into a snowy evening
 
 by [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#change-one-condition) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-09#image-editing-09)** · [Original post](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#change-one-condition)
 
@@ -196,7 +203,7 @@ Make it look like a winter evening with snowfall.
 ```
 
 <a id="image-editing-10"></a>
-### 69. White chairs swapped for wooden ones
+### 78. White chairs swapped for wooden ones
 
 by [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#change-furniture-in-a-room) · 3:2 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-10#image-editing-10)** · [Original post](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#change-furniture-in-a-room)
 
@@ -216,7 +223,7 @@ Photorealistic contact shadows and fabric texture.
 ```
 
 <a id="image-editing-11"></a>
-### 70. Circles mark a Santa hat and a gift
+### 79. Circles mark a Santa hat and a gift
 
 by [@IHayato](https://x.com/IHayato) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-11#image-editing-11)** · [Original post](https://x.com/IHayato/status/2118151619212890291)
 
@@ -233,7 +240,7 @@ by [@IHayato](https://x.com/IHayato) · 16:9 · **[▶ Run on APIKO](https://api
 ```
 
 <a id="image-editing-12"></a>
-### 71. Character seen through a door peephole
+### 80. Character seen through a door peephole
 
 by [@kabumira862571](https://x.com/kabumira862571) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-12#image-editing-12)** · [Original post](https://x.com/kabumira862571/status/2118220107487051883)
 
@@ -258,7 +265,7 @@ Prompt（画像アップロード）：
 ```
 
 <a id="image-editing-13"></a>
-### 72. Red-circle recolor template
+### 81. Red-circle recolor template
 
 by [@just_v3ra](https://x.com/just_v3ra) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-13#image-editing-13)** · [Original post](https://x.com/just_v3ra/status/2118243623300993210)
 
@@ -273,7 +280,7 @@ Remove the red circle from the finished image.
 ```
 
 <a id="image-editing-16"></a>
-### 73. Richer detail, same art style
+### 82. Richer detail, same art style
 
 by [@notoro_ai](https://x.com/notoro_ai) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-16#image-editing-16)** · [Original post](https://x.com/notoro_ai/status/2118971356578742730)
 
@@ -366,7 +373,7 @@ by [@notoro_ai](https://x.com/notoro_ai) · 3:4 · **[▶ Run on APIKO](https://
 ```
 
 <a id="image-editing-17"></a>
-### 74. 50/50 split poster: photo and Swiss geometric symbols
+### 83. 50/50 split poster: photo and Swiss geometric symbols
 
 by [@ZaraIrahh](https://x.com/ZaraIrahh) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-17#image-editing-17)** · [Original post](https://x.com/ZaraIrahh/status/2124087683983257695)
 
@@ -399,7 +406,7 @@ Mandatory Requirements:
 ```
 
 <a id="image-editing-18"></a>
-### 75. Wei-Jin Cross-Collar Dress Candid Travel Snapshot
+### 84. Wei-Jin Cross-Collar Dress Candid Travel Snapshot
 
 by [@DeepBlueX0](https://x.com/DeepBlueX0) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-18#image-editing-18)** · [Original post](https://x.com/DeepBlueX0/status/2127585252004806717)
 
@@ -432,7 +439,7 @@ n=6
 ```
 
 <a id="image-editing-19"></a>
-### 76. Seven Dynasties Historical Chinese Undergarments Editorial
+### 85. Seven Dynasties Historical Chinese Undergarments Editorial
 
 by [@DeepBlueX0](https://x.com/DeepBlueX0) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-19#image-editing-19)** · [Original post](https://x.com/DeepBlueX0/status/2126508537883037710)
 
@@ -478,6 +485,320 @@ An editorial costume encyclopedia series showcasing authentic Chinese women's hi
 左下深藍色實心圓點，後接極細字體「DeepBlue」。
 
 n=7
+```
+
+<a id="image-editing-20"></a>
+### 86. High-Angle Meadow Smartphone Selfie Edit
+
+by [@mehvishs25](https://x.com/mehvishs25) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-20#image-editing-20)** · [Original post](https://x.com/mehvishs25/status/2120880993741762811)
+
+Keeps the reference woman's exact facial identity in an overhead wide-angle smartphone selfie across a sunlit blossom meadow.
+
+<a href="https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-20#image-editing-20"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/image-editing-20.webp" width="320" alt="High-Angle Meadow Smartphone Selfie Edit – GPT Image 2.6"></a>
+
+**Prompt:**
+
+```text
+One hand is reaching upward, holding the smartphone above her head, capturing an intimate bird's-eye selfie with a slightly wide-angle perspective. Her posture feels spontaneous and comfortable, as if captured during a peaceful outdoor moment.
+Bright yet gentle daylight illuminates her face, creating natural highlights and delicate shadows. The surrounding meadow fills the frame with rich green grass and scattered white blossoms, adding a fresh springtime atmosphere.
+Photography style: Authentic smartphone photography, realistic facial proportions, true-to-life skin texture, fine hair details, natural lighting, subtle lens perspective, sharp focus, balanced colors, and beautifully detailed surroundings.
+Important: Use the reference girl as the exact identity. Do not alter her face, facial structure, or recognizable features. Avoid face beautification, artificial skin smoothing, exaggerated body proportions, extra fingers, CGI aesthetics, or overly edited effects. Ultra-realistic, high-resolution photography.
+```
+
+<a id="image-editing-21"></a>
+### 87. Two-Pose Studio Portrait Consistency Series
+
+by [@AIwithWania](https://x.com/AIwithWania) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-21#image-editing-21)** · [Original post](https://x.com/AIwithWania/status/2121597485537710504)
+
+Generates two separate 85mm studio editorial portraits preserving identical facial identity, outfit, and styling across distinct poses.
+
+<a href="https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-21#image-editing-21"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/image-editing-21.webp" width="320" alt="Two-Pose Studio Portrait Consistency Series – GPT Image 2.6"></a>
+
+> 📎 Upload your own reference image for this one.
+
+**Prompt:**
+
+```text
+TWO-POSE EDITORIAL PORTRAIT  SERIES.. 
+
+Use the two uploaded images as the 
+
+SEQUENCE 1 — ELEGANT CLOSE-UP POSE
+
+Create a stunning, ultra-realistic close-up portrait. The woman gently rests her cheek against one hand, with her elbow naturally positioned. Her head is slightly tilted, and she looks directly into the camera with a soft, confident expression and a subtle smile.
+
+Her beautiful wavy hair falls naturally around both shoulders. Capture delicate facial details, realistic skin texture, and naturally expressive eyes.
+
+SEQUENCE 2 — EFFORTLESS HAIR POSE
+
+Create a second individual portrait of the exact same woman. She gently raises one hand and runs her fingers through her voluminous hair, slightly tilting her head while looking directly into the camera. Her expression is effortlessly charming, confident, and feminine.
+
+Allow some natural hair strands to fall around her face. Keep the pose relaxed and editorial, like a candid moment captured by a professional fashion photographer.
+
+VISUAL STYLE & ENVIRONMENT
+
+- Plain warm beige or soft grey background.
+- No furniture, no props, no extra objects.
+- Soft natural studio lighting.
+- Premium European editorial photography aesthetic.
+- Professional DSLR photography.
+- 85mm portrait lens, shallow depth of field.
+- Natural skin texture, realistic hair strands and fine details.
+- Soft cinematic color grading.
+- Elegant, sophisticated and photorealistic finish.
+
+STRICT CONSISTENCY RULES
+
+1. Both images must feature exactly the same woman.
+2. Do not modify her facial identity or facial proportions.
+3. Keep the exact same outfit and accessories.
+4. Keep the same hairstyle, makeup, lighting and background.
+5. Only change the pose, camera angle and natural facial expression.
+6. Generate two separate portrait images, never a collage or a 3×3 grid.
+7. Avoid artificial skin smoothing, excessive makeup, distorted hands and unrealistic facial features.
+
+FINAL RESULT: Two exceptionally beautiful, natural-looking, high-end editorial portraits that look like authentic professional photographs rather than AI-generated images.
+```
+
+<a id="image-editing-22"></a>
+### 88. Warm Indoor Sage-Dress Portrait Edit
+
+by [@mehvishs25](https://x.com/mehvishs25) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-22#image-editing-22)** · [Original post](https://x.com/mehvishs25/status/2121622678478127403)
+
+Preserves the reference woman's exact facial features while styling her in a sage-green lace dress in soft indoor window daylight.
+
+<a href="https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-22#image-editing-22"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/image-editing-22.webp" width="320" alt="Warm Indoor Sage-Dress Portrait Edit – GPT Image 2.6"></a>
+
+> 📎 Upload your own reference image for this one.
+
+**Prompt:**
+
+```text
+Create a stunning, ultra-realistic close-up portrait of the same young woman from the reference image. Preserve her exact facial identity, face shape, eye color, nose, lips, skin tone, and distinctive facial features. Do not alter her identity or make her look like a different person.
+Her long, voluminous dark chocolate-brown hair falls in soft, naturally tousled waves over her shoulders, with a few delicate strands framing her face. Her captivating hazel-green eyes, naturally defined eyebrows, soft eyelashes, rosy lips, and realistic glowing skin create an effortlessly beautiful appearance.
+She wears delicate gold hoop earrings, a minimal gold pendant necklace, and an elegant muted sage-green sleeveless dress with subtle black floral lace detailing around the neckline. The outfit is stylish and feminine, with a slightly different design from the reference.
+She poses naturally in a warm, cozy indoor environment with soft beige-peach walls, gentle window daylight, and a softly blurred background. Her expression is relaxed and confident, with a subtle natural smile.
+Photography style: Professional editorial smartphone photography, intimate close-up framing, realistic skin pores, fine individual hair strands, natural facial proportions, soft cinematic lighting, gentle shadows, shallow depth of field, 85mm portrait lens, exceptional detail, photorealistic 8K quality.
+Important: Keep the woman's face exactly consistent with the reference image. Only slightly change her outfit styling, pose, and background. Avoid beauty filters, excessive retouching, artificial skin, CGI appearance, or exaggerated facial features.
+```
+
+<a id="image-editing-23"></a>
+### 89. JSON Structured Park Denim Selfie Edit
+
+by [@john_my07](https://x.com/john_my07) · 3:2 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-23#image-editing-23)** · [Original post](https://x.com/john_my07/status/2130159705842667771)
+
+Uses a structured JSON prompt to place the reference woman in charcoal denim dungarees for a sunlit 4K park selfie.
+
+<a href="https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-23#image-editing-23"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/image-editing-23.webp" width="480" alt="JSON Structured Park Denim Selfie Edit – GPT Image 2.6"></a>
+
+> 📎 Upload your own reference image for this one.
+
+**Prompt:**
+
+```text
+{
+  "task": "Create an ultra-photorealistic 4K DSLR outdoor fashion selfie.",
+  "reference_image": {
+    "identity_lock": true,
+    "instructions": "Use the uploaded reference image as the exact identity reference. Preserve the woman's facial structure, face shape, eye color, skin tone, and distinctive features. Do not change her identity."
+  },
+  "subject": {
+    "age": "Young adult woman",
+    "appearance": "Fair natural skin, delicate facial features, soft green-hazel eyes, naturally defined eyebrows, small straight nose, naturally glossy pink lips.",
+    "expression": "Relaxed, subtly playful and confident, looking directly into the camera."
+  },
+  "hairstyle": {
+    "color": "Light brown",
+    "style": "Short, naturally layered bob with a soft side part and slightly messy ends.",
+    "accessories": "Two small black hair clips decorated with tiny white polka dots on one side.",
+    "details": "Realistic individual hair strands and natural volume."
+  },
+  "outfit": {
+    "top": "Oversized cream-colored T-shirt.",
+    "bottom": "Dark charcoal denim dungarees.",
+    "details": "Authentic denim texture, visible stitching, natural fabric folds and realistic metallic buckles."
+  },
+  "pose": {
+    "framing": "Close-up portrait from the chest upward.",
+    "position": "Head slightly tilted.",
+    "hand_gesture": "One hand gently raised, with the index finger touching her cheek near the nose and the remaining fingers naturally curved.",
+    "style": "Casual, effortless, candid selfie."
+  },
+  "environment": {
+    "location": "Beautiful green public park.",
+    "background": "Tall leafy trees, vibrant green grass and soft sunlight filtering through the foliage.",
+    "depth_of_field": "Naturally blurred background with realistic optical bokeh."
+  },
+  "photography": {
+    "camera_style": "Professional DSLR RAW photography.",
+    "lens": "85mm portrait lens.",
+    "lighting": "Warm natural afternoon daylight with soft golden highlights.",
+    "color_grading": "Natural skin tones, fresh greens, subtle shadows and balanced contrast.",
+    "composition": "Authentic editorial fashion photography with a natural selfie perspective."
+  },
+  "quality": {
+    "resolution": "4K",
+    "details": [
+      "Visible natural skin pores",
+      "Subtle facial imperfections",
+      "Realistic eyelashes",
+      "Individual hair strands",
+      "Accurate facial proportions",
+      "Natural human anatomy",
+      "Realistic hands and fingers",
+      "Detailed fabric texture"
+    ]
+  },
+  "negative_prompt": [
+    "Plastic-looking skin",
+    "Excessive retouching",
+    "Artificial beauty filters",
+    "CGI",
+    "Illustration",
+    "Unnatural facial proportions",
+    "Distorted hands",
+    "Extra fingers",
+    "Blurry facial details",
+    "Overexposure",
+    "Oversaturated colors",
+    "Text",
+    "Watermarks"
+  ],
+  "final_instruction": "The final result must look like a genuine, naturally captured professional DSLR fashion selfie. Maintain the exact identity of the woman in the reference image."
+}
+```
+
+<a id="image-editing-24"></a>
+### 90. Prose Prompt Park Denim Selfie Edit
+
+by [@mehvishs25](https://x.com/mehvishs25) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-24#image-editing-24)** · [Original post](https://x.com/mehvishs25/status/2129955081797927286)
+
+Guides an 85mm DSLR outdoor park selfie in natural afternoon light while preserving the uploaded woman's exact identity.
+
+<a href="https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-24#image-editing-24"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/image-editing-24.webp" width="320" alt="Prose Prompt Park Denim Selfie Edit – GPT Image 2.6"></a>
+
+> 📎 Upload your own reference image for this one.
+
+**Prompt:**
+
+```text
+Create a highly photorealistic 4K DSLR-style outdoor fashion selfie, using the uploaded reference image as the exact identity reference for the woman. Preserve her facial features, face shape, eye color, skin tone, and overall appearance as closely as possible.
+
+Appearance: A beautiful young adult woman with naturally fair skin, soft green-hazel eyes, delicate facial features, subtle rosy lips, and naturally defined eyebrows. Her expression is relaxed, slightly playful, and confident as she looks directly into the camera.
+
+Hair: A short, tousled light-brown bob with soft side-swept bangs and naturally uneven layers. Add two small black hair clips with tiny white polka dots on one side. Keep individual strands and realistic hair texture.
+
+Clothing: An oversized ivory-cream T-shirt paired with dark charcoal denim dungarees. Include authentic denim stitching, natural fabric folds, and metallic shoulder buckles.
+
+Composition & Pose: A close chest-up selfie with a slightly tilted head. One hand is gently resting against her cheek, with the index finger touching near the side of her nose. Keep the hand relaxed and anatomically accurate.
+
+Background: A peaceful, lush public park filled with mature green trees, fresh grass, and scattered sunlight filtering through the foliage. Use a naturally blurred background with beautiful optical depth.
+
+Camera & Lighting: Authentic candid photography captured on a professional DSLR with an 85mm portrait lens. Warm afternoon sunlight, soft golden highlights, balanced exposure, natural shadows, and realistic skin tones.
+
+Realism: Extremely detailed skin pores, subtle natural imperfections, realistic eyelashes, fine hair strands, accurate fingers, and genuine fabric textures. Premium editorial photography with RAW image quality.
+
+Avoid: Artificial-looking skin, beauty filters, excessive smoothing, CGI appearance, distorted hands, extra fingers, exaggerated facial features, oversaturated colors, text, and watermarks.
+
+The final image should look like a genuine, casually captured photograph rather than an AI-generated fashion portrait.
+```
+
+<a id="image-editing-25"></a>
+### 91. 35mm Studio Three-Quarter Menswear Portrait
+
+by [@johnAGI168](https://x.com/johnAGI168) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-25#image-editing-25)** · [Original post](https://x.com/johnAGI168/status/2123816138735804606)
+
+Frames a cool East Asian man in wire glasses and a charcoal half-zip knit sweater in a sharp studio three-quarter profile.
+
+<a href="https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-25#image-editing-25"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/image-editing-25.webp" width="480" alt="35mm Studio Three-Quarter Menswear Portrait – GPT Image 2.6"></a>
+
+**Prompt:**
+
+```text
+A cinematic fashion editorial portrait captured on a 35mm motion picture camera — an intimate square-format medium three-quarter profile shot of an exceptionally handsome, cool young East Asian man in his mid-20s, standing against a clean off-white studio wall, showing his complete upper-body silhouette and posture.
+
+Framed from the waist up at a natural 70-degree three-quarter angle: his body and broad shoulders are angled toward the side, with his left arm folded across his waist and his right forearm raised to hold a thin white cigarette casually between his long, elegant fingers. His head is turned in three-quarter profile gazing coolly into the distance, showcasing his sculpted facial contours, sharp jawline, high nose bridge, and a subtle beauty mark beneath his eye.
+
+His textured, messy jet-black hair falls in loose layers across his forehead. He wears vintage round thin-wire glasses with both lenses visible in perspective, accented by a delicate silver chain dangling along his neck, carrying an effortless, aloof, bad-boy expression with a faint half-smirk.
+
+He wears a sleek, fitted dark charcoal-black luxury half-zip knit sweater with the zipper partially open, cleanly outlining his athletic broad shoulders, chest, and arms without any bulky outer coat.
+
+The setting is a minimalist studio with an even light background. Balanced directional key lighting sculpts his entire upper-body silhouette, jawline, and hands with crisp, flattering depth.
+
+Captured on an 85mm prime lens at f/2.0. Natural human skin with fine pores, biological subsurface scattering, tactile knit texture, and fine 35mm film grain — photographed on real film, never CGI, never plastic, never 3D render.
+```
+
+<a id="image-editing-26"></a>
+### 92. Golden-Hour Soap Bubble Summer Portrait
+
+by [@mehvishs25](https://x.com/mehvishs25) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-26#image-editing-26)** · [Original post](https://x.com/mehvishs25/status/2123069107730051199)
+
+Shows the reference woman in a cream blouse blowing iridescent soap bubbles against an uncluttered azure sky in late-afternoon light.
+
+<a href="https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-26#image-editing-26"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/image-editing-26.webp" width="320" alt="Golden-Hour Soap Bubble Summer Portrait – GPT Image 2.6"></a>
+
+> 📎 Upload your own reference image for this one.
+
+**Prompt:**
+
+```text
+Create a highly photorealistic cinematic summer portrait of the same adult woman shown in the uploaded reference image. Maintain her exact facial identity, including her face shape, eyes, nose, lips, skin tone, and natural proportions. Do not alter or beautify her recognizable features.
+
+Appearance & Styling:
+She has naturally beautiful features, expressive dark eyes, soft rosy lips, and realistic skin texture. Her dark brown hair is loosely gathered into a low, slightly messy ponytail, with a few delicate strands moving naturally around her cheeks. She wears an elegant, relaxed-fit pale cream blouse with slightly rolled sleeves and a soft flowing fabric.
+
+Pose & Action:
+Captured from a slightly low camera angle in a graceful three-quarter side profile. She gently holds a small yellow bubble-blowing toy close to her mouth, her lips softly pursed as she releases a stream of tiny iridescent soap bubbles. Her chin is lifted slightly, and her gaze follows the bubbles drifting upward with a subtle, carefree expression.
+
+Environment & Lighting:
+An expansive brilliant azure sky stretches behind her, completely uncluttered by buildings or other distractions. A few translucent bubbles float at different distances, catching delicate rainbow reflections from the sunlight. Golden late-afternoon light softly falls across her face and hair, highlighting natural details while creating gentle shadows.
+
+Photography Style:
+Authentic editorial summer photography, intimate candid atmosphere, natural color grading, shallow depth of field, beautifully balanced composition, subtle nostalgic film aesthetic, lifelike facial details and realistic fabric textures.
+
+Vertical 3:4 composition, high resolution, crisp focus on her face, professional photography quality.
+
+Important: Strictly preserve the woman's identity from the uploaded reference. Adult woman, realistic human facial anatomy, natural expressions. No anime, no cartoon appearance, no CGI, no artificial beauty filter, no plastic skin, no exaggerated facial features.
+```
+
+<a id="image-editing-27"></a>
+### 93. Three-Panel Plum-Top Instagram Fashion Collage
+
+by [@imMivra](https://x.com/imMivra) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-27#image-editing-27)** · [Original post](https://x.com/imMivra/status/2130604493524115940)
+
+Arranges three varied direct-flash indoor fashion portraits of the same woman in a plum puff-sleeve top and ivory trousers.
+
+<a href="https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=image-editing-27#image-editing-27"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/image-editing-27.webp" width="320" alt="Three-Panel Plum-Top Instagram Fashion Collage – GPT Image 2.6"></a>
+
+**Prompt:**
+
+```text
+Create an ultra-realistic, glamorous three-panel fashion portrait collage featuring a stunning young woman with beautiful expressive eyes, flawless natural-looking skin, soft pink glossy lips, delicate facial features, and long, voluminous, naturally wavy dark brown hair.
+
+Outfit & Styling:
+She is wearing a beautiful deep plum-purple fitted ribbed top with elegant puff sleeves and a square neckline, paired with high-waisted ivory white tailored trousers and a stylish minimal gold belt. Add delicate silver floral earrings, a dainty butterfly necklace, and a sophisticated bracelet. Her makeup is soft glam with rosy blush, subtle eyeliner, and naturally glowing skin.
+
+Collage Composition – Three Different Poses:
+
+1. First Panel: A gorgeous waist-up three-quarter portrait. She slightly turns her shoulders toward the camera, gently smiles, and lets her wavy hair fall naturally over one shoulder.
+
+2. Second Panel: A close-up beauty portrait. She rests her cheek lightly against one hand, looking directly into the camera with a confident, charming expression.
+
+3. Third Panel: A candid seated pose. She gently touches her hair while looking downward with a soft smile, creating a natural and effortless fashion editorial moment.
+
+Background & Atmosphere:
+A sophisticated modern indoor setting with warm neutral beige walls, a softly illuminated window, subtle decorative elements, and delicate purple floral accents. Add minimal hand-drawn heart and crown doodles for a trendy social-media aesthetic.
+
+Photography Style:
+Professional DSLR photography, realistic skin texture, detailed facial features, soft direct flash photography, natural shadows, cinematic indoor lighting, shallow depth of field, editorial fashion photography, elegant composition, premium Instagram aesthetic, ultra-photorealistic 8K quality.
+
+Consistency & Quality:
+The exact same woman, facial identity, hairstyle, makeup, outfit, and accessories must remain consistent across all three panels. Each panel must have a distinctly different pose and facial expression.
+
+Clean white panel dividers, beautifully balanced composition, no duplicated poses, no distorted hands, no extra fingers, no artificial skin, no cartoon effects, no CGI appearance, no watermark, no unwanted text.
+
+Aspect Ratio: 4:5 vertical.
+Style: Luxury Instagram Fashion Photoshoot.
 ```
 
 [← Back to the README](../README.md)

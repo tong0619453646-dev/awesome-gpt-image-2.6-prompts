@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.6-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.6 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-407_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-476_cases-111111)](../README_ko.md#menu)
 [![Try GPT Image 2.6 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.6-on_APIKO-4F46E5)](https://apiko.app/ko/models/gpt-image-2.6-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=model_try)
 [![GPT Image 2.6 API docs](https://img.shields.io/badge/GPT_Image_2.6-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2.6-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=docs)
 
@@ -11,13 +11,12 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](characters-stickers_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](characters-stickers_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-Current-111111)](characters-stickers_ko.md)
-[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](characters-stickers_ja.md)
 
 </div>
 
 # 🧩 캐릭터와 스티커 · Awesome GPT Image 2.6 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 21개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 30개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
 > 모든 칸에서 같은 캐릭터를 유지하는 스티커 세트, 동작 프레임, 캐릭터 시트.
 
@@ -42,6 +41,15 @@
 - [장노출 시간의 궤적이 겹친 셀 애니메이션 초상](#characters-stickers-23)
 - [동판 에칭과 구성주의 실크스크린 캐릭터 판화](#characters-stickers-24)
 - [연보라 등나무 아래 은발 엘프 판타지 일러스트](#characters-stickers-25)
+- [양각 트레이싱지 투시 포스터](#characters-stickers-26)
+- [무잉크 엠보싱 페이퍼 아트](#characters-stickers-27)
+- [동양 나전칠기 자개 캐릭터 초상화](#characters-stickers-28)
+- [겨울 밤 연인 시네마 스틸](#characters-stickers-29)
+- [헬스장 거울 셀카 디카 스냅 인물](#characters-stickers-30)
+- [4x4 캐릭터 댄스 포즈 시트](#characters-stickers-31)
+- [스탠드 조명 소파 시네마 스틸](#characters-stickers-32)
+- [구성주의 기하학 기린 일러스트](#characters-stickers-33)
+- [빈티지 레코드숍 CCD 스냅](#characters-stickers-34)
 
 <a id="characters-stickers-01"></a>
 ### 39. 그림책 숲속 영웅 첫 등장
@@ -864,6 +872,283 @@ A tall vertical fantasy character illustration of an adult elven woman shown fro
 She wears a fitted black, white, and antique-gold fantasy bodice with a high embroidered collar and turquoise gemstones at the throat and waist. The white front panels sit farther apart, creating a lower, wider neckline that reveals more of her chest. The sleeveless cut leaves her shoulders, underarms, and the sides of her upper torso visible, while the dark fitted waist and gold detailing retain the costume’s distinctive shape.
 
 Place her beneath pale violet wisteria beside a quiet garden veranda. A few hanging flower clusters and soft green leaves frame the sides; the background remains light and uncluttered. Gentle daylight from the left gives her silver hair, face, arms, and white fabric soft highlights. Faint leaf shadows fall across one shoulder and the bodice, while the shaded side retains clear detail. Keep the lighting natural and even, with subtle depth rather than dramatic beams or strong color contrast. Preserve the close crop, raised-arm pose, silver hair, blue eye, pointed ear, violet ornaments, and black-white-gold costume. Use refined anime linework, smooth skin shading, fine hair strands, delicate floral detail, and restrained painterly light.
+```
+
+<a id="characters-stickers-26"></a>
+### 60. 양각 트레이싱지 투시 포스터
+
+작성자 [@DeepBlueX0](https://x.com/DeepBlueX0) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=characters-stickers-26#characters-stickers-26)** · [원본 게시물](https://x.com/DeepBlueX0/status/2127053406519128261)
+
+반투명 트레이싱지의 접힘과 반대 방향 양각 투시선이 만드는 그림자로 애니메이션 캐릭터의 옆모습을 조각하듯 표현합니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=characters-stickers-26#characters-stickers-26"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/characters-stickers-26.webp" width="320" alt="양각 트레이싱지 투시 포스터 – GPT Image 2.6"></a>
+
+**프롬프트:**
+
+```text
+動漫遊戲女角色 × 雙軸透視交換 × 壓凸描圖紙 × 逆坡補形。
+
+每張獨立生成，2:3 豎式藝術海報，適合手機端瀏覽。隨機抽取不同動漫遊戲女角色，同組不重複。保留角色標誌性髮型、五官神態、服裝與配件。
+
+以半透明紙張構成畫面，從描圖紙、硫酸紙、染色棉紙及纖維紙中選擇一種作為主要媒材，必要時搭配另一種。色彩依角色代表色與氣質決定。
+
+紙面形成一道淺折或窄台階。折階兩側各有一組壓凸透視線，分別朝相反方向消失，並在同一窄台階處交接換位，形成雙軸透視錯位。折面可斜向或縱向穿越畫面，依豎版構圖自由變化。
+
+利用紙張壓凸、折面與透光形成的明暗塑造人物。凸起處接光，凹陷處產生陰影。折階背光側投下反坡陰影，陰影邊緣逐步補出角色的側臉、眉眼、鼻樑、唇線與髮束，讓紙層起伏與陰影共同構成人物肖像，保持清晰的五官辨識度。
+
+以側光或透射光呈現紙張纖維、厚度與半透明層次。人物採近景或上半身構圖，視角與裁切依角色特徵決定，確保手機縮圖仍能辨認。
+
+每張可變化紙材、色彩、折線走向與補形細節，保留雙軸透視交換與逆坡補形，避免重複構圖。
+
+紙面只保留少量與角色相關的銅色或金屬色壓印圖形，其餘區域保持留白。
+
+角色名稱與作品名稱使用精緻字體。字體、大小、方向、分行及位置依構圖自由安排，可結合紙張邊界、折面與留白排版，不固定文字位置。角色名稱為主，作品名稱為輔，保持清晰易讀。
+
+整體呈現真實紙藝質感的實驗性藝術海報，突出透視交換與紙面陰影生成肖像的視覺效果。
+
+左下深藍小圓點，後接白色極細體 DeepBlue。
+
+n=6
+```
+
+<a id="characters-stickers-27"></a>
+### 61. 무잉크 엠보싱 페이퍼 아트
+
+작성자 [@DeepBlueX0](https://x.com/DeepBlueX0) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=characters-stickers-27#characters-stickers-27)** · [원본 게시물](https://x.com/DeepBlueX0/status/2125909313579548702)
+
+잉크 없이 종이의 미세한 요철과 부드러운 측광만으로 여성 캐릭터의 윤곽과 타이틀을 새긴 미니멀 부조 포스터입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=characters-stickers-27#characters-stickers-27"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/characters-stickers-27.webp" width="320" alt="무잉크 엠보싱 페이퍼 아트 – GPT Image 2.6"></a>
+
+**프롬프트:**
+
+```text
+熱門虛構女性角色 × Blind Embossing × 無墨浮雕印刷 × 極簡紙藝。
+
+每張獨立隨機抽取一位不同的熱門成年虛構女性角色，保留其標誌性造型與人物氣質。
+
+將角色轉化為一幅精緻的無墨壓凸或壓凹藝術作品，利用紙張表面的細微高低起伏構成人物五官、髮束、服裝輪廓與標誌性配件。
+
+人物形態透過真實紙張纖維、浮雕邊緣及柔和側光自然顯現，在光影變化中呈現細膩的立體層次。
+
+角色名稱及其對應的作品、企劃或品牌名稱，同樣以無墨壓印工藝呈現，與人物形成統一的版面設計。
+
+自由選擇紙張材質、色彩、浮雕深度、人物姿態與構圖。真實高級藝術印刷品攝影，細膩觸感，大面積留白，具有收藏級藝術出版物的氣質。
+
+嚴格9:16直式獨立單圖，每張分別生成，不自動裁切。
+
+左下角以無墨壓凸工藝呈現品牌署名：實心圓點，後接 Helvetica Neue Medium 無襯線字體「DeepBlue」，圓點與文字均與紙張同色，具有清晰的浮雕邊緣與細膩光影。
+
+n=6
+```
+
+<a id="characters-stickers-28"></a>
+### 62. 동양 나전칠기 자개 캐릭터 초상화
+
+작성자 [@DeepBlueX0](https://x.com/DeepBlueX0) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=characters-stickers-28#characters-stickers-28)** · [원본 게시물](https://x.com/DeepBlueX0/status/2125198496110432657)
+
+깊은 흑칠 바탕 위에 영롱한 빛을 반사하는 천연 자개 조각과 섬세한 금칠을 상감해 애니메이션 여성 캐릭터를 표현합니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=characters-stickers-28#characters-stickers-28"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/characters-stickers-28.webp" width="320" alt="동양 나전칠기 자개 캐릭터 초상화 – GPT Image 2.6"></a>
+
+**프롬프트:**
+
+```text
+熱門二次元女性角色 × 東方螺鈿漆藝 × 裝飾主義肖像 × 虹彩鑲嵌。
+
+每張獨立隨機抽取一位熱門二次元成年女性角色，保留抽中角色的標誌性髮型、五官、服裝輪廓、代表色與經典配件。
+
+將角色轉化為一幅具有東方工藝美感的高級螺鈿漆藝肖像。
+
+以深邃黑漆為底，使用真實天然貝母切割、拼接與鑲嵌構成人物。依照角色形態自由改變貝片大小、曲率、排列方向與疏密關係。
+
+面部以細小貝片形成精緻五官與柔和曲面，髮束與服裝以流動的貝片排列塑造輪廓和裝飾節奏。
+
+天然貝母呈現細膩的珍珠光澤、虹彩反射、自然色差與清晰鑲嵌接縫。少量金漆沿重要輪廓與配件形成精緻細節。
+
+融合裝飾主義的優美曲線、簡潔形體與圖案秩序，使人物造型與螺鈿工藝自然統一。
+
+自由設計人物姿態、貝片構成、漆面留白與光線方向。以高級工藝品微距攝影呈現真實材料質感。
+
+每張抽取不同角色，獨立構思整件作品。
+
+9:16 直式獨立單圖，每張分別生成，禁止宮格、拼圖或分屏。左下深藍實心圓點，後接白色自然手寫體「DeepBlue」。
+n=9
+```
+
+<a id="characters-stickers-29"></a>
+### 63. 겨울 밤 연인 시네마 스틸
+
+작성자 [@johnAGI168](https://x.com/johnAGI168) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=characters-stickers-29#characters-stickers-29)** · [원본 게시물](https://x.com/johnAGI168/status/2127427026042728874)
+
+눈 내리는 겨울밤 홀리데이 조명이 반짝이는 창가 앞, 벨벳과 시어링 의상을 입은 커플의 로맨틱한 포옹을 영화처럼 담습니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=characters-stickers-29#characters-stickers-29"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/characters-stickers-29.webp" width="320" alt="겨울 밤 연인 시네마 스틸 – GPT Image 2.6"></a>
+
+**프롬프트:**
+
+```text
+A romantic medium-full cinema still photograph captured at eye level behind a snow-dusted black iron balcony railing on a winter night, framing a strikingly handsome young East Asian man and a breathtakingly beautiful young East Asian woman in an intimate face-to-face embrace in pure side profile, centered against a warmly lit window draped with glowing holiday string lights.
+
+On the left facing right, the handsome young East Asian man stands tall with refined, sculpted facial features, a clean sharp jawline, straight nose bridge, tousled warm golden-blonde hair, fine natural skin texture, and luminous amber-brown eyes gazing affectionately upward at her. He wears a plush dark chocolate-brown brushed shearling hooded coat with playful sculpted brown reindeer antlers on the hood resting loosely behind his hair, his arms wrapped securely around her and hands cradling firmly beneath her thighs and hips to support her full weight against his chest.
+
+On the right facing left, lifted completely off the ground in his embrace, the gorgeous young East Asian woman has delicate, exquisite features, fair luminous skin with a soft rosy winter flush, vivid emerald-green eyes, and a gentle, shy smile as she gazes down into his eyes. Her glossy midnight-black hair is gathered in a loose low bun with sleek face-framing strands brushing her cheek, topped with a crimson velvet Santa hat trimmed in fluffy white shearling with a soft pom-pom. She wears a tailored deep crimson velvet strapless mini dress edged along the bust with lush white faux-fur trim and matte black thigh-high stockings; her arms drape tenderly around the back of his neck and shoulders while her legs wrap tightly around his waist, thighs straddling and clamping around his hips with her stockinged legs hooked past his sides.
+
+Directly behind them, a dark wood-framed glass window is outlined with colorful glowing red, blue, green, and amber fairy lights and crowned at the top center by a small evergreen pine garland with tiny warm bulbs. Through the window glass on the right, a richly decorated Christmas tree radiates warm golden-amber light behind her silhouette, contrasting with soft cool winter air and delicate snowflakes drifting gently across the frame.
+
+Captured with a wide-latitude digital cinema look and a fast 50mm-equivalent vintage prime character at a wide aperture in an M1 cinematic narrative register, delivering dreamy circular bokeh on the holiday lights, soft highlight halation, natural subsurface scattering on both East Asian profiles, fine snowflakes catching light on hair strands, rich velvet and shearling textures, and fine 35mm film grain. Real photographic frame captured on a real cinema camera, real human subjects, real textiles and winter atmosphere — no text, no watermarks, no CGI, no rendered look, no plastic surfaces, no AI smoothness, no waxy skin.
+```
+
+<a id="characters-stickers-30"></a>
+### 64. 헬스장 거울 셀카 디카 스냅 인물
+
+작성자 [@johnAGI168](https://x.com/johnAGI168) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=characters-stickers-30#characters-stickers-30)** · [원본 게시물](https://x.com/johnAGI168/status/2128150523597508657)
+
+모던한 피트니스 짐 전신 거울 앞에서 콤팩트 카메라를 들고 자연스럽게 포즈를 취한 캔디드 미러 셀카를 생생하게 담습니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=characters-stickers-30#characters-stickers-30"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/characters-stickers-30.webp" width="320" alt="헬스장 거울 셀카 디카 스냅 인물 – GPT Image 2.6"></a>
+
+**프롬프트:**
+
+```text
+A candid thigh-up mirror-selfie cinema still photograph captured vertically inside a modern fitness gym, framing a pretty young East Asian woman standing centered before a full-height wall mirror, holding a chunky white compact digital camera with a prominent round black lens barrel up at chest height in her left hand.
+
+She has delicate, youthful East Asian oval-heart facial features, fair natural skin with fine even pores and a soft rosy cheek flush, subtle winged eyeliner, soft dark brown eyes glancing down toward the camera body, and softly parted rose-pink lips. Her smooth shoulder-length warm chestnut-brown hair is side-parted, tucked neatly behind her ear on the left side of the frame while sweeping softly over her shoulder on the right. Standing with a relaxed shift in her hips, her right arm hangs naturally down by her side with fingers loosely curled, while her left hand cradles the white camera steady in front of her shoulder.
+
+She wears a fitted blush-pink matte stretch-modal short-sleeve athletic top featuring a deep U-neckline, a horizontal seam line beneath the bust, and a curved contoured hem hugging her narrow waist. Below, she wears relaxed pale dove-gray fleece-knit wide-leg sweatpants with a gathered elastic waistband, a white drawstring with silver metal tips hanging down the center, and clean vertical front dart seams.
+
+Behind her in the mirror reflection sits a dark modern gym interior with spatial depth — charcoal speckled rubber flooring, black weight machines on the left, a dark storage shelf unit on the right, and a silver barbell loaded with matte pastel-pink bumper weight plates entering the right edge. Across the upper mirror walls run cool-white linear LED light strips above bold abstract gray-and-white geometric patterned panels.
+
+Captured with a wide-latitude natural photographic look and a 35mm-to-50mm prime character at a wide aperture in an M1 candid narrative register, rendering realistic mirror reflection optics, gentle background depth falloff across the gym racks, natural subsurface scattering on her face and arms, fine peach fuzz, genuine matte stretch-jersey and cotton-fleece fabric textures, and subtle 35mm film grain. Real photographic frame captured on a real camera, real human subject, real athletic fabrics and gym environment — no beauty-filter blur, no CGI, no plastic surfaces, no AI smoothness, no waxy skin.
+```
+
+<a id="characters-stickers-31"></a>
+### 65. 4x4 캐릭터 댄스 포즈 시트
+
+작성자 [@Mayz1169](https://x.com/Mayz1169) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=characters-stickers-31#characters-stickers-31)** · [원본 게시물](https://x.com/Mayz1169/status/2104568538694611150)
+
+원본 캐릭터의 외형과 의상을 일관되게 유지한 채 성격에 어울리는 16단계 연속 안무 동작을 4×4 격자 시트로 생성합니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=characters-stickers-31#characters-stickers-31"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/characters-stickers-31.webp" width="480" alt="4x4 캐릭터 댄스 포즈 시트 – GPT Image 2.6"></a>
+
+> 📎 이 예시는 참조 이미지를 직접 올려야 합니다.
+
+**프롬프트:**
+
+```text
+Create a 4×4 dance pose sheet featuring the character in the uploaded reference image, with exactly 16 equally sized panels in one square image.
+
+CHARACTER CONSISTENCY
+Use the uploaded character as the sole reference for character identity and appearance. Preserve the character’s face, hairstyle, colors, body proportions, species, outfit, accessories, and original art style across all 16 panels. Do not redesign the character or add an idol costume. If any body or costume details are not visible in the reference, infer them conservatively and keep them consistent throughout.
+
+ADAPTIVE CHOREOGRAPHY
+Design a cohesive dance sequence tailored to this specific character’s personality, appearance, anatomy, clothing, and range of motion. Choose a suitable dance style automatically: lively for an energetic character, graceful for an elegant character, confident for a bold character, playful for a cute character, or restrained for a serious character. Do not force every character into cute idol poses.
+
+Show 16 distinct key poses from the same dance routine, ordered from left to right and top to bottom. Make the sequence feel connected, with natural transitions and a clear beginning, build-up, climax, and ending.
+
+Use the following movement structure, adapting each action to the character:
+
+1. Opening pose that establishes the character’s personality.
+2. Small rhythmic step with a coordinated arm gesture.
+3. Side step with one arm extended.
+4. Compact expressive gesture near the face or upper body.
+5. Grounded stance with arms crossing or sweeping inward.
+6. Knee lift or an anatomically appropriate weight shift.
+7. Open, expansive pose with arms spread.
+8. Playful or expressive balance pose.
+9. Turning pose showing a three-quarter rear view.
+10. Forward-reaching movement with a diagonal body lean.
+11. Strong upward-reaching accent.
+12. Climactic jump or a grounded full-body extension if jumping is unsuitable.
+13. Lowered stance with a forward gesture.
+14. Elegant or dynamic side-facing transition.
+15. Signature gesture that suits the character.
+16. Confident final pose with a clear finishing silhouette.
+
+COMPOSITION AND PRESENTATION
+Use a clean white background, thin grid lines, and small readable numbers 1–16 in the upper-left corner of each panel. Include exactly one full-body depiction of the same character per panel. Keep the character’s scale, camera distance, lighting, and rendering style consistent. Use a fixed camera while allowing the character to turn naturally.
+
+Keep the entire character, including hair, ears, horns, wings, tail, hands, feet, and accessories, inside each panel with comfortable margins. Allow room for extended limbs and jumps. Add subtle ground shadows. Show natural secondary movement in hair, fabric, and accessories.
+
+Every pose must have a clear silhouette, convincing balance, anatomically plausible joints, and expressive body language. Adapt all movements to nonhuman anatomy when applicable.
+
+AVOID
+Repeated or nearly identical poses, character identity drift, costume changes, inconsistent proportions, extra or missing limbs, malformed hands, cropped body parts, overlapping panels, additional characters, motion trails, background scenery, props not present in the reference, speech bubbles, captions, and watermarks.
+
+Final output: one polished square image containing a clearly organized 4×4 grid of 16 distinct, character-appropriate dance poses.
+```
+
+<a id="characters-stickers-32"></a>
+### 66. 스탠드 조명 소파 시네마 스틸
+
+작성자 [@johnAGI168](https://x.com/johnAGI168) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=characters-stickers-32#characters-stickers-32)** · [원본 게시물](https://x.com/johnAGI168/status/2127247757316362583)
+
+어둑한 저녁 거실의 따뜻한 스탠드 불빛 아래 버건디 캐시미어 니트 원피스를 입고 소파에 기댄 여성을 필름 감성으로 담습니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=characters-stickers-32#characters-stickers-32"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/characters-stickers-32.webp" width="320" alt="스탠드 조명 소파 시네마 스틸 – GPT Image 2.6"></a>
+
+**프롬프트:**
+
+```text
+An intimate medium-full cinema still photograph captured at eye-to-slightly-low angle in a dimly lit evening living room, framing a young East Asian woman seated gracefully on a plush pale cream tufted fabric sofa, her torso anchored slightly right of center while her bare legs angle diagonally toward the lower-left edge, holding a quiet, warm, alluring stillness.
+
+She has delicate, supple, softly hydrated fair skin with warm natural undertones, fine even pores, faint rosy flush across her cheeks, soft natural lip sheen, and a gentle coy closed-lip smile. Her large dark luminous eyes carry bright moist catchlights as she gazes directly into the lens with her head tilted softly to the side. Her warm chestnut-brown hair is gathered into a loose, effortless low side bun with soft parted bangs and wispy curled tendrils framing her face and collarbone, paired with a tiny delicate gold drop earring. Leaning comfortably back into the sofa cushions, her left arm extends casually along the top of the backrest while her right arm bends gracefully, her slender fingers poised lightly near her collarbone. Her bare legs are softly bent and lightly stacked together toward the lower-left corner, one knee resting slightly higher over the other, thighs lightly pressed together.
+
+She wears a deep burgundy fine-spun cashmere-merino blend wrap sweater dress featuring a refined cable-knit texture, soft natural wool halo, deep plunging V-neckline, tailored waist, and long sleeves gently pushed at the wrists. As she leans back with her legs lightly stacked, the fitted short knit hem rides high up her thighs, leaving just a subtle, teasing sliver of dark black silk briefs barely glimpsed in the soft shadow beneath the raised hem.
+
+The surrounding room sits in deep muted slate-charcoal shadow, carrying thin atmospheric indoor air depth. Behind the sofa on a dark wood side table, a warm glowing cream pleated fabric lamp casts soft golden rim light across her hair strands and shoulders, while a smaller square lamp and ceramic mug sit softly out of focus to the left. Warm dappled patches of golden-amber light fall delicately across her lightly stacked thighs, the knit dress, and the tufted sofa fabric.
+
+Captured with a wide-latitude digital cinema look and a fast 50mm-equivalent vintage prime character at a wide aperture in an M1 cinematic narrative register, rendering creamy background bokeh, gentle highlight halation around the lamp shade, subtle subsurface scattering at the ears and skin edges, fine peach fuzz catching the warm rim light, tungsten-balanced color-negative rendition, and fine 35mm film grain across skin and cashmere knit. Real photographic frame captured on a real cinema camera, real human subject, real cashmere fabric and room atmosphere — no CGI, no rendered look, no plastic surfaces, no AI smoothness, no waxy skin, no glossy digital highlights.
+```
+
+<a id="characters-stickers-33"></a>
+### 67. 구성주의 기하학 기린 일러스트
+
+작성자 [@Andy4aicreate](https://x.com/Andy4aicreate) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=characters-stickers-33#characters-stickers-33)** · [원본 게시물](https://x.com/Andy4aicreate/status/2131500516353991014)
+
+전설의 신수 기린을 굵은 먹선 윤곽과 가는 주홍색 궤도선, 넉넉한 여백이 어우러진 모던 기하학 심볼로 재해석합니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=characters-stickers-33#characters-stickers-33"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/characters-stickers-33.webp" width="320" alt="구성주의 기하학 기린 일러스트 – GPT Image 2.6"></a>
+
+**프롬프트:**
+
+```text
+线性几何插画 × 构成主义角色符号 × 极简童趣图形。
+
+主体是麒麟（中国神兽），保留最核心的轮廓与物种特征：龙首、鹿角、鳞身、牛尾与祥云踏足，将其转译为线性几何插画 × 构成主义角色符号 × 极简童趣图形 × 现代视觉识别系统。
+
+将主体高度概括为圆形、弧线、直线、三角形、点、短条与少量纯色色块。用粗而圆润的主轮廓线构成头部、身体、四肢与核心剪影，再用极细的朱红辅助线表现鬃毛、尾巴、祥云与运动轨迹，形成"粗主结构 × 极细轨迹线"的反差。
+
+轮廓保持开放、不完全闭合，允许断线、留白、错位和线条穿插；五官压缩为圆点、短线与简单几何符号，在高度抽象的同时保持一眼可辨。
+
+把麒麟最具特色的结构转译为轨迹式几何系统：鬃毛、尾巴与云气由圆环、螺旋、弧形轨道与连续曲线组成，像行星轨迹、风或运动路径围绕主体展开。
+
+配色：1 个墨黑主轮廓色 + 1 个朱红 + 暖白背景，仅允许极少量金黄点缀。无复杂渐变，无真实光影。
+
+构图：单主体居中或轻微偏心，沿对角线略微倾斜，主体约占画面 55%，周围保留大量纯净留白；少量星形、圆点、短线、坐标线作为视觉注释，不出现文字。
+
+整体呈现：粗圆主轮廓 × 极细朱红轨迹线 × 几何神兽符号 × 开放轮廓 × 轨道式动态结构 × 大面积留白，轻盈、聪明、现代、童趣、理性。
+
+9:16 竖版，单张独立图像。不加任何签名、署名、水印或品牌标志。
+
+—
+
+Inspired by VoxCat
+```
+
+<a id="characters-stickers-34"></a>
+### 68. 빈티지 레코드숍 CCD 스냅
+
+작성자 [@ChanJunor23588](https://x.com/ChanJunor23588) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=characters-stickers-34#characters-stickers-34)** · [원본 게시물](https://x.com/ChanJunor23588/status/2120308619199799423)
+
+오래된 바이닐 레코드 가게에서 루즈한 회색 니트를 입고 음반을 고르는 20대 여성을 2000년대 CCD 플래시 감성으로 포착합니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=characters-stickers-34#characters-stickers-34"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/characters-stickers-34.webp" width="320" alt="빈티지 레코드숍 CCD 스냅 – GPT Image 2.6"></a>
+
+**프롬프트:**
+
+```text
+Vintage record store · In front of the vinyl cabinet (CCD camera retro direct flash style)  Subject Setup: 23-year-old East Asian woman, cool and elegant facial features, slightly wavy shoulder-length short hair, with a lazy yet focused expression; balanced and athletic body proportions, full and rounded breasts, visually around D to E cup, with a clear and natural bust-to-waist drop, featuring the soft, realistic sag of natural fat tissue; wearing an oversized light smoky gray mesh crewneck knit sweater, with the neckline slipped off one shoulder and neck, the cut extremely loose and casual. Scene Action: Inside a vintage vinyl record store, the character is bending over and leaning forward to select records from a low vinyl record bin, body in a forward-leaning posture, with the loose neckline naturally draping downward significantly, using the droop of the collar and light-shadow depth to subtly and three-dimensionally reveal the full contours of the breasts, fingertips just sliding over a record sleeve. Visual Style: 2000s retro CCD digital camera direct flash style, high contrast, saturated colors, with a slight vintage feel and film grain. Composition Shot: 9:16 vertical frame, slightly low-angle upward half-body shot, character occupying the core of the frame, background is neatly arranged colorful record shelves. Lighting and Color: On-camera direct flash hard light hitting the subject, creating a subtle edge hard shadow behind the character; background colors rich and saturated, the smoky gray clothing forming a texture contrast with the red-and-black miscellaneous record colors in the background. Material Details: Clear knit fiber light spots under the flash, reflective vinyl texture on the black record, realistic and delicate glossy clavicle and chest skin texture, distinct layered strands of hair. Negative Constraints: Prohibit prosthetic-like contours, prohibit excessive exposure of inappropriate elements, prohibit facial distortion or expression inaccuracies, prohibit incorrect finger counts, prohibit low-clarity noise erasing details.
 ```
 
 [← README로 돌아가기](../README_ko.md)
