@@ -17,7 +17,7 @@
    "product-food",
    "scenes-places"
   ],
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-19",
   "cover": "/imgs/prompts/gpt-image-2-6-prompts.jpg"
  },
  "featured": [
@@ -27865,6 +27865,1854 @@
       "레코드숍",
       "CCD 플래시",
       "레트로 스냅"
+     ]
+    }
+   }
+  },
+  {
+   "id": "posters-typography-88",
+   "category": "posters-typography",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "posters-typography-88.webp"
+    ],
+    "poster": "posters-typography-88-sm.webp",
+    "width": 900,
+    "height": 1600
+   },
+   "ratio": "9:16",
+   "author": {
+    "name": "DeepBlueX0",
+    "url": "https://x.com/DeepBlueX0"
+   },
+   "sourceUrl": "https://x.com/DeepBlueX0/status/2129185520194662419",
+   "needsReference": false,
+   "preview": "成年東亞女性 × 多樣化寬鬆超短款睡衣 × 極簡剪裁 × 廓形反差 × iPhone 抓拍 × Minimalist Editorial Typography。 每張獨立隨機設計不同款式的睡衣，上裝採用極短衣長，下擺接近胸下線，完整包覆胸部，大幅展現腰腹線條。衣身保持寬鬆、柔軟、自然垂墜，兼顧睡眠舒適性與身材展示。領型、袖型、廓形、材質、配色及上下裝搭配自由變化，保留真實布料張力與動態褶皺。同組服裝結構各異。 二十多歲成年東亞女性，白皙膚色，身材高挑修長，胸臀曲線明顯，腰身纖細。人物特徵、服裝、配色、髮型、場景與機位自由抽卡。 居家日常隨機抽卡",
+   "complete": false,
+   "prompt": "成年東亞女性 × 多樣化寬鬆超短款睡衣 × 極簡剪裁 × 廓形反差 × iPhone 抓拍 × Minimalist Editorial Typography。\n\n每張獨立隨機設計不同款式的睡衣，上裝採用極短衣長，下擺接近胸下線，完整包覆胸部，大幅展現腰腹線條。衣身保持寬鬆、柔軟、自然垂墜，兼顧睡眠舒適性與身材展示。領型、袖型、廓形、材質、配色及上下裝搭配自由變化，保留真實布料張力與動態褶皺。同組服裝結構各異。\n\n二十多歲成年東亞女性，白皙膚色，身材高挑修長，胸臀曲線明顯，腰身纖細。人物特徵、服裝、配色、髮型、場景與機位自由抽卡。\n\n居家日常隨機抽卡，朋友或伴侶視角，iPhone 自然抓拍，隨性動作與構圖，真實肌膚、生活細節、普通光線、手機直出質感。\n\nMinimalist Editorial Typography，中英雙語睡衣款式名稱，一句中文設計賣點文案，字體、字級、配色、位置自由排版。\n\n9:16，逐張生成獨立單圖。\n\n左下深藍小圓點，後接白色極細體 DeepBlue。\n\nn=6",
+   "text": {
+    "en": {
+     "title": "Cropped Loungewear Candid Editorial Poster",
+     "summary": "A candid 9:16 iPhone-style home portrait of an East Asian woman in minimalist cropped loungewear paired with bilingual editorial typography.",
+     "tags": [
+      "Editorial",
+      "Loungewear",
+      "Candid",
+      "Typography"
+     ]
+    },
+    "zh": {
+     "title": "极简超短睡衣抓拍排版海报",
+     "summary": "以自然手机抓拍质感呈现东亚女性居家极简短款睡衣造型，并搭配中英双语杂志风文案排版。",
+     "tags": [
+      "居家穿搭",
+      "手机抓拍",
+      "极简排版",
+      "人像海报"
+     ]
+    },
+    "zh-TW": {
+     "title": "極簡短版睡衣抓拍排版海報",
+     "summary": "以自然手機抓拍質感呈現東亞女性居家極簡短版睡衣造型，並搭配中英雙語雜誌風文案排版。",
+     "tags": [
+      "居家穿搭",
+      "手機抓拍",
+      "極簡排版",
+      "人像海報"
+     ]
+    },
+    "ko": {
+     "title": "크롭 파자마 스냅 포스터",
+     "summary": "일상적인 아이폰 스냅 감성으로 미니멀 크롭 파자마 룩과 이중 언어 에디토리얼 타이포그래피를 결합한 세로 포스터입니다.",
+     "tags": [
+      "홈웨어",
+      "스냅사진",
+      "타이포그래피",
+      "에디토리얼"
+     ]
+    }
+   }
+  },
+  {
+   "id": "characters-stickers-35",
+   "category": "characters-stickers",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "characters-stickers-35.webp"
+    ],
+    "poster": "characters-stickers-35-sm.webp",
+    "width": 900,
+    "height": 1600
+   },
+   "ratio": "9:16",
+   "author": {
+    "name": "DeepBlueX0",
+    "url": "https://x.com/DeepBlueX0"
+   },
+   "sourceUrl": "https://x.com/DeepBlueX0/status/2132464622372581551",
+   "needsReference": false,
+   "preview": "真人化動漫遊戲女角色 × 走錯經典名場面 × 跨作品情境重演 × Live Action Film Still 真人電影截幀。 每張獨立抽取一位不同的成年動漫遊戲女角色，依據原作進行真人選角與造型還原，保留其經典容貌、髮型、主體服裝、身形比例及人物氣質，呈現真實的五官、皮膚與服裝材質。 將她置於另一部知名動漫、遊戲或電影的代表性名場面之中，提取該場面的標誌性構圖、空間關係、關鍵道具及動作特徵，重新演繹具有辨識度的經典瞬間。 根據主角自身的性格與能力，自然改寫她在這個場面中的行為、表情及反應，形成意料之外又符合人物特點的趣味情節。 每張只出現一位主角",
+   "complete": false,
+   "prompt": "真人化動漫遊戲女角色 × 走錯經典名場面 × 跨作品情境重演 × Live Action Film Still 真人電影截幀。\n\n每張獨立抽取一位不同的成年動漫遊戲女角色，依據原作進行真人選角與造型還原，保留其經典容貌、髮型、主體服裝、身形比例及人物氣質，呈現真實的五官、皮膚與服裝材質。\n\n將她置於另一部知名動漫、遊戲或電影的代表性名場面之中，提取該場面的標誌性構圖、空間關係、關鍵道具及動作特徵，重新演繹具有辨識度的經典瞬間。\n\n根據主角自身的性格與能力，自然改寫她在這個場面中的行為、表情及反應，形成意料之外又符合人物特點的趣味情節。\n\n每張只出現一位主角，以真人電影實拍的方式呈現人物與場景，根據名場面的特點自由選擇攝影機位、鏡頭、光線及電影色調，保留必要的場景線索，突出角色與名場面之間的反差。\n\n六張角色與名場面組合不重複，構圖、景別及敘事獨立變化。\n\n9:16 直式，六張獨立單圖，分別生成，不拼圖、不分屏。左下深藍小圓點，後接白色極細體 DeepBlue。\n\nn=9",
+   "text": {
+    "en": {
+     "title": "Live-Action Character Crossover Film Still",
+     "summary": "A cinematic live-action film still placing a realistic anime or game heroine into an iconic scene from another classic work.",
+     "tags": [
+      "Live Action",
+      "Crossover",
+      "Film Still",
+      "Character"
+     ]
+    },
+    "zh": {
+     "title": "真人化角色跨界名场面剧照",
+     "summary": "将写实真人化的动漫或游戏女角色置入另一部经典名场面，呈现极具反差感的电影实拍截帧。",
+     "tags": [
+      "真人化",
+      "电影剧照",
+      "跨界名场面",
+      "角色创作"
+     ]
+    },
+    "zh-TW": {
+     "title": "真人化角色跨界名場面劇照",
+     "summary": "將寫實真人化的動漫或遊戲女角色置入另一部經典名場面，呈現極具反差感的電影實拍截幀。",
+     "tags": [
+      "真人化",
+      "電影劇照",
+      "跨界名場面",
+      "角色創作"
+     ]
+    },
+    "ko": {
+     "title": "실사 캐릭터 크로스오버 스틸",
+     "summary": "실사화된 애니메이션·게임 여성 캐릭터를 다른 명작의 상징적인 장면에 배치한 영화 스틸 컷입니다.",
+     "tags": [
+      "실사화",
+      "크로스오버",
+      "영화스틸",
+      "캐릭터"
+     ]
+    }
+   }
+  },
+  {
+   "id": "infographics-ui-78",
+   "category": "infographics-ui",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "infographics-ui-78.webp"
+    ],
+    "poster": "infographics-ui-78-sm.webp",
+    "width": 1086,
+    "height": 1448
+   },
+   "ratio": "3:4",
+   "author": {
+    "name": "Ziha_ai",
+    "url": "https://x.com/Ziha_ai"
+   },
+   "sourceUrl": "https://x.com/Ziha_ai/status/2131959480133038500",
+   "needsReference": false,
+   "preview": "Transform my uploaded photo into a vertical 3:4 split poster with two equal halves. TOP HALF: My original photo, unchanged. Keep faces, colors and details exactly as they are. BOTTOM HALF: Redraw the same scene as a minimal, flat cartoon poster. - Keep the same composition",
+   "complete": false,
+   "prompt": "Transform my uploaded photo into a vertical 3:4 split poster with two equal halves. TOP HALF: My original photo, unchanged. Keep faces, colors and details exactly as they are.\n\nBOTTOM HALF: Redraw the same scene as a minimal, flat cartoon poster. - Keep the same composition, poses, outfits, accessories and people's likeness. - Style: clean hand-drawn dark outlines, solid flat colors, no gradients, no realistic\n\nshading or texture.\n\nsoft blush. No skin texture, wrinkles or extra lines.\n\nTEXT (playful handwritten lettering):\n\n- Small 2-3 line quote in a bottom corner\n\n- Faces: very clean and smooth, with simple eyes, brows, nose and mouth, and a\n\n- Sky: a plain, empty cream color. No clouds or small details. Show only a simple sun if it suits the scene.\n\n- Background: keep only the big, important elements (mountains, buildings, sea, large rocks or trees), drawn as simple solid shapes. - Land and water: mostly empty flat color. Remove small stones, grass, clutter, patterns and distant objects. - Leave plenty of open space so the people stand out.\n\n- Large 2-4 word title at top left, inspired by the photo's mood, in 1-3 bold colors - Short tagline below the title\n\n- \"[LOCATION], [YEAR]\" in small caps near the bottom center - \"No. 01\" in a free corner with a small underline Keep text correctly spelled and never covering faces. No extra doodles, watermarks, arrows, slider dots or app interface.",
+   "text": {
+    "en": {
+     "title": "Split Photo and Flat Cartoon Poster",
+     "summary": "A 3:4 split poster pairing an unaltered reference photo on top with a minimal flat-color hand-drawn cartoon redraw and playful lettering below.",
+     "tags": [
+      "Split Poster",
+      "Flat Cartoon",
+      "Photo Edit",
+      "Typography"
+     ]
+    },
+    "zh": {
+     "title": "照片与扁平手绘分屏海报",
+     "summary": "上半部分保留原图照片，下半部分重绘为极简扁平色块卡通插画并配上手写标题与日期标注。",
+     "tags": [
+      "上下分屏",
+      "扁平插画",
+      "照片转绘",
+      "手写排版"
+     ]
+    },
+    "zh-TW": {
+     "title": "照片與扁平手繪分屏海報",
+     "summary": "上半部分保留原始照片，下半部分重繪為極簡扁平色塊卡通插畫並配上手寫標題與日期標註。",
+     "tags": [
+      "上下分屏",
+      "扁平插畫",
+      "照片轉繪",
+      "手寫排版"
+     ]
+    },
+    "ko": {
+     "title": "사진·플랫 카툰 분할 포스터",
+     "summary": "상단에는 원본 사진을 유지하고 하단에는 깔끔한 플랫 카툰 일러스트와 손글씨 타이틀을 배치한 분할 포스터입니다.",
+     "tags": [
+      "분할포스터",
+      "플랫카툰",
+      "사진변환",
+      "손글씨"
+     ]
+    }
+   }
+  },
+  {
+   "id": "characters-stickers-36",
+   "category": "characters-stickers",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "characters-stickers-36.webp"
+    ],
+    "poster": "characters-stickers-36-sm.webp",
+    "width": 900,
+    "height": 1600
+   },
+   "ratio": "9:16",
+   "author": {
+    "name": "DeepBlueX0",
+    "url": "https://x.com/DeepBlueX0"
+   },
+   "sourceUrl": "https://x.com/DeepBlueX0/status/2132494760409751655",
+   "needsReference": false,
+   "preview": "真人化動漫遊戲女角色 × ICM 有意識的相機移動 × Impressionist Color 印象派色彩 × 慢速同步直閃 × Fine Art Photography 藝術攝影。 每張獨立抽取一位不同的成年動漫遊戲女角色，保留原作具有辨識度的五官、髮型、服飾、身形比例及人物氣質。 將角色置於具有浪漫主義繪畫美感的自然景觀中，捕捉她沉浸於美好時光的自然瞬間。 曝光期間，依據景物的色彩分布與人物動作移動相機，使花草、水面、天空與自然光形成如印象派筆觸般交融的光學色塊。 曝光結束前以短促柔和的直閃凝固人物，使清晰真實的面容自然融入流動的色彩之中。",
+   "complete": false,
+   "prompt": "真人化動漫遊戲女角色 × ICM 有意識的相機移動 × Impressionist Color 印象派色彩 × 慢速同步直閃 × Fine Art Photography 藝術攝影。\n\n每張獨立抽取一位不同的成年動漫遊戲女角色，保留原作具有辨識度的五官、髮型、服飾、身形比例及人物氣質。\n\n將角色置於具有浪漫主義繪畫美感的自然景觀中，捕捉她沉浸於美好時光的自然瞬間。\n\n曝光期間，依據景物的色彩分布與人物動作移動相機，使花草、水面、天空與自然光形成如印象派筆觸般交融的光學色塊。\n\n曝光結束前以短促柔和的直閃凝固人物，使清晰真實的面容自然融入流動的色彩之中。\n\n細膩的色調過渡，詩意的自然光，具有繪畫美感的攝影構圖，優雅的色彩關係與柔美的空間層次。\n\n自由設計場景、人物情緒、姿態、景別及運鏡方向，呈現浪漫、夢幻、溫柔且具有藝術感染力的真人攝影作品。\n\n9:16 直式，逐張獨立單圖。\n\n左下深藍小圓點，後接白色極細體 DeepBlue。\n\nn=9",
+   "text": {
+    "en": {
+     "title": "ICM Impressionist Slow-Sync Character Portrait",
+     "summary": "A dreamy fine-art portrait blending intentional camera movement, impressionist color sweeps, and slow-sync flash to freeze a live-action character.",
+     "tags": [
+      "ICM Photography",
+      "Impressionist",
+      "Fine Art",
+      "Portrait"
+     ]
+    },
+    "zh": {
+     "title": "印象派动态模糊慢门人像摄影",
+     "summary": "结合有意识相机移动形成的印象派色彩流光与慢速同步闪光，在流动光影中定格清晰真人化角色。",
+     "tags": [
+      "艺术摄影",
+      "慢门闪光",
+      "印象派色彩",
+      "真人化"
+     ]
+    },
+    "zh-TW": {
+     "title": "印象派動態模糊慢門人像攝影",
+     "summary": "結合有意識相機移動形成的印象派色彩流光與慢速同步閃光，在流動光影中定格清晰真人化角色。",
+     "tags": [
+      "藝術攝影",
+      "慢門閃光",
+      "印象派色彩",
+      "真人化"
+     ]
+    },
+    "ko": {
+     "title": "인상파 ICM 슬로우싱크 화보",
+     "summary": "의도적 카메라 흔들림으로 만든 인상파 색채 흐름 속에 슬로우싱크 플래시로 실사 캐릭터를 선명하게 담아낸 예술 사진입니다.",
+     "tags": [
+      "ICM촬영",
+      "인상파색감",
+      "파인아트",
+      "인물사진"
+     ]
+    }
+   }
+  },
+  {
+   "id": "image-editing-28",
+   "category": "image-editing",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "image-editing-28.webp"
+    ],
+    "poster": "image-editing-28-sm.webp",
+    "width": 608,
+    "height": 1088
+   },
+   "ratio": "9:16",
+   "author": {
+    "name": "iamdomprompt",
+    "url": "https://x.com/iamdomprompt"
+   },
+   "sourceUrl": "https://x.com/iamdomprompt/status/2132147876285260040",
+   "needsReference": false,
+   "preview": "Theme: Exotic tropical editorial capturing a dramatic moment in a serene landscape. High fashion travel photography blending traditional elements with modern aesthetic sophistication and environmental storytelling. Composition · Camera: Vertical nine by sixteen portrait framing",
+   "complete": false,
+   "prompt": "Theme:\nExotic tropical editorial capturing a dramatic moment in a serene landscape. High fashion travel photography blending traditional elements with modern aesthetic sophistication and environmental storytelling.\n\nComposition · Camera:\nVertical nine by sixteen portrait framing utilizes a full body shot to maximize mobile screen real estate. The eye level perspective uses a medium format lens to maintain sharp focus while creating soft bokeh on foreground grass.\n\nBackground · Light:\nThe setting features a muddy rice paddy against dense palm groves. Late afternoon golden hour sun strikes from a low side angle, contrasting sharply against dark slate storm clouds overhead.\n\nTexture · Style:\nHigh resolution photography emphasizes the tactile weave of straw and intricate crochet patterns. Specular highlights glisten across damp surfaces, providing a rich reflection against matte environmental textures.\n\nSubject:\nA young adult woman of tanned heritage stands amidst the field, her presence defined by an athletic and toned physique. She maintains a composed stance that balances raw nature with editorial grace.\n\nPerson · Expression:\nThe facial structure features a sharp jawline shaded by headwear, with a serene downcast gaze. Realistic skin details include visible micro pores and a sun-kissed glow enhanced by natural subsurface scattering on the torso.\n\nClothing · Pose:\nShe wears a minimalist black swim set paired with a cream crochet maxi skirt. A traditional conical straw hat is held by the brim as she shifts her weight, placing one hand on her hip while standing in the mud.",
+   "text": {
+    "en": {
+     "title": "Tropical Rice Paddy Fashion Editorial",
+     "summary": "A golden-hour travel fashion portrait of a woman in a cream crochet maxi skirt and conical straw hat standing in a tropical rice paddy.",
+     "tags": [
+      "Travel Fashion",
+      "Golden Hour",
+      "Editorial",
+      "Portrait"
+     ]
+    },
+    "zh": {
+     "title": "热带稻田钩针长裙时尚大片",
+     "summary": "在夕阳与乌云交织的热带稻田中，呈现身穿钩针长裙与斗笠的女性高定旅行时尚人像。",
+     "tags": [
+      "时尚大片",
+      "热带风情",
+      "黄金时刻",
+      "旅行人像"
+     ]
+    },
+    "zh-TW": {
+     "title": "熱帶稻田鉤針長裙時尚大片",
+     "summary": "在夕陽與烏雲交織的熱帶稻田中，呈現身穿鉤針長裙與斗笠的女性高訂旅行時尚人像。",
+     "tags": [
+      "時尚大片",
+      "熱帶風情",
+      "黃金時刻",
+      "旅行人像"
+     ]
+    },
+    "ko": {
+     "title": "열대 논밭 크로셰 패션 화보",
+     "summary": "노을빛과 먹구름이 대비되는 열대 논밭에서 삿갓과 크로셰 롱스커트를 입은 여성의 하이패션 여행 화보입니다.",
+     "tags": [
+      "패션화보",
+      "열대풍경",
+      "골든아워",
+      "트래블룩"
+     ]
+    }
+   }
+  },
+  {
+   "id": "characters-stickers-37",
+   "category": "characters-stickers",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "characters-stickers-37.webp"
+    ],
+    "poster": "characters-stickers-37-sm.webp",
+    "width": 675,
+    "height": 1199
+   },
+   "ratio": "9:16",
+   "author": {
+    "name": "DeepBlueX0",
+    "url": "https://x.com/DeepBlueX0"
+   },
+   "sourceUrl": "https://x.com/DeepBlueX0/status/2126689067295473930",
+   "needsReference": false,
+   "preview": "動漫或遊戲女性角色 × 藍霧透光 × 粉彩筆殘屑 × 閉合瞬間 每張獨立隨機抽取一位不同的熱門成年動漫或遊戲女性角色，保留其標誌性髮型、神情、服裝輪廓、配件與代表色。 深灰背景中，一道即將閉合的不規則細門縫，薄薄藍霧讓穿過縫隙的光束清晰可見，細青粉彩筆殘屑在光束中央逐漸成焦，亮線隨門縫收窄。 角色靠近光束，透過局部受光的髮絲、眉眼、服裝或標誌性配件顯露身份，其餘輪廓自然退入啞灰。根據角色自身的氣質、能力與故事，自由設計人物與光束、門縫及閉合瞬間的關係。 以纖細霧白字體排版角色名稱及其對應作品名稱，文字位置、大小、方向與排列方式隨畫面構成自然調整",
+   "complete": false,
+   "prompt": "動漫或遊戲女性角色 × 藍霧透光 × 粉彩筆殘屑 × 閉合瞬間\n\n每張獨立隨機抽取一位不同的熱門成年動漫或遊戲女性角色，保留其標誌性髮型、神情、服裝輪廓、配件與代表色。\n\n深灰背景中，一道即將閉合的不規則細門縫，薄薄藍霧讓穿過縫隙的光束清晰可見，細青粉彩筆殘屑在光束中央逐漸成焦，亮線隨門縫收窄。\n\n角色靠近光束，透過局部受光的髮絲、眉眼、服裝或標誌性配件顯露身份，其餘輪廓自然退入啞灰。根據角色自身的氣質、能力與故事，自由設計人物與光束、門縫及閉合瞬間的關係。\n\n以纖細霧白字體排版角色名稱及其對應作品名稱，文字位置、大小、方向與排列方式隨畫面構成自然調整，與光線、人物輪廓及負空間形成精緻的視覺平衡。\n\n保持統一的藝術語言，自由變化人物姿態、觀看角度、門縫形態、光束方向、粉彩殘屑分布及整體構圖。細膩粉彩質感，大面積留白，安靜、克制，具有神秘感與收藏級藝術海報的美感。\n\n左下深藍色實心圓點，後接極細字體「DeepBlue」。\n\n9:16 直式畫幅，每張分別生成。\n\nn=9",
+   "text": {
+    "en": {
+     "title": "Blue Mist Doorway Pastel Character Poster",
+     "summary": "A minimalist fine-art poster showing a character emerging through a narrowing doorway light beam filled with blue mist and pastel dust.",
+     "tags": [
+      "Pastel Art",
+      "Minimalist",
+      "Character Poster",
+      "Lighting"
+     ]
+    },
+    "zh": {
+     "title": "蓝雾门缝粉彩光束角色海报",
+     "summary": "深灰留白中一道即将闭合的门缝透出蓝雾光束与粉彩碎屑，局部勾勒出神秘静谧的女性角色轮廓。",
+     "tags": [
+      "粉彩质感",
+      "极简留白",
+      "光影构图",
+      "艺术海报"
+     ]
+    },
+    "zh-TW": {
+     "title": "藍霧門縫粉彩光束角色海報",
+     "summary": "深灰留白中一道即將閉合的門縫透出藍霧光束與粉彩碎屑，局部勾勒出神秘靜謐的女性角色輪廓。",
+     "tags": [
+      "粉彩質感",
+      "極簡留白",
+      "光影構圖",
+      "藝術海報"
+     ]
+    },
+    "ko": {
+     "title": "푸른 안개 문틈 파스텔 포스터",
+     "summary": "닫혀 가는 문틈 사이 푸른 안개 빛줄기와 파스텔 가루 속에서 캐릭터의 윤곽이 은은하게 드러나는 미니멀 아트 포스터입니다.",
+     "tags": [
+      "파스텔화",
+      "미니멀",
+      "빛연출",
+      "아트포스터"
+     ]
+    }
+   }
+  },
+  {
+   "id": "characters-stickers-38",
+   "category": "characters-stickers",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "characters-stickers-38.webp"
+    ],
+    "poster": "characters-stickers-38-sm.webp",
+    "width": 1024,
+    "height": 1536
+   },
+   "ratio": "2:3",
+   "author": {
+    "name": "DeepBlueX0",
+    "url": "https://x.com/DeepBlueX0"
+   },
+   "sourceUrl": "https://x.com/DeepBlueX0/status/2130597193119887803",
+   "needsReference": false,
+   "preview": "87版《紅樓夢》古典影視美學 × 東方詩意電影攝影 × 性格化書法構圖 × 無意識女性魅力。 以八十回脂評本《石頭記》為情節依據，借鑑87版電視劇的人物五官、妝髮、服飾、園林建築、室內陳設、色彩及表演美學，以成年女性重新演繹八位角色。 依序獨立呈現以下八個原著場景： 賢襲人｜第二十一回｜嬌嗔箴寶玉。晨起閨房，溫柔規勸寶玉，賢惠中流露嬌嗔與細膩心思。 識寶釵｜第五十六回｜小惠全大體。議事之間兼顧眾人利益，端莊從容，洞察人情，展現成熟的處世智慧。 慧紫鵑｜第五十七回｜情詞試寶玉。瀟湘館一帶，以黛玉將返回蘇州之言試探寶玉，神情靈動，兼具聰慧、俏皮與關切。",
+   "complete": false,
+   "prompt": "87版《紅樓夢》古典影視美學 × 東方詩意電影攝影 × 性格化書法構圖 × 無意識女性魅力。\n\n以八十回脂評本《石頭記》為情節依據，借鑑87版電視劇的人物五官、妝髮、服飾、園林建築、室內陳設、色彩及表演美學，以成年女性重新演繹八位角色。\n\n依序獨立呈現以下八個原著場景：\n\n賢襲人｜第二十一回｜嬌嗔箴寶玉。晨起閨房，溫柔規勸寶玉，賢惠中流露嬌嗔與細膩心思。\n\n識寶釵｜第五十六回｜小惠全大體。議事之間兼顧眾人利益，端莊從容，洞察人情，展現成熟的處世智慧。\n\n慧紫鵑｜第五十七回｜情詞試寶玉。瀟湘館一帶，以黛玉將返回蘇州之言試探寶玉，神情靈動，兼具聰慧、俏皮與關切。\n\n勇晴雯｜第五十二回｜病補雀金裘。冬夜怡紅院，強撐病體，燈下修補孔雀毛捻線織成的雀金裘，病弱中透出倔強、傲氣與堅韌。\n\n俏平兒｜第五十二回｜情掩蝦鬚鐲。冬日怡紅院，私下向麝月交代失鐲之事，秀逸靈巧，兼具仁厚、機敏與處世分寸。\n\n敏探春｜第五十六回｜興利除宿弊。主持家務改革，與眾人商議大觀園管理事宜，英氣果敢、思維敏捷，展現從容自信的決策者氣質。\n\n憨湘雲｜第六十二回｜醉眠芍藥裀。醉臥花叢間的石磴，以鮫帕包裹芍藥花瓣作枕，落花滿身，扇子遺落，蜂蝶環繞，呈現天真豪爽、毫無拘束的自然情態。\n\n痴顰｜第五十七回｜慈姨媽愛語慰痴顰。與薛姨媽、寶釵交談，流露對親情與情感歸宿的渴望，清雅靈秀，兼具敏感、深情與嬌俏。\n\n依各自性格與原著情境，自由捕捉成年女性自然流露的獨特魅力，透過五官神態、靈動眼神、微表情、白皙肌膚、優美體態、古典衣裝及人物互動形成性格反差。保留真實肌膚紋理、自然碎髮、衣料垂墜與動態褶皺，服飾符合人物身份、季節與當下情境，避免刻意擺拍及媚態。\n\n以東方古典繪畫的疏密、虛實、留白與空間層次組織電影構圖，自由設計機位、景別、光影、色彩及敘事瞬間，呈現真實材質、細膩微表情與柔和的年代影像質感。\n\n將對應人物稱謂以性格化行楷大字融入畫面構圖，適度突出首字，依人物性格自由變化筆勢、字形、墨色、大小及疏密。賢則溫潤，識則端凝，慧則靈動，勇則峻拔，俏則秀逸，敏則利落，憨則灑脫，痴則婉轉。\n\n主文字整體尺度約占畫面長邊的三分之一至二分之一，以細仿宋小字呈現對應回數、情節名稱及符合原著的情境時間。依人物姿態、視線、光影與空間留白自由設計文字位置、排列方向及字級關係，使書法真正參與構圖，兼具古典文學氣韻、影視敘事及藝術海報的視覺張力。\n\n2:3直式，八位人物依序逐張獨立生成，每張僅呈現對應人物主題及文字，禁止拼圖、分屏及人物稱謂混用。左下深藍小圓點，後接白色極細體 DeepBlue。\n\n依序逐張獨立調用圖像生成工具，每次僅生成一張單圖（n=1），禁止拼圖及分屏，直至完成指定總張數。\n\nn=8",
+   "text": {
+    "en": {
+     "title": "Classical Red Chamber Calligraphy Film Poster",
+     "summary": "A poetic Chinese period cinema portrait inspired by 1987 Dream of the Red Chamber, integrating expressive calligraphy into classical composition.",
+     "tags": [
+      "Classical Chinese",
+      "Calligraphy",
+      "Period Drama",
+      "Film Poster"
+     ]
+    },
+    "zh": {
+     "title": "古典红楼梦诗意书法电影海报",
+     "summary": "融合87版红楼梦古典影视美学与性格化行楷书法构图，细腻刻画原著经典女性人物的诗意瞬间。",
+     "tags": [
+      "古典美学",
+      "书法海报",
+      "东方电影",
+      "红楼梦"
+     ]
+    },
+    "zh-TW": {
+     "title": "古典紅樓夢詩意書法電影海報",
+     "summary": "融合87版紅樓夢古典影視美學與性格化行楷書法構圖，細膩刻畫原著經典女性人物的詩意瞬間。",
+     "tags": [
+      "古典美學",
+      "書法海報",
+      "東方電影",
+      "紅樓夢"
+     ]
+    },
+    "ko": {
+     "title": "고전 홍루몽 서예 시네마 포스터",
+     "summary": "87년판 홍루몽의 고전 미학과 인물별 개성 있는 서예 타이포그래피를 결합한 동양 시네마 인물 포스터입니다.",
+     "tags": [
+      "고전미학",
+      "서예포스터",
+      "동양영화",
+      "인물화보"
+     ]
+    }
+   }
+  },
+  {
+   "id": "characters-stickers-39",
+   "category": "characters-stickers",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "characters-stickers-39.webp"
+    ],
+    "poster": "characters-stickers-39-sm.webp",
+    "width": 900,
+    "height": 1600
+   },
+   "ratio": "9:16",
+   "author": {
+    "name": "DeepBlueX0",
+    "url": "https://x.com/DeepBlueX0"
+   },
+   "sourceUrl": "https://x.com/DeepBlueX0/status/2129721800850374918",
+   "needsReference": false,
+   "preview": "真人化動漫遊戲女角色 × Thousand-Armed Iconography 千手法相 × Sculptural Choreography 雕塑式編舞 × Astral Manifestation 靈體顯化 × 超現實寫實攝影。 每張獨立隨機抽取一位不同作品的成年動漫遊戲女性角色，真人化呈現，保留原作標誌性外貌、衣裝與人物氣質。 從角色的性格、能力與專屬意象出發，將其精神與力量具象化為身後一尊巨大化的半透明立體法相，呈現全息般的通透質感、空間縱深、內部光流及與周圍環境相互作用的光影。 借鑑千手觀音的多臂構成美學",
+   "complete": false,
+   "prompt": "真人化動漫遊戲女角色 × Thousand-Armed Iconography 千手法相 × Sculptural Choreography 雕塑式編舞 × Astral Manifestation 靈體顯化 × 超現實寫實攝影。\n\n每張獨立隨機抽取一位不同作品的成年動漫遊戲女性角色，真人化呈現，保留原作標誌性外貌、衣裝與人物氣質。\n\n從角色的性格、能力與專屬意象出發，將其精神與力量具象化為身後一尊巨大化的半透明立體法相，呈現全息般的通透質感、空間縱深、內部光流及與周圍環境相互作用的光影。\n\n借鑑千手觀音的多臂構成美學，透過完整手臂的舒展、彎曲、層疊及疏密變化，形成富有韻律的輪廓、優美的負空間與雕塑般的整體構成。依畫面美感自由分配本體與法相的多臂結構。\n\n自由設計本體與法相之間的姿態呼應、手勢編舞、形態關係及能量表現，形成強烈的尺度反差、虛實對比與視覺敘事。\n\n真實肌膚與服裝材質，優雅的人體線條，細膩立體光影，兼具神性、藝術美感與宏大視覺張力。\n\n角色、法相形態、多臂構成、人物姿態、顯化材質、配色、場景與攝影構圖自由抽卡，整組核心創意各異。\n\n9:16，逐張生成獨立單圖。\n\n左下深藍小圓點，後接白色極細體 DeepBlue。\n\nn=3",
+   "text": {
+    "en": {
+     "title": "Thousand-Armed Astral Manifestation Portrait",
+     "summary": "A surreal live-action portrait featuring a character framed by a towering translucent thousand-armed astral sculpture glowing behind her.",
+     "tags": [
+      "Surreal",
+      "Astral Art",
+      "Sculptural",
+      "Live Action"
+     ]
+    },
+    "zh": {
+     "title": "千手法相灵体显化超现实人像",
+     "summary": "真人化女性角色身后浮现通透巨大的千手立体灵体法相，以雕塑感多臂韵律营造宏大超现实张力。",
+     "tags": [
+      "超现实摄影",
+      "千手法相",
+      "灵体光效",
+      "真人化"
+     ]
+    },
+    "zh-TW": {
+     "title": "千手法相靈體顯化超現實人像",
+     "summary": "真人化女性角色身後浮現通透巨大的千手立體靈體法相，以雕塑感多臂韻律營造宏大超現實張力。",
+     "tags": [
+      "超現實攝影",
+      "千手法相",
+      "靈體光效",
+      "真人化"
+     ]
+    },
+    "ko": {
+     "title": "천수 법상 아스트랄 인물 화보",
+     "summary": "실사화된 여성 캐릭터 등 뒤로 반투명한 거대 천수 법상이 빛나며 조각 같은 구도를 이루는 초현실 사진입니다.",
+     "tags": [
+      "초현실주의",
+      "아스트랄",
+      "조각구도",
+      "실사화"
+     ]
+    }
+   }
+  },
+  {
+   "id": "characters-stickers-40",
+   "category": "characters-stickers",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "characters-stickers-40.webp"
+    ],
+    "poster": "characters-stickers-40-sm.webp",
+    "width": 1254,
+    "height": 1254
+   },
+   "ratio": "1:1",
+   "author": {
+    "name": "DeepBlueX0",
+    "url": "https://x.com/DeepBlueX0"
+   },
+   "sourceUrl": "https://x.com/DeepBlueX0/status/2126976208122589295",
+   "needsReference": false,
+   "preview": "熱門動漫遊戲女性角色 × 牽引曲面測地線 × 琉璃拼嵌 × 同路徑回讀。 從熱門動漫與遊戲中隨機抽取一位成年女性角色，同組角色不重複。 先從角色的代表色或原作場景的環境色中，選一種能襯出琉璃透光的低飽和色，鋪滿整張海報的背景。有色留白從畫面邊緣延續到弧面四周。背景深淺隨角色與場景決定，同組底色各異。 半透明琉璃碎片疏鬆拼嵌成一道在方形中段橫向舒展的波浪弧面，兩端完整入畫。弧面與拼片配色取自角色衣裝和原作場景的光線。從左到右，一條像在曲面上拉緊的奶白細弧，是貫穿整件拼嵌作品的唯一主接縫。 左端的琉璃裡嵌著一幕與角色故事有關、可清楚辨認的微縮場景",
+   "complete": false,
+   "prompt": "熱門動漫遊戲女性角色 × 牽引曲面測地線 × 琉璃拼嵌 × 同路徑回讀。\n\n從熱門動漫與遊戲中隨機抽取一位成年女性角色，同組角色不重複。\n\n先從角色的代表色或原作場景的環境色中，選一種能襯出琉璃透光的低飽和色，鋪滿整張海報的背景。有色留白從畫面邊緣延續到弧面四周。背景深淺隨角色與場景決定，同組底色各異。\n\n半透明琉璃碎片疏鬆拼嵌成一道在方形中段橫向舒展的波浪弧面，兩端完整入畫。弧面與拼片配色取自角色衣裝和原作場景的光線。從左到右，一條像在曲面上拉緊的奶白細弧，是貫穿整件拼嵌作品的唯一主接縫。\n\n左端的琉璃裡嵌著一幕與角色故事有關、可清楚辨認的微縮場景。從小景中選一道能自然接上衣裝的痕跡，讓奶白細弧順著它原有的走勢延伸，中段正好成為角色一段有辨識度的衣裝外沿。最右端的磨亮琉璃映出同一條細弧的末段與左端同一幕小景的縮影。接縫與倒影在鏡片交界處接成一筆，從右端也能沿著衣緣讀回左端小景。\n\n保留角色標誌性的髮型、神情、衣裝與配飾。依她的姿態及衣裝輪廓決定曲面的起伏，讓人物融入同一件琉璃拼嵌。呈現通透的玻璃厚度、細緻片緣與克制的亮面反光。在較寬的留白處，以寬而細的字體排角色名，下一行小字排作品名。\n\n左下深藍色實心圓點，後接極細字體「DeepBlue」。\n\nn=6",
+   "text": {
+    "en": {
+     "title": "Geodesic Stained-Glass Mosaic Character Poster",
+     "summary": "A square stained-glass mosaic poster where translucent glass shards form a sweeping geodesic curve linking a character with a miniature scene.",
+     "tags": [
+      "Stained Glass",
+      "Mosaic Art",
+      "Character Poster",
+      "Graphic Design"
+     ]
+    },
+    "zh": {
+     "title": "曲面测地线琉璃拼嵌角色海报",
+     "summary": "半透明琉璃碎片沿波浪弧面拼嵌出角色身影与微缩故事场景，借单一奶白主接缝形成连贯视觉回读。",
+     "tags": [
+      "琉璃拼嵌",
+      "视觉设计",
+      "艺术海报",
+      "角色插画"
+     ]
+    },
+    "zh-TW": {
+     "title": "曲面測地線琉璃拼嵌角色海報",
+     "summary": "半透明琉璃碎片沿波浪弧面拼嵌出角色身影與微縮故事場景，借單一奶白主接縫形成連貫視覺回讀。",
+     "tags": [
+      "琉璃拼嵌",
+      "視覺設計",
+      "藝術海報",
+      "角色插畫"
+     ]
+    },
+    "ko": {
+     "title": "유리 모자이크 곡선 포스터",
+     "summary": "반투명 유리 조각이 물결 곡면을 이루며 캐릭터와 미니어처 장면을 하나의 이음선으로 잇는 정사각형 포스터입니다.",
+     "tags": [
+      "유리모자이크",
+      "그래픽아트",
+      "캐릭터포스터",
+      "공예질감"
+     ]
+    }
+   }
+  },
+  {
+   "id": "portrait-photography-47",
+   "category": "portrait-photography",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "portrait-photography-47.webp"
+    ],
+    "poster": "portrait-photography-47-sm.webp",
+    "width": 900,
+    "height": 1600
+   },
+   "ratio": "9:16",
+   "author": {
+    "name": "DeepBlueX0",
+    "url": "https://x.com/DeepBlueX0"
+   },
+   "sourceUrl": "https://x.com/DeepBlueX0/status/2124850324871758239",
+   "needsReference": false,
+   "preview": "韓系甜美網球少女 × Tenniscore Fashion × iPhone 自然抓拍 每張隨機塑造一位二十多歲的成年東亞美女，五官清秀甜美，肌膚白皙，身材高挑，曲線明顯，腰腹平坦，雙腿修長，氣質清新俏皮。 韓系甜美網球穿搭，自由組合修身運動上衣、百褶或荷葉邊短裙、長筒襪、運動鞋與精緻配件，款式與配色隨機變化。 隨機選擇網球場景、人物動作、情緒與互動瞬間，呈現自然運動姿態、真實身體慣性，以及飄動的髮絲與裙擺。 iPhone 原生相機抓拍，拍攝距離、角度、機位、景別與構圖完全隨機，呈現朋友隨手拍攝的自然臨場感。 自然環境光，清透低飽和色彩，低 HDR",
+   "complete": false,
+   "prompt": "韓系甜美網球少女 × Tenniscore Fashion × iPhone 自然抓拍\n\n每張隨機塑造一位二十多歲的成年東亞美女，五官清秀甜美，肌膚白皙，身材高挑，曲線明顯，腰腹平坦，雙腿修長，氣質清新俏皮。\n\n韓系甜美網球穿搭，自由組合修身運動上衣、百褶或荷葉邊短裙、長筒襪、運動鞋與精緻配件，款式與配色隨機變化。\n\n隨機選擇網球場景、人物動作、情緒與互動瞬間，呈現自然運動姿態、真實身體慣性，以及飄動的髮絲與裙擺。\n\niPhone 原生相機抓拍，拍攝距離、角度、機位、景別與構圖完全隨機，呈現朋友隨手拍攝的自然臨場感。\n\n自然環境光，清透低飽和色彩，低 HDR，真實肌膚與衣物質感，輕微動態模糊。\n\n每張獨立抽卡，避免重複構圖與動作。\n\n9:16 直式獨立單圖，不拼圖，不裁切。\n\n左下深藍色實心圓點，後接白色自然手寫極細字體「DeepBlue」。\n\nn=6",
+   "text": {
+    "en": {
+     "title": "Korean Tenniscore Candid iPhone Snapshot",
+     "summary": "A natural, low-saturation iPhone snapshot capturing a young East Asian woman in sweet Korean tenniscore fashion mid-motion on a court.",
+     "tags": [
+      "Tenniscore",
+      "Candid",
+      "iPhone Photo",
+      "Fashion"
+     ]
+    },
+    "zh": {
+     "title": "韩系甜美网球少女手机抓拍",
+     "summary": "以清透低饱和自然光和原生手机抓拍质感，定格网球场上灵动俏皮的韩系甜美运动穿搭瞬间。",
+     "tags": [
+      "网球穿搭",
+      "韩系少女",
+      "手机抓拍",
+      "人像摄影"
+     ]
+    },
+    "zh-TW": {
+     "title": "韓系甜美網球少女手機抓拍",
+     "summary": "以清透低飽和自然光和原生手機抓拍質感，定格網球場上靈動俏皮的韓系甜美運動穿搭瞬間。",
+     "tags": [
+      "網球穿搭",
+      "韓系少女",
+      "手機抓拍",
+      "人像攝影"
+     ]
+    },
+    "ko": {
+     "title": "청순 테니스코어 자연 스냅",
+     "summary": "자연광과 맑은 저채도 색감으로 테니스 코트 위 발랄한 테니스코어 룩을 담아낸 아이폰 스냅 인물 사진입니다.",
+     "tags": [
+      "테니스코어",
+      "아이폰스냅",
+      "인물사진",
+      "데일리룩"
+     ]
+    }
+   }
+  },
+  {
+   "id": "posters-typography-90",
+   "category": "posters-typography",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "posters-typography-90.webp"
+    ],
+    "poster": "posters-typography-90-sm.webp",
+    "width": 1086,
+    "height": 1448
+   },
+   "ratio": "3:4",
+   "author": {
+    "name": "Ziha_ai",
+    "url": "https://x.com/Ziha_ai"
+   },
+   "sourceUrl": "https://x.com/Ziha_ai/status/2132124901293363275",
+   "needsReference": false,
+   "preview": "Using only the single photo uploaded this time, create a 3:4 vertical \"original photo + contemporary fiber embroidery editorial poster,\" one image per page, no overlapping. [Fixed layout] Top and bottom strictly divided by 50%, no seamless seams, no borders, no separation lines",
+   "complete": false,
+   "prompt": "Using only the single photo uploaded this time, create a 3:4 vertical \"original photo + contemporary fiber embroidery editorial poster,\" one image per page, no overlapping.\n\n[Fixed layout]\n\nTop and bottom strictly divided by 50%, no seamless seams, no borders, no separation lines, no crossing of midlines.\n\n[Top part]\n\nDirectly preserve the original photo, people, facial features, posture, clothing, environment, and colors without any changes. No re-drawing, face editing, color adjustment, deformation, or deletion of the subject.\n\n[Bottom part]\n\nConvert the same photo into a refined contemporary fiber embroidery illustration, accurately reproducing the person and environment. Use satin stitch embroidery, contour embroidery, and long and short needle embroidery to present delicate threads,\n\nthree-dimensional needlework, and linen fabric texture, with clear and natural facial features.\n\n[Editing layout]\n\nRefer to Recent design contemporary visual language, using an independent publishing style with asymmetrical composition. Add eye-catching English titles, English subtitles, handwritten text, micro explanations, and a few embroidery doodles, arrows, and stars. The text is clear and accurate, not covering the subject.\n\n[Color and negative space]\n\nThe peony blue, persimmon red, mustard yellow, olive green, and warm rice white are flexibly combined. The main illustration occupies 45%-55% of the lower half, while the overall graphics occupy 65%-70%, leaving 30%-35% blank space, with an 8%-12% margin.\n\n[Final Requirements】\n\nThe original upper half is kept as is, while the lower half is artistically re-drawn. It is refined, warm, and layered, combining the texture of hand embroidery with high-end art magazine layout. All designs are strictly limited to the lower half.",
+   "text": {
+    "en": {
+     "title": "Split Photo and Fiber Embroidery Poster",
+     "summary": "A 3:4 split editorial poster combining an untouched top photo with a contemporary linen fiber embroidery illustration and magazine typography below.",
+     "tags": [
+      "Embroidery",
+      "Split Poster",
+      "Editorial",
+      "Craft Art"
+     ]
+    },
+    "zh": {
+     "title": "原图与当代纤维刺绣杂志海报",
+     "summary": "上下严格对半分屏，上方原样保留照片，下方以亚麻布立体刺绣插画结合独立杂志排版重新演绎。",
+     "tags": [
+      "纤维刺绣",
+      "上下分屏",
+      "杂志排版",
+      "手工质感"
+     ]
+    },
+    "zh-TW": {
+     "title": "原圖與當代纖維刺繡雜誌海報",
+     "summary": "上下嚴格對半分屏，上方原樣保留照片，下方以亞麻布立體刺繡插畫結合獨立雜誌排版重新演繹。",
+     "tags": [
+      "纖維刺繡",
+      "上下分屏",
+      "雜誌排版",
+      "手工質感"
+     ]
+    },
+    "ko": {
+     "title": "원본 사진·현대 자수 포스터",
+     "summary": "상단 원본 사진과 하단 리넨 섬유 자수 일러스트, 감각적인 영문 매거진 타이포그래피를 50대50으로 분할한 포스터입니다.",
+     "tags": [
+      "섬유자수",
+      "분할포스터",
+      "매거진편집",
+      "핸드크래프트"
+     ]
+    }
+   }
+  },
+  {
+   "id": "infographics-ui-79",
+   "category": "infographics-ui",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "infographics-ui-79.webp"
+    ],
+    "poster": "infographics-ui-79-sm.webp",
+    "width": 572,
+    "height": 1024
+   },
+   "ratio": "9:16",
+   "author": {
+    "name": "Naiknelofar788",
+    "url": "https://x.com/Naiknelofar788"
+   },
+   "sourceUrl": "https://x.com/Naiknelofar788/status/2129790917641187490",
+   "needsReference": false,
+   "preview": "Create a beautifully detailed miniature Christmas world inspired by [PLACE NAME]. Feature its most recognisable landmark, famous location or architectural symbol as the central focal point. Surround it with charming streets, festive decorations, glowing windows, Christmas",
+   "complete": false,
+   "prompt": "Create a beautifully detailed miniature Christmas world inspired by [PLACE NAME]. Feature its most recognisable landmark, famous location or architectural symbol as the central focal point. Surround it with charming streets, festive decorations, glowing windows, Christmas markets and beautifully illuminated surroundings.\n\nPLACE IDENTITY\n\nIncorporate authentic elements that make [PLACE NAME] instantly recognisable:\n\n* Famous landmarks and distinctive architecture.\n* Local culture, traditions and regional details.\n* Authentic buildings, streets and landscapes.\n* Traditional festive customs where applicable.\n* Subtle regional or national flag details.\n* Tiny people enjoying the Christmas atmosphere.\n\nCHRISTMAS ELEMENTS\n\nInclude beautifully decorated Christmas trees, golden fairy lights, wrapped presents, vintage ornaments, red ribbons, snowflakes, wreaths, glowing lanterns, festive shop windows and charming Christmas market stalls.\n\nEDITORIAL DESIGN\n\nAt the top, write the destination name in elegant vintage typography:\n\n“CHRISTMAS IN [PLACE NAME]”\n\nAdd a delicate handwritten subtitle:\n\n“A Little Winter Magic From [PLACE NAME]”\n\nInclude vintage postcard stamps, handwritten travel notes and subtle aged-paper textures.\n\nART STYLE\n\nExquisite hand-painted vintage Christmas travel illustration, nostalgic collectible postcard aesthetic, delicate watercolor and colored-pencil textures, intricate architectural details, charming miniature storytelling, warm golden lighting, gentle snowfall and sophisticated festive atmosphere.\n\nUse a unique colour palette inspired by the destination, blending its local identity with elegant Christmas colours.\n\nFINAL PRESENTATION\n\nPremium vintage Christmas travel poster, beautifully balanced editorial composition, rich details, authentic landmarks, visually captivating and nostalgic.\n\nFORMAT: Full-screen vertical 9:16 smartphone wallpaper, high resolution, edge-to-edge artwork, no borders, no empty margins, no distorted landmarks, no generic fantasy architecture.",
+   "text": {
+    "en": {
+     "title": "Miniature Christmas Destination Travel Poster",
+     "summary": "A nostalgic hand-painted watercolor and colored-pencil vertical wallpaper showcasing a city's landmarks inside a glowing miniature Christmas world.",
+     "tags": [
+      "Christmas",
+      "Travel Poster",
+      "Miniature",
+      "Watercolor"
+     ]
+    },
+    "zh": {
+     "title": "微缩圣诞城市复古旅行插画",
+     "summary": "以水彩与彩铅手绘质感呈现地标建筑环绕的微缩圣诞市集与雪夜灯火，打造复古明信片风旅行海报。",
+     "tags": [
+      "圣诞插画",
+      "复古旅行",
+      "微缩城市",
+      "明信片风"
+     ]
+    },
+    "zh-TW": {
+     "title": "微縮聖誕城市復古旅行插畫",
+     "summary": "以水彩與色鉛筆手繪質感呈現指標建築環繞的微縮聖誕市集與雪夜燈火，打造復古明信片風旅行海報。",
+     "tags": [
+      "聖誕插畫",
+      "復古旅行",
+      "微縮城市",
+      "明信片風"
+     ]
+    },
+    "ko": {
+     "title": "미니어처 크리스마스 여행 포스터",
+     "summary": "도시의 대표 랜드마크를 따뜻한 조명과 눈 내리는 미니어처 크리스마스 마을로 그려낸 빈티지 수채화 여행 포스터입니다.",
+     "tags": [
+      "크리스마스",
+      "여행포스터",
+      "미니어처",
+      "수채화"
+     ]
+    }
+   }
+  },
+  {
+   "id": "illustration-3d-82",
+   "category": "illustration-3d",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "illustration-3d-82.webp"
+    ],
+    "poster": "illustration-3d-82-sm.webp",
+    "width": 1312,
+    "height": 1199
+   },
+   "ratio": "1:1",
+   "author": {
+    "name": "Naiknelofar788",
+    "url": "https://x.com/Naiknelofar788"
+   },
+   "sourceUrl": "https://x.com/Naiknelofar788/status/2125826260169642035",
+   "needsReference": true,
+   "preview": "Create a premium glossy 3D \"designer toy\" render of the subject(s) using the uploaded image as the only reference. Render one floating head per person (no duplication), cropped cleanly below the jaw with a visible neck and full head comfortably framed. Style: high-quality vinyl",
+   "complete": false,
+   "prompt": "Create a premium glossy 3D \"designer toy\" render of the subject(s) using the uploaded image as the only reference. Render one floating head per person (no duplication), cropped cleanly below the jaw with a visible neck and full head comfortably framed. Style: high-quality vinyl figure with ultra-smooth, simplified forms, rounded volumes, and strong glossy reflections across key facial areas. Hair should be sculpted, glossy, and stylized, with embedded playful accessories. Include oversized retro wraparound sunglasses with vibrant, matching frame/lens colors. Use strong studio lighting with pronounced highlights. Background: blue sky with soft clouds.",
+   "text": {
+    "en": {
+     "title": "Glossy 3D Vinyl Toy Head Render",
+     "summary": "A sleek glossy 3D vinyl designer toy floating head portrait from a reference photo, styled with sculpted hair, playful clips, and retro sunglasses.",
+     "tags": [
+      "3D Render",
+      "Vinyl Toy",
+      "Designer Toy",
+      "Portrait"
+     ]
+    },
+    "zh": {
+     "title": "高光3D潮玩手办悬浮头像",
+     "summary": "基于参考图生成圆润高光的3D乙烯基潮玩悬浮头像，搭配雕塑感发型、趣味发饰与复古大框墨镜。",
+     "tags": [
+      "3D潮玩",
+      "手办渲染",
+      "人像转3D",
+      "高光质感"
+     ]
+    },
+    "zh-TW": {
+     "title": "高光3D潮玩公仔懸浮頭像",
+     "summary": "基於參考圖生成圓潤高光的3D乙烯基潮玩懸浮頭像，搭配雕塑感髮型、趣味髮飾與復古大框墨鏡。",
+     "tags": [
+      "3D潮玩",
+      "公仔渲染",
+      "人像轉3D",
+      "高光質感"
+     ]
+    },
+    "ko": {
+     "title": "글로시 3D 디자이너 토이 헤드",
+     "summary": "참고 사진을 바탕으로 매끄러운 광택과 복고풍 선글라스를 갖춘 3D 비닐 디자이너 토이 헤드로 재해석한 렌더입니다.",
+     "tags": [
+      "3D렌더",
+      "디자이너토이",
+      "피규어",
+      "프로필변환"
+     ]
+    }
+   }
+  },
+  {
+   "id": "posters-typography-91",
+   "category": "posters-typography",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "posters-typography-91.webp"
+    ],
+    "poster": "posters-typography-91-sm.webp",
+    "width": 900,
+    "height": 1600
+   },
+   "ratio": "9:16",
+   "author": {
+    "name": "Goodmanprotocol",
+    "url": "https://x.com/Goodmanprotocol"
+   },
+   "sourceUrl": "https://x.com/Goodmanprotocol/status/2126611993826353619",
+   "needsReference": false,
+   "preview": "Create an ultra-realistic, cinematic close-up fashion portrait of a young adult man with short, slightly messy dark brown hair, a thick, well-groomed full beard, and a strong masculine facial structure. COMPOSITION & CAMERA: Vertical 9:16 portrait, tightly framed from a slightly",
+   "complete": false,
+   "prompt": "Create an ultra-realistic, cinematic close-up fashion portrait of a young adult man with short, slightly messy dark brown hair, a thick, well-groomed full beard, and a strong masculine facial structure.\n\nCOMPOSITION & CAMERA:\nVertical 9:16 portrait, tightly framed from a slightly low camera angle, capturing the face, neck, shoulders, and upper chest. The subject looks directly down toward the camera with a calm, confident, intense expression. His head is slightly tilted, creating a powerful editorial presence.\n\nWARDROBE:\nOversized black charcoal hoodie with a thick, naturally folded hood around the neck. The hoodie fabric should have realistic cotton texture, subtle wrinkles, and natural shadows.\n\nSIGNATURE LIGHT EFFECT:\nBright, glowing crimson-red handwritten typography and abstract signature-like scribbles are projected across the subject's face, forehead, cheeks, beard, neck, and hoodie. The red markings resemble handwritten autographs, energetic calligraphy, and spontaneous graffiti strokes.\n\nThe glowing red writing should follow the natural contours of the face and clothing, wrapping around the cheekbones, jawline, neck, and fabric folds. Create realistic red light spill illuminating the skin and hoodie beneath the projected lettering.\n\nReplace any existing words with the exact customizable text: \"YOUR NAME\". Mix the name with abstract handwritten flourishes and energetic signature strokes. The lettering should appear integrated into the lighting rather than like flat digital text.\n\nLIGHTING & ATMOSPHERE:\nDramatic low-key cinematic lighting, deep shadows, subtle warm skin highlights, intense crimson-red projected light, and a dark teal-black studio background. High contrast between the red illumination and cool dark surroundings.\n\nPHOTOGRAPHIC STYLE:\nLuxury streetwear campaign, experimental fashion photography, underground editorial aesthetic, cinematic color grading, realistic skin pores, detailed beard texture, natural facial imperfections, sharp facial focus, shallow depth of field, professional full-frame camera photography.\n\nQUALITY:\nPhotorealistic, extremely detailed, authentic photographic appearance, sophisticated composition, natural anatomy, realistic lighting interactions, no artificial CGI appearance.\n\nFORMAT:\nVertical 9:16, high-resolution editorial photography.\n\nAVOID:\nCartoon aesthetics, plastic skin, excessive retouching, distorted facial features, illegible cluttered typography, watermarks, logos, extra fingers, and artificial-looking neon effects.",
+   "text": {
+    "en": {
+     "title": "Red Light Projected Typography Streetwear Portrait",
+     "summary": "A moody low-key close-up portrait of a bearded man in a charcoal hoodie with glowing crimson handwritten text projected across his face.",
+     "tags": [
+      "Projected Light",
+      "Streetwear",
+      "Typography",
+      "Portrait"
+     ]
+    },
+    "zh": {
+     "title": "绯红投影手写字暗调潮流人像",
+     "summary": "暗调电影光影下，将发光绯红手写体与涂鸦线条投影在身穿深灰卫衣的蓄须男性面部与衣褶上。",
+     "tags": [
+      "投影文字",
+      "暗调人像",
+      "街头潮流",
+      "时尚摄影"
+     ]
+    },
+    "zh-TW": {
+     "title": "緋紅投影手寫字暗調潮流人像",
+     "summary": "暗調電影光影下，將發光緋紅手寫體與塗鴉線條投影在身穿深灰帽T的蓄鬚男性面部與衣褶上。",
+     "tags": [
+      "投影文字",
+      "暗調人像",
+      "街頭潮流",
+      "時尚攝影"
+     ]
+    },
+    "ko": {
+     "title": "붉은 빛 타이포 스트릿 화보",
+     "summary": "어두운 로우키 조명 아래 차콜 후드를 입은 남성의 얼굴과 옷 위로 붉은 손글씨 빛이 투사된 시네마틱 패션 포트레이트입니다.",
+     "tags": [
+      "빛투사",
+      "타이포그래피",
+      "스트릿화보",
+      "인물사진"
+     ]
+    }
+   }
+  },
+  {
+   "id": "posters-typography-92",
+   "category": "posters-typography",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "posters-typography-92.webp"
+    ],
+    "poster": "posters-typography-92-sm.webp",
+    "width": 1025,
+    "height": 1535
+   },
+   "ratio": "2:3",
+   "author": {
+    "name": "Goodmanprotocol",
+    "url": "https://x.com/Goodmanprotocol"
+   },
+   "sourceUrl": "https://x.com/Goodmanprotocol/status/2127658354726346846",
+   "needsReference": true,
+   "preview": "CINEMATIC CHRISTMAS FASHION EDITORIAL | UNIVERSAL EDITION Create an ultra-realistic, high-end Christmas fashion campaign using the uploaded reference photographs of the person. 1. SUBJECT & IDENTITY PRESERVATION Use the uploaded photograph as the exact identity reference for the",
+   "complete": false,
+   "prompt": "CINEMATIC CHRISTMAS FASHION EDITORIAL | UNIVERSAL EDITION\n\nCreate an ultra-realistic, high-end Christmas fashion campaign using the uploaded reference photographs of the person.\n\n1. SUBJECT & IDENTITY PRESERVATION\n\nUse the uploaded photograph as the exact identity reference for the main subject. Preserve their original facial features, face shape, skin tone, hairstyle, facial hair (if present), and natural proportions. Maintain strong facial resemblance and identity consistency. Do not redesign or replace the person's appearance.\n\n2. CHRISTMAS OUTFIT & STYLING\n\nDress the subject in a luxurious deep-red velvet Santa Claus outfit featuring thick white faux-fur trimming, a matching Santa hat, a stylish black leather belt, and clean white sneakers. Add sleek black rectangular sunglasses for a cool, contemporary streetwear aesthetic.\n\n3. POSE & EXPRESSION\n\nPosition the subject standing confidently with arms crossed, chin slightly raised, and a relaxed, charismatic expression. Create a powerful fashion-editorial attitude with natural body language.\n\n4. REINDEER COMPANION\n\nPlace a majestic, photorealistic brown reindeer beside the subject, featuring detailed natural fur, impressive antlers, and a festive knitted scarf with traditional red, green, and white Christmas patterns.\n\n5. ENVIRONMENT & COMPOSITION\n\nCreate a seamless crimson-red photography studio with a matching red floor and background. Add floating metallic silver confetti throughout the scene for a festive atmosphere. Use dramatic low-angle photography, full-body framing, and a slightly exaggerated foreground perspective.\n\n6. LIGHTING & PHOTOGRAPHY\n\nProfessional cinematic studio lighting, soft frontal illumination, subtle rim lighting, realistic shadows, rich velvet textures, detailed fabric rendering, and natural skin tones. Capture the scene like a luxury international Christmas advertising campaign.\n\n7. FINAL VISUAL STYLE\n\nUltra-photorealistic luxury fashion photography, modern Christmas streetwear editorial, bold cinematic composition, premium commercial photography, realistic anatomy, exceptional detail, sharp focus, and sophisticated festive styling.\n\nIMPORTANT: Use the uploaded photograph strictly as the identity reference. Preserve the person's recognizable appearance while recreating the entire outfit, pose, environment, and Christmas concept. No text, no logos, no watermark, no cartoon effects, or artificial CGI appearance.",
+   "text": {
+    "en": {
+     "title": "Luxury Velvet Santa Streetwear Editorial",
+     "summary": "A bold red-studio Christmas fashion campaign dressing a reference subject in deep-red velvet Santa streetwear beside a scarf-wearing reindeer.",
+     "tags": [
+      "Christmas Fashion",
+      "Streetwear",
+      "Studio Portrait",
+      "Editorial"
+     ]
+    },
+    "zh": {
+     "title": "奢华丝绒圣诞潮流棚拍大片",
+     "summary": "保留参考人物面部特征，在全红摄影棚与飘落银色纸屑中身穿丝绒圣诞潮服与写实驯鹿同框出镜。",
+     "tags": [
+      "圣诞时尚",
+      "棚拍大片",
+      "人像换装",
+      "街头潮流"
+     ]
+    },
+    "zh-TW": {
+     "title": "奢華絲絨聖誕潮流棚拍大片",
+     "summary": "保留參考人物面部特徵，在全紅攝影棚與飄落銀色紙屑中身穿絲絨聖誕潮服與寫實馴鹿同框出鏡。",
+     "tags": [
+      "聖誕時尚",
+      "棚拍大片",
+      "人像換裝",
+      "街頭潮流"
+     ]
+    },
+    "ko": {
+     "title": "벨벳 산타 스트릿 패션 화보",
+     "summary": "참고 인물의 얼굴을 유지한 채 붉은 스튜디오에서 벨벳 산타 스트릿 룩과 순록이 함께하는 하이엔드 크리스마스 화보입니다.",
+     "tags": [
+      "크리스마스화보",
+      "스트릿패션",
+      "스튜디오촬영",
+      "인물합성"
+     ]
+    }
+   }
+  },
+  {
+   "id": "posters-typography-93",
+   "category": "posters-typography",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "posters-typography-93.webp"
+    ],
+    "poster": "posters-typography-93-sm.webp",
+    "width": 1024,
+    "height": 1536
+   },
+   "ratio": "2:3",
+   "author": {
+    "name": "AaqibVx",
+    "url": "https://x.com/AaqibVx"
+   },
+   "sourceUrl": "https://x.com/AaqibVx/status/2130297195756912669",
+   "needsReference": false,
+   "preview": "-Create an extraordinary, world-class LUXURY FASHION CAMPAIGN featuring the EXACT SAME WOMAN from the reference photograph. THE CREATIVE VISION: Imagine a multimillion-dollar campaign for an exclusive European luxury fashion house. The photograph must look like a genuine",
+   "complete": false,
+   "prompt": "-Create an extraordinary, world-class LUXURY FASHION CAMPAIGN featuring the EXACT SAME WOMAN from the reference photograph.\n\nTHE CREATIVE VISION:\nImagine a multimillion-dollar campaign for an exclusive European luxury fashion house. The photograph must look like a genuine photograph captured by a legendary fashion photographer, not an AI-generated image.\n\nFACE IDENTITY — NON-NEGOTIABLE:\nPreserve her exact original face. Maintain her original facial structure, eyes, eyebrows, nose, lips, jawline, skin tone and natural facial proportions. Keep her beautiful dark eyes, signature sleek black ponytail and recognizable facial identity. No face replacement, no beautification that changes her appearance, no artificial skin.\n\nTHE SIGNATURE POSE:\nA striking full-body standing editorial pose.\nShe stands confidently in a sophisticated three-quarter position, one leg slightly forward, weight naturally balanced. Both arms relaxed down alongside her body, hands naturally visible and elegantly positioned. Shoulders relaxed, neck straight, head naturally aligned, eyes looking directly into the camera.\n\nHer expression is effortlessly confident, sophisticated and captivating. No exaggerated smile, no awkward body positioning.\n\nTHE DESIGNER WARDROBE:\nAn exclusive monochromatic WHITE luxury streetwear collection:\n- Beautifully tailored white cropped designer top.\n- Premium oversized white bomber jacket with structured shoulders.\n- High-end white wide-leg cargo trousers with architectural detailing.\n- Statement white leather platform combat boots with refined metallic accents.\n- Minimal silver jewellery.\n\nEvery garment must have realistic stitching, premium fabric texture, natural folds and exceptional tailoring.\n\nTHE ENVIRONMENT:\nAn extraordinary architectural burgundy studio with deep wine-red walls, sculptural design elements, brushed champagne-gold metallic accents and subtle atmospheric lighting.\n\nThe background should feel expensive, artistic and sophisticated. Avoid ordinary studio backdrops.\n\nLIGHTING & PHOTOGRAPHY:\nProfessional cinematic editorial lighting, beautifully sculpted facial shadows, soft highlights on her hair, realistic skin texture, natural reflections and exquisite contrast between the white outfit and burgundy environment.\n\nCaptured with a Hasselblad medium-format camera aesthetic, 85mm fashion portrait lens, exceptional optical clarity and sophisticated film color grading.\n\nFINAL ART DIRECTION:\nVogue-level luxury editorial.\nIconic model presence.\nNatural human realism.\nPerfectly controlled composition.\nPremium international fashion-house aesthetics.\nUltra-detailed 8K photographic finish.\n\nSTRICT NEGATIVE INSTRUCTIONS:\nNo identity changes, no different face, no artificial whitening, no plastic skin, no distorted anatomy, no extra fingers, no awkward hands, no sitting, no jumping, no raised arms, no cropped feet, no text, no logos, no watermark.\n\nThe final image must look like an actual luxury fashion campaign photographed for a world-famous designer label.",
+   "text": {
+    "en": {
+     "title": "Monochrome White Streetwear Burgundy Studio Campaign",
+     "summary": "A luxury full-body fashion campaign featuring a reference woman in all-white tailored streetwear inside an architectural burgundy studio.",
+     "tags": [
+      "Luxury Fashion",
+      "Monochrome",
+      "Editorial",
+      "Studio"
+     ]
+    },
+    "zh": {
+     "title": "酒红建筑棚拍纯白高定大片",
+     "summary": "精准保留参考女性容貌，身穿全白高定飞行员夹克与阔腿工装裤，在酒红雕塑感摄影棚呈现全身大片。",
+     "tags": [
+      "高定时尚",
+      "全白穿搭",
+      "酒红影棚",
+      "人像摄影"
+     ]
+    },
+    "zh-TW": {
+     "title": "酒紅建築棚拍純白高訂大片",
+     "summary": "精準保留參考女性容貌，身穿全白高訂飛行員夾克與寬褲工裝，在酒紅雕塑感攝影棚呈現全身大片。",
+     "tags": [
+      "高訂時尚",
+      "全白穿搭",
+      "酒紅影棚",
+      "人像攝影"
+     ]
+    },
+    "ko": {
+     "title": "버건디 스튜디오 화이트 화보",
+     "summary": "참고 여성의 얼굴을 그대로 살려 버건디 건축 스튜디오 안에서 올화이트 럭셔리 스트릿웨어를 소화한 전신 패션 화보입니다.",
+     "tags": [
+      "럭셔리패션",
+      "올화이트룩",
+      "스튜디오화보",
+      "에디토리얼"
+     ]
+    }
+   }
+  },
+  {
+   "id": "infographics-ui-80",
+   "category": "infographics-ui",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "infographics-ui-80.webp"
+    ],
+    "poster": "infographics-ui-80-sm.webp",
+    "width": 901,
+    "height": 1600
+   },
+   "ratio": "9:16",
+   "author": {
+    "name": "Naiknelofar788",
+    "url": "https://x.com/Naiknelofar788"
+   },
+   "sourceUrl": "https://x.com/Naiknelofar788/status/2126926001905266913",
+   "needsReference": true,
+   "preview": "Create a high-quality “Makeup Analysis Guide” infographic based on the portrait photo I uploaded. Make it feel professional and clean, like a modern beauty-magazine feature. Use the uploaded photo as the foundation, preserving the person’s real facial features and",
+   "complete": false,
+   "prompt": "Create a high-quality “Makeup Analysis Guide” infographic based on the portrait photo I uploaded. Make it feel professional and clean, like a modern beauty-magazine feature. Use the uploaded photo as the foundation, preserving the person’s real facial features and recognizability without excessive retouching. Prioritize visuals that highlight the key points, with minimal text and no long paragraphs. Use a 9:16 aspect ratio.",
+   "text": {
+    "en": {
+     "title": "Beauty Magazine Makeup Analysis Infographic",
+     "summary": "A clean 9:16 beauty-magazine infographic analyzing key makeup features directly over an uploaded portrait while preserving real facial likeness.",
+     "tags": [
+      "Infographic",
+      "Beauty",
+      "Makeup Guide",
+      "Editorial"
+     ]
+    },
+    "zh": {
+     "title": "时尚美妆杂志妆容解析信息图",
+     "summary": "基于上传人像保留真实五官特征，生成视觉直观、排版清爽的9:16现代美妆杂志风妆容要点解析图。",
+     "tags": [
+      "信息图",
+      "美妆解析",
+      "杂志排版",
+      "人像编辑"
+     ]
+    },
+    "zh-TW": {
+     "title": "時尚美妝雜誌妝容解析資訊圖",
+     "summary": "基於上傳人像保留真實五官特徵，生成視覺直觀、排版清爽的9:16現代美妝雜誌風妝容要點解析圖。",
+     "tags": [
+      "資訊圖表",
+      "美妝解析",
+      "雜誌排版",
+      "人像編輯"
+     ]
+    },
+    "ko": {
+     "title": "메이크업 분석 뷰티 인포그래픽",
+     "summary": "업로드한 인물 사진의 실제 이목구비를 유지한 채 핵심 메이크업 포인트를 깔끔한 뷰티 매거진 스타일로 정리한 인포그래픽입니다.",
+     "tags": [
+      "인포그래픽",
+      "메이크업가이드",
+      "뷰티매거진",
+      "인물편집"
+     ]
+    }
+   }
+  },
+  {
+   "id": "infographics-ui-81",
+   "category": "infographics-ui",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "infographics-ui-81.webp"
+    ],
+    "poster": "infographics-ui-81-sm.webp",
+    "width": 1122,
+    "height": 1402
+   },
+   "ratio": "4:5",
+   "author": {
+    "name": "Goodmanprotocol",
+    "url": "https://x.com/Goodmanprotocol"
+   },
+   "sourceUrl": "https://x.com/Goodmanprotocol/status/2121540203324019137",
+   "needsReference": false,
+   "preview": "COLLECTIBLE THREE-COLOR REDUCTION LINOCUT | CITY TRAVEL POSTER Create a striking, collectible three-color reduction linocut travel poster featuring [CITY NAME], printed vertically in a 4:5 aspect ratio on pristine, pure-white paper. COMPOSITION & ARCHITECTURE Make [PRIMARY",
+   "complete": false,
+   "prompt": "COLLECTIBLE THREE-COLOR REDUCTION LINOCUT | CITY TRAVEL POSTER\n\nCreate a striking, collectible three-color reduction linocut travel poster featuring [CITY NAME], printed vertically in a 4:5 aspect ratio on pristine, pure-white paper.\n\nCOMPOSITION & ARCHITECTURE\n\nMake [PRIMARY LANDMARK] the dominant focal point. Select two additional instantly recognizable landmarks from [CITY NAME], ensuring their architectural forms create a compelling visual contrast.\n\nBring all three landmarks together along one continuous waterfront, artistically reimagining their geographical positions while preserving their authentic silhouettes, architectural proportions and defining details.\n\nUse an asymmetric, low three-quarter perspective. Ground every structure in a believable waterfront environment with convincing foundations, bridges and architectural connections.\n\nEstablish a unified horizontal visual flow through varied building heights, intentional spacing and subtle overlaps. Maintain a balanced, organic composition. Avoid conventional skyline arrangements, stacked architectural tiers or disconnected floating structures.\n\nInclude exactly four tiny contemporary pedestrians along the waterfront to introduce scale, atmosphere and subtle human presence.\n\nPRINTMAKING & COLOUR PALETTE\n\nUse exactly three destination-inspired ink colours, carefully selected to reflect the city's character, architecture and atmosphere.\n\nEmbrace authentic reduction linocut aesthetics:\n\n- Bold, sculptural carved shapes and confident silhouettes.\n- Rhythmic white negative-space cuts revealing the texture of the paper.\n- Organic, slightly irregular hand-carved edges.\n- Subtle variations in ink density and uneven pressure, suggesting traditional block printing.\n- Strong contrasts between deep architectural shadows and luminous unprinted areas.\n- Waterfront reflections simplified into expressive, broken horizontal marks.\n\nThe finished artwork should feel like an authentic, artisan-produced limited-edition print rather than a digitally generated illustration.\n\nTYPOGRAPHY & LAYOUT\n\nPosition the text \"[CITY NAME]\" discreetly in the upper-left corner.\n\nUse a clean, SUIT-style uppercase sans-serif typeface in Regular or Medium weight, with restrained letter spacing and generous surrounding white space.\n\nKeep the typography minimal, sophisticated and secondary to the artwork.\n\nFINAL ART DIRECTION\n\nA refined collectible destination poster combining traditional Japanese-inspired reduction printmaking, contemporary graphic design and distinctive architectural illustration.\n\nPrioritize strong composition, architectural authenticity, elegant negative space, carefully controlled colour separation and timeless visual appeal.\n\nSTRICT RESTRICTIONS: No additional text, captions, inscriptions, decorative lettering, logos, borders, signatures or watermarks. Exactly three ink colours, four pedestrians and one continuous waterfront composition.",
+   "text": {
+    "en": {
+     "title": "Three-Color Reduction Linocut City Poster",
+     "summary": "A collectible 4:5 three-color reduction linocut travel poster uniting three iconic city landmarks along one continuous waterfront.",
+     "tags": [
+      "Linocut",
+      "Printmaking",
+      "Travel Poster",
+      "Architecture"
+     ]
+    },
+    "zh": {
+     "title": "三色套印木刻城市旅行海报",
+     "summary": "采用传统三色套印版画质感，将城市三座代表性地标融于连贯滨水构图中，呈现典藏级极简旅行海报。",
+     "tags": [
+      "版画艺术",
+      "城市海报",
+      "地标建筑",
+      "复古印刷"
+     ]
+    },
+    "zh-TW": {
+     "title": "三色套印木刻城市旅行海報",
+     "summary": "採用傳統三色套印版畫質感，將城市三座代表性地標融於連貫濱水構圖中，呈現典藏級極簡旅行海報。",
+     "tags": [
+      "版畫藝術",
+      "城市海報",
+      "地標建築",
+      "復古印刷"
+     ]
+    },
+    "ko": {
+     "title": "3색 리노컷 도시 여행 포스터",
+     "summary": "세 가지 잉크 색상의 전통 판화 질감으로 도시의 대표 랜드마크 세 곳을 하나의 수변 풍경으로 엮은 컬렉터블 포스터입니다.",
+     "tags": [
+      "판화아트",
+      "여행포스터",
+      "도시랜드마크",
+      "미니멀"
+     ]
+    }
+   }
+  },
+  {
+   "id": "infographics-ui-82",
+   "category": "infographics-ui",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "infographics-ui-82.webp"
+    ],
+    "poster": "infographics-ui-82-sm.webp",
+    "width": 1024,
+    "height": 1536
+   },
+   "ratio": "2:3",
+   "author": {
+    "name": "Goodmanprotocol",
+    "url": "https://x.com/Goodmanprotocol"
+   },
+   "sourceUrl": "https://x.com/Goodmanprotocol/status/2126005633980014821",
+   "needsReference": false,
+   "preview": "JAPANESE ANIME TRAVEL ILLUSTRATION | DESTINATION [DESTINATION] Create a beautifully detailed Japanese anime-style travel illustration of [Destination], in a vertical 2:3 aspect ratio, full bleed. Capture a quiet, candid moment during a real journey, featuring an original adult",
+   "complete": false,
+   "prompt": "JAPANESE ANIME TRAVEL ILLUSTRATION | DESTINATION [DESTINATION]\n\nCreate a beautifully detailed Japanese anime-style travel illustration of [Destination], in a vertical 2:3 aspect ratio, full bleed.\n\nCapture a quiet, candid moment during a real journey, featuring an original adult woman in her mid-twenties in the foreground. Make the destination's authentic architecture, streets, or iconic scenery clearly recognizable and equally important to the composition.\n\nAdapt her appearance, hairstyle, natural hair color, clothing, and accessories to the destination, climate, and season. Give her natural facial features, proportionate eyes with restrained highlights, subtle shading, minimal blush, and a relaxed, expressive appearance. Her emotion should feel genuine and understated rather than posed.\n\nCreate a natural interaction with the surroundings. She might watch a passing train, admire distant mountains, notice falling snow, explore a local street, or observe a shop window. Use relaxed shoulders, believable body language, natural hand placement, and casual interactions with travel belongings such as a bag, camera, or scarf. Avoid direct eye contact unless it makes sense within the scene.\n\nUse a waist-up or three-quarter composition from eye level or a slightly low viewpoint. Let the woman occupy approximately 35–45% of the frame, preserving generous space for the surrounding scenery. Include a gentle breeze moving a few loose strands of hair.\n\nPreserve the destination's recognizable architectural silhouettes, authentic materials, realistic street proportions, and geographically accurate scenery. Use one believable viewpoint rather than combining unrelated landmarks.\n\nRender everything with refined hand-drawn Japanese anime linework, delicate dark navy contours, elegant layered hair details, and precise, restrained cel shading. Use clean, softly angular shadow shapes and natural skin tones.\n\nDevelop a sophisticated color palette inspired by the destination and season, with atmospheric lighting, muted midtones, controlled luminous highlights, and beautiful warm–cool contrasts. Balance intricate environmental details with enough visual breathing room.\n\nOverall mood: Warm, peaceful, observant, and quietly cinematic, like a beautifully illustrated memory from a meaningful journey. Preserve youthful charm through natural expressions, thoughtful composition, and delicate artistic details.\n\nAvoid: Exaggerated sparkling eyes, star-shaped pupils, heavy blush, doll-like proportions, forced smiles, coy poses, idol styling, fantasy clothing, excessive hair accessories, glossy plastic skin, and light-novel cover aesthetics.\n\nTechnical restrictions: No photorealism, 3D rendering, airbrushed shading, excessive bloom, glitter effects, text, logos, borders, or watermarks. Generate for new york",
+   "text": {
+    "en": {
+     "title": "Japanese Anime New York Travel Illustration",
+     "summary": "A serene 2:3 hand-drawn Japanese anime travel illustration capturing a candid young woman amidst authentic New York streets and architecture.",
+     "tags": [
+      "Anime Style",
+      "Travel Art",
+      "Illustration",
+      "New York"
+     ]
+    },
+    "zh": {
+     "title": "日系手绘动画风纽约旅行插画",
+     "summary": "以细腻日系赛璐珞线条与温润光影，描绘二十多岁女性在真实纽约街景中驻足漫游的静谧旅途瞬间。",
+     "tags": [
+      "日系动画",
+      "旅行插画",
+      "城市街景",
+      "手绘风格"
+     ]
+    },
+    "zh-TW": {
+     "title": "日系手繪動畫風紐約旅行插畫",
+     "summary": "以細膩日系賽璐珞線條與溫潤光影，描繪二十多歲女性在真實紐約街景中駐足漫遊的靜謐旅途瞬間。",
+     "tags": [
+      "日系動畫",
+      "旅行插畫",
+      "城市街景",
+      "手繪風格"
+     ]
+    },
+    "ko": {
+     "title": "애니풍 뉴욕 감성 여행 일러스트",
+     "summary": "섬세한 셀 채색과 차분한 색감으로 뉴욕 거리의 실제 건축물 속에서 여행의 한순간을 즐기는 여성을 그린 일러스트입니다.",
+     "tags": [
+      "애니스타일",
+      "여행일러스트",
+      "뉴욕거리",
+      "감성화"
+     ]
+    }
+   }
+  },
+  {
+   "id": "posters-typography-94",
+   "category": "posters-typography",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "posters-typography-94.webp"
+    ],
+    "poster": "posters-typography-94-sm.webp",
+    "width": 900,
+    "height": 1600
+   },
+   "ratio": "9:16",
+   "author": {
+    "name": "Goodmanprotocol",
+    "url": "https://x.com/Goodmanprotocol"
+   },
+   "sourceUrl": "https://x.com/Goodmanprotocol/status/2126303668983238817",
+   "needsReference": false,
+   "preview": "LUXURY RUSSIAN WINTER FASHION PORTRAIT | RED SQUARE, MOSCOW Create an ultra-realistic winter fashion photograph of an elegant young adult woman standing in Red Square, Moscow, during a cold winter evening. OUTFIT: She wears an oversized, luxurious brown fur coat with rich",
+   "complete": false,
+   "prompt": "LUXURY RUSSIAN WINTER FASHION PORTRAIT | RED SQUARE, MOSCOW\n\nCreate an ultra-realistic winter fashion photograph of an elegant young adult woman standing in Red Square, Moscow, during a cold winter evening.\n\nOUTFIT:\nShe wears an oversized, luxurious brown fur coat with rich, realistic fur texture and a large black Russian ushanka fur hat featuring a small traditional red star emblem. Her hands are covered in oversized matching brown fur mittens, with one mitten gently raised near her lips, creating a cozy, sophisticated winter pose.\n\nAPPEARANCE:\nBlonde hair falling naturally around her face, delicate facial features, subtle natural makeup, softly flushed cheeks, and a calm, thoughtful expression. She gazes slightly to the side, away from the camera.\n\nBACKGROUND:\nThe iconic Moscow Kremlin walls and Spasskaya Tower are clearly visible behind her, illuminated by warm golden architectural lighting. Deep lavender-blue winter twilight sky, subtle falling snowflakes, and a snow-covered Red Square.\n\nPHOTOGRAPHY STYLE:\nHigh-end editorial winter fashion photography, candid street-style aesthetic, realistic skin texture, intricate fur details, soft direct camera flash, balanced warm and cool lighting, shallow depth of field while keeping the Kremlin recognizable, cinematic color grading, authentic Russian winter atmosphere.\n\nCOMPOSITION:\nVertical 9:16 portrait, waist-up framing, subject positioned centrally in the foreground, natural pose, slightly off-camera gaze, professional DSLR photography, photorealistic, exceptional detail.\n\nNo artificial appearance, no watermark, no text.",
+   "text": {
+    "en": {
+     "title": "Red Square Winter Fur Fashion Portrait",
+     "summary": "A candid winter evening fashion portrait in Moscow's Red Square featuring a blonde woman in an oversized fur coat and black ushanka hat.",
+     "tags": [
+      "Winter Fashion",
+      "Moscow",
+      "Street Style",
+      "Portrait"
+     ]
+    },
+    "zh": {
+     "title": "莫斯科红场冬夜皮草时尚街拍",
+     "summary": "雪夜暮色下的莫斯科红场与克里姆林宫前，柔和闪光定格身穿棕色皮草大衣与黑色雷锋帽的优雅冬日人像。",
+     "tags": [
+      "冬日时尚",
+      "莫斯科红场",
+      "街拍人像",
+      "直闪摄影"
+     ]
+    },
+    "zh-TW": {
+     "title": "莫斯科紅場冬夜皮草時尚街拍",
+     "summary": "雪夜暮色下的莫斯科紅場與克里姆林宮前，柔和閃光定格身穿棕色皮草大衣與黑色毛帽的優雅冬日人像。",
+     "tags": [
+      "冬日時尚",
+      "莫斯科紅場",
+      "街拍人像",
+      "直閃攝影"
+     ]
+    },
+    "ko": {
+     "title": "붉은광장 겨울 퍼 패션 화보",
+     "summary": "눈 내리는 붉은광장과 크렘린을 배경으로 풍성한 퍼 코트와 우샨카를 착용한 여성의 낭만적인 겨울 스트릿 화보입니다.",
+     "tags": [
+      "겨울패션",
+      "모스크바",
+      "스트릿화보",
+      "인물사진"
+     ]
+    }
+   }
+  },
+  {
+   "id": "posters-typography-95",
+   "category": "posters-typography",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "posters-typography-95.webp"
+    ],
+    "poster": "posters-typography-95-sm.webp",
+    "width": 1254,
+    "height": 1254
+   },
+   "ratio": "1:1",
+   "author": {
+    "name": "Goodmanprotocol",
+    "url": "https://x.com/Goodmanprotocol"
+   },
+   "sourceUrl": "https://x.com/Goodmanprotocol/status/2124756790143488011",
+   "needsReference": false,
+   "preview": "BADMINTON | AVANT-GARDE SPORTS FASHION ADVERTISING CAMPAIGN Create an extraordinary, high-end avant-garde sports fashion advertisement that blends professional badminton, surrealist sculpture and luxury editorial photography. The central element is a gigantic badminton",
+   "complete": false,
+   "prompt": "BADMINTON | AVANT-GARDE SPORTS FASHION ADVERTISING CAMPAIGN\n\nCreate an extraordinary, high-end avant-garde sports fashion advertisement that blends professional badminton, surrealist sculpture and luxury editorial photography. The central element is a gigantic badminton shuttlecock, dramatically enlarged and designed as a monumental sculptural installation, resembling an oversized piece of contemporary designer furniture.\n\n1. ATHLETE & POSE\n\nFeature a female professional badminton athlete casually reclining across the curved surface of the enormous shuttlecock. Her pose should feel effortless, confident and fashion-forward, with one arm naturally supporting her upper body and her legs positioned elegantly across the sculpture. Maintain realistic human proportions, natural body positioning and authentic athletic posture. She wears a stylish professional badminton outfit consisting of a modern sports jersey, black athletic shorts, white sports socks and premium badminton court shoes. Her overall appearance should communicate the confidence and elegance of a luxury sportswear campaign.\n\n2. SHUTTLECOCK SCULPTURE\n\nMake the oversized badminton shuttlecock the dominant architectural feature of the composition. Its rounded cork head should have a refined, slightly textured surface, while its large white feathered structure should extend outward in a dramatic, sculptural arrangement. Incorporate realistic feather details, subtle shadows and carefully crafted proportions. The athlete should appear naturally integrated into the sculpture, as though reclining on an extraordinary piece of contemporary furniture.\n\n3. TYPOGRAPHY & GRAPHIC DESIGN\n\nPosition the enormous word \"BADMINTON\" prominently across the upper background in bold, oversized, condensed uppercase typography. Use a warm ivory or cream-white color with a powerful editorial presence. The lettering should be clean, sharp and highly legible, creating a strong visual identity without competing with the athlete. Include a small, subtle badminton shuttlecock graphic near the typography as a complementary design detail.\n\n4. ENVIRONMENT & BACKGROUND\n\nSet the entire composition inside a sophisticated deep burnt-green studio with a rich forest-green backdrop. The environment should feel like a premium advertising photography studio rather than a conventional badminton court. Use a highly polished, glossy mirrored floor that produces beautiful reflections of the athlete, shuttlecock sculpture and studio lighting. Keep the background minimal and uncluttered to emphasize the monumental installation.\n\n5. LIGHTING & VISUAL AESTHETICS\n\nUse cinematic studio lighting with carefully controlled highlights, soft directional shadows and subtle reflections. Illuminate the white shuttlecock sculpture to emphasize its textures and three-dimensional structure while maintaining beautiful skin tones and realistic fabric details. Introduce subtle atmospheric depth and sophisticated color grading for a polished luxury campaign appearance.\n\n6. FINAL ART DIRECTION\n\nThe final image should resemble an internationally recognized luxury sportswear advertising campaign, combining avant-garde fashion photography, monumental product sculpture, surreal creative direction and contemporary graphic design. Maintain exceptional photorealism, precise anatomy, realistic materials, sophisticated composition and professional commercial photography quality.\n\nOUTPUT: Square 1:1 aspect ratio, full-body athlete, oversized sculptural shuttlecock, dominant BADMINTON typography, balanced editorial composition, ultra-detailed textures, cinematic lighting, premium advertising finish. No watermark, no unnecessary objects, no distorted anatomy or artificial-looking details.",
+   "text": {
+    "en": {
+     "title": "Giant Shuttlecock Avant-Garde Sports Ad",
+     "summary": "A surreal 1:1 luxury sportswear campaign featuring a female badminton athlete reclining on a monumental shuttlecock in a deep-green mirrored studio.",
+     "tags": [
+      "Sports Ad",
+      "Avant-Garde",
+      "Surreal",
+      "Typography"
+     ]
+    },
+    "zh": {
+     "title": "巨型羽毛球雕塑先锋运动广告",
+     "summary": "深绿镜面摄影棚内，女子羽毛球运动员优雅倚靠在巨型雕塑羽毛球上，结合醒目大字营造先锋运动广告感。",
+     "tags": [
+      "运动广告",
+      "先锋创意",
+      "超现实雕塑",
+      "品牌海报"
+     ]
+    },
+    "zh-TW": {
+     "title": "巨型羽球雕塑先鋒運動廣告大片",
+     "summary": "深綠鏡面攝影棚內，女子羽球運動員優雅倚靠在巨型雕塑羽球上，結合醒目大字營造先鋒運動廣告感。",
+     "tags": [
+      "運動廣告",
+      "先鋒創意",
+      "超現實雕塑",
+      "品牌海報"
+     ]
+    },
+    "ko": {
+     "title": "거대 셔틀콕 스포츠 패션 광고",
+     "summary": "깊은 초록색 거울 스튜디오에서 초대형 셔틀콕 조형물 위에 기댄 배드민턴 선수를 담아낸 하이엔드 스포츠 패션 광고입니다.",
+     "tags": [
+      "스포츠광고",
+      "아방가르드",
+      "초현실",
+      "타이포그래피"
+     ]
+    }
+   }
+  },
+  {
+   "id": "infographics-ui-83",
+   "category": "infographics-ui",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "infographics-ui-83.webp"
+    ],
+    "poster": "infographics-ui-83-sm.webp",
+    "width": 1086,
+    "height": 1448
+   },
+   "ratio": "3:4",
+   "author": {
+    "name": "Goodmanprotocol",
+    "url": "https://x.com/Goodmanprotocol"
+   },
+   "sourceUrl": "https://x.com/Goodmanprotocol/status/2121607404844617957",
+   "needsReference": false,
+   "preview": "WARM VINTAGE FLAT ILLUSTRATION | TEXTURED PAPER ART Create a beautiful, sophisticated flat illustration of [SUBJECT / SCENE / LOCATION] in a warm vintage storybook aesthetic. Interpret the entered subject creatively while maintaining its recognizable identity, essential features",
+   "complete": false,
+   "prompt": "WARM VINTAGE FLAT ILLUSTRATION | TEXTURED PAPER ART\n\nCreate a beautiful, sophisticated flat illustration of [SUBJECT / SCENE / LOCATION] in a warm vintage storybook aesthetic.\n\nInterpret the entered subject creatively while maintaining its recognizable identity, essential features, natural proportions, and defining details. Build an appealing composition with thoughtfully arranged elements and a clear visual hierarchy.\n\nILLUSTRATION STYLE\n\nUse large, bold, simplified color shapes resembling layered cut-paper artwork. Apply matte, opaque colors inspired by gouache painting and vintage screen printing. Add subtle, fine-grain texture throughout, creating the appearance of artwork printed on textured paper.\n\nAvoid heavy outlines. Define shapes through contrasting color areas, with slightly irregular, organic edges and a handcrafted appearance.\n\nCOLOR PALETTE\n\nUse a harmonious, slightly muted vintage palette featuring dusty blue, peach beige, deep forest green, warm ivory, earthy brown, and occasional mustard-yellow accents.\n\nUse solid, clearly defined color shapes for shadows. Maintain subtle depth without gradients, realistic reflections, or glossy finishes.\n\nCOMPOSITION AND DETAILS\n\nArrange the subject and surrounding elements naturally, creating a balanced, visually engaging composition. Simplify architecture, objects, vegetation, furniture, and other details into clean geometric and organic shapes.\n\nIf people are present, illustrate them using simple silhouettes, minimal facial features, and flat colors. Preserve recognizable characteristics without unnecessary realism.\n\nEvery element should feel cohesive and belong to the same illustrated world.\n\nFINAL AESTHETIC\n\nThe finished artwork should resemble a sophisticated European travel poster combined with a beautifully illustrated children's storybook. Make it elegant, nostalgic, warm, minimal, and visually distinctive.\n\nOUTPUT REQUIREMENTS\n\n- Aspect ratio: 3:4 portrait.\n- Consistent paper grain and matte printed texture.\n- Strong composition and recognizable subject.\n- No photorealism, 3D rendering, anime, watercolor bleeding, or thick black outlines.\n- No unnecessary text, borders, UI elements, or decorative clutter.\n\nOverall style: Warm vintage flat illustration, screen-printed color blocks, organic cut-paper shapes, and subtle tactile paper texture.",
+   "text": {
+    "en": {
+     "title": "Warm Vintage Cut-Paper Flat Illustration",
+     "summary": "A 3:4 matte screen-printed flat illustration with layered cut-paper shapes, muted vintage colors, and tactile storybook paper grain.",
+     "tags": [
+      "Flat Illustration",
+      "Vintage",
+      "Cut Paper",
+      "Screen Print"
+     ]
+    },
+    "zh": {
+     "title": "暖调复古丝网剪纸风扁平插画",
+     "summary": "以柔和复古色块、无描边剪纸层次与细腻纸张肌理，打造兼具欧洲旅行海报与绘本温度的扁平插画。",
+     "tags": [
+      "扁平插画",
+      "复古绘本",
+      "剪纸风格",
+      "丝网质感"
+     ]
+    },
+    "zh-TW": {
+     "title": "暖調復古網版剪紙風扁平插畫",
+     "summary": "以柔和復古色塊、無描邊剪紙層次與細膩紙張肌理，打造兼具歐洲旅行海報與繪本溫度的扁平插畫。",
+     "tags": [
+      "扁平插畫",
+      "復古繪本",
+      "剪紙風格",
+      "網版質感"
+     ]
+    },
+    "ko": {
+     "title": "빈티지 컷페이퍼 플랫 일러스트",
+     "summary": "무광 스크린프린트 질감과 종이 결, 차분한 빈티지 색면으로 동화책과 유럽 여행 포스터 감성을 담은 플랫 일러스트입니다.",
+     "tags": [
+      "플랫일러스트",
+      "빈티지",
+      "종이질감",
+      "스크린프린트"
+     ]
+    }
+   }
+  },
+  {
+   "id": "infographics-ui-84",
+   "category": "infographics-ui",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "infographics-ui-84.webp"
+    ],
+    "poster": "infographics-ui-84-sm.webp",
+    "width": 1024,
+    "height": 1024
+   },
+   "ratio": "1:1",
+   "author": {
+    "name": "Naiknelofar788",
+    "url": "https://x.com/Naiknelofar788"
+   },
+   "sourceUrl": "https://x.com/Naiknelofar788/status/2126290527549317468",
+   "needsReference": false,
+   "preview": "Create an exceptionally charming, whimsical travel illustration featuring [CITY NAME], [COUNTRY], in a playful hand-drawn editorial illustration style. 1. CENTRAL COMPOSITION Create a large, irregular circular or organic-shaped illustrated window in the centre of the canvas.",
+   "complete": false,
+   "prompt": "Create an exceptionally charming, whimsical travel illustration featuring [CITY NAME], [COUNTRY], in a playful hand-drawn editorial illustration style.\n\n1. CENTRAL COMPOSITION\n\nCreate a large, irregular circular or organic-shaped illustrated window in the centre of the canvas.\n\nInside this window, bring together the destination’s most iconic landmarks, architecture, transportation and cultural identity in one beautiful miniature travel scene.\n\nThe composition should feel like a little illustrated world full of stories and discoveries.\n\n2. ICONIC LANDMARKS\n\nFeature 1–3 recognisable landmarks of the destination.\n\nPreserve their authentic architectural silhouettes and distinctive details while simplifying them into charming hand-drawn illustrations.\n\n3. LOCAL CULTURAL ELEMENTS\n\nInclude 2–4 colourful objects representing everyday life and local culture, such as:\n\nTraditional food and drinks.\nLocal transportation, buses, trains, bicycles or boats.\nTraditional clothing or cultural objects.\nFamous local street-life elements.\nSmall symbols associated with the destination.\n\nArrange these objects naturally in the foreground and around the landmarks.\n\n4. ARTISTIC STYLE\n\nWhimsical hand-drawn digital illustration, soft cartoon-inspired architecture, delicate ink outlines, playful proportions, simplified shapes and subtle hand-painted details.\n\nCombine flat colours with gentle shading and light textured brushwork.\n\n5. BACKGROUND & DECORATION\n\nUse a warm cream or pale pastel background with a subtle speckled paper texture.\n\nSurround the central illustration with an imperfect, flowing brushstroke border in a destination-inspired accent colour.\n\nAdd tiny decorative marks, soft clouds, little birds and organic shapes to create a playful atmosphere.\n\n6. COLOUR PALETTE\n\nChoose a unique harmonious palette inspired by the destination.\n\nUse cheerful yet sophisticated colours, with warm earthy shades, soft pastels and a few vibrant accents.\n\nNever repeat the same colour combination across different destinations.\n\n7. TYPOGRAPHY\n\nAdd the city name elegantly, either above or below the illustration.\n\nUse charming handwritten or playful editorial typography.\n\nInclude the country name in smaller lettering.\n\n8. FINAL ART DIRECTION\n\nA fusion of illustrated travel journal, whimsical children’s atlas, modern editorial artwork and vintage postcard aesthetics.\n\nSquare 1:1 composition, beautifully balanced, charming, colourful, detailed but not overcrowded.\n\nMake every destination visually unique and instantly recognisable.\n\nNo photorealism, no 3D effects, no generic landmarks, no watermarks.",
+   "text": {
+    "en": {
+     "title": "Whimsical Circular City Travel Illustration",
+     "summary": "A playful 1:1 hand-drawn editorial travel illustration framing iconic landmarks and local cultural objects inside an organic brushstroke window.",
+     "tags": [
+      "Travel Art",
+      "Hand-Drawn",
+      "Whimsical",
+      "Editorial"
+     ]
+    },
+    "zh": {
+     "title": "童趣手绘圆形视窗城市插画",
+     "summary": "在有机笔触勾勒的圆形视窗内汇集城市地标、美食与街头日常元素，呈现出轻快俏皮的手绘旅行插画。",
+     "tags": [
+      "手绘插画",
+      "城市旅行",
+      "童趣风格",
+      "视觉画报"
+     ]
+    },
+    "zh-TW": {
+     "title": "童趣手繪圓形視窗城市插畫",
+     "summary": "在有機筆觸勾勒的圓形視窗內匯集城市地標、美食與街頭日常元素，呈現出輕快俏皮的手繪旅行插畫。",
+     "tags": [
+      "手繪插畫",
+      "城市旅行",
+      "童趣風格",
+      "視覺畫報"
+     ]
+    },
+    "ko": {
+     "title": "원형 창 손그림 도시 여행화",
+     "summary": "자유로운 붓터치 테두리 안에 도시의 랜드마크와 현지 음식, 일상을 아기자기한 손그림으로 담아낸 정사각형 여행 일러스트입니다.",
+     "tags": [
+      "여행일러스트",
+      "손그림",
+      "도시문화",
+      "에디토리얼"
+     ]
+    }
+   }
+  },
+  {
+   "id": "infographics-ui-85",
+   "category": "infographics-ui",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "infographics-ui-85.webp"
+    ],
+    "poster": "infographics-ui-85-sm.webp",
+    "width": 1122,
+    "height": 1402
+   },
+   "ratio": "4:5",
+   "author": {
+    "name": "Naiknelofar788",
+    "url": "https://x.com/Naiknelofar788"
+   },
+   "sourceUrl": "https://x.com/Naiknelofar788/status/2125493004811325810",
+   "needsReference": false,
+   "preview": "Create a spectacular surreal architectural environment featuring an enormous sculptural staircase constructed from oversized rectangular stone blocks. Use brutalist architectural elements, monumental walls, geometric platforms, layered structures and dramatic architectural",
+   "complete": false,
+   "prompt": "Create a spectacular surreal architectural environment featuring an enormous sculptural staircase constructed from oversized rectangular stone blocks.\n\nUse brutalist architectural elements, monumental walls, geometric platforms, layered structures and dramatic architectural depth.\n\nIncorporate architectural details inspired by the cultural identity of [CITY, COUNTRY].\n\nThe environment should resemble an exclusive contemporary art museum or an extraordinary architectural installation.\n\n2. FASHION MODELS\n\nFeature two elegant female fashion models positioned at different heights on the monumental staircase.\n\n* One model gracefully ascending the lower staircase.\n* Another model standing confidently on an elevated architectural platform.\n* Elegant poses, sophisticated expressions and natural body proportions.\n* High-fashion runway attitude and editorial presence.\n\nDress them in avant-garde couture outfits inspired by the destination’s cultural heritage, modern fashion and contemporary luxury design.\n\nUse beautiful silhouettes, dramatic fabrics, sculptural dresses and distinctive accessories.\n\n3. SCULPTURAL ART ELEMENTS\n\nIntroduce oversized contemporary art installations integrated into the architecture.\n\nInclude one or two striking sculptural objects inspired by the destination’s artistic traditions.\n\nThe sculptures should appear monumental, mysterious and visually captivating.\n\n4. MAGAZINE ART DIRECTION\n\nAt the very top, feature enormous elegant serif typography:\n\nVOGUE\n\nUse refined editorial lettering in a sophisticated champagne-gold or warm ivory tone.\n\nPlace the country name in small, delicate uppercase lettering beneath or within the masthead.\n\nAdd minimal editorial cover lines around the composition without obstructing the models or architecture.\n\n5. PHOTOGRAPHY AND LIGHTING\n\nLuxury international fashion magazine photography.\n\n* Cinematic architectural composition.\n* Soft diffused natural lighting.\n* Subtle shadows and muted earthy tones.\n* Sophisticated grey, stone, charcoal and warm beige palette.\n* Exceptional architectural textures.\n* Editorial depth and realistic human anatomy.\n* Medium-format fashion photography aesthetic.\n\n6. FINAL PRESENTATION\n\nThe final image should look like an exclusive international Vogue fashion editorial photographed inside an extraordinary architectural installation.\n\nSurreal, sophisticated, artistic, monumental, contemporary and visually unforgettable.\n\nVertical 4:5 magazine-cover composition, photorealistic, exceptionally detailed, premium editorial quality.",
+   "text": {
+    "en": {
+     "title": "Brutalist Staircase Couture Magazine Cover",
+     "summary": "A 4:5 surreal luxury magazine cover staging two couture models on a monumental brutalist stone staircase with sculptural art installations.",
+     "tags": [
+      "Magazine Cover",
+      "Brutalist",
+      "Couture",
+      "Architecture"
+     ]
+    },
+    "zh": {
+     "title": "粗野主义巨阶高定时装杂志封面",
+     "summary": "在巨型石块粗野主义阶梯与当代雕塑装置之间，两位高定女模错落出镜，打造极具建筑张力的时尚封面。",
+     "tags": [
+      "杂志封面",
+      "粗野主义",
+      "高定时装",
+      "建筑摄影"
+     ]
+    },
+    "zh-TW": {
+     "title": "粗獷主義巨階高訂時裝雜誌封面",
+     "summary": "在巨型石塊粗獷主義階梯與當代雕塑裝置之間，兩位高訂女模錯落出鏡，打造極具建築張力的時尚封面。",
+     "tags": [
+      "雜誌封面",
+      "粗獷主義",
+      "高訂時裝",
+      "建築攝影"
+     ]
+    },
+    "ko": {
+     "title": "브루탈리즘 계단 매거진 커버",
+     "summary": "거대한 석조 브루탈리즘 계단과 현대 조각 설치물 위에 두 명의 쿠튀르 모델을 배치한 초현실 패션 매거진 커버입니다.",
+     "tags": [
+      "매거진커버",
+      "브루탈리즘",
+      "하이패션",
+      "건축화보"
+     ]
+    }
+   }
+  },
+  {
+   "id": "posters-typography-97",
+   "category": "posters-typography",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "posters-typography-97.webp"
+    ],
+    "poster": "posters-typography-97-sm.webp",
+    "width": 1024,
+    "height": 1536
+   },
+   "ratio": "2:3",
+   "author": {
+    "name": "Goodmanprotocol",
+    "url": "https://x.com/Goodmanprotocol"
+   },
+   "sourceUrl": "https://x.com/Goodmanprotocol/status/2128870427217039678",
+   "needsReference": false,
+   "preview": "VINTAGE CITY TRAVEL POSTER | RETRO ILLUSTRATED ARCHITECTURAL COLLAGE Create a stunning, highly detailed vintage European travel poster celebrating [CITY / LOCATION], inspired by mid-century European tourism advertisements, classic screen printing, and nostalgic hand-illustrated",
+   "complete": false,
+   "prompt": "VINTAGE CITY TRAVEL POSTER | RETRO ILLUSTRATED ARCHITECTURAL COLLAGE\n\nCreate a stunning, highly detailed vintage European travel poster celebrating [CITY / LOCATION], inspired by mid-century European tourism advertisements, classic screen printing, and nostalgic hand-illustrated travel artwork.\n\n1. MAIN COMPOSITION & TYPOGRAPHY\n\n- Feature the city name in enormous, bold, hand-painted vintage lettering across the upper portion.\n- Use expressive retro typography in warm cream or ivory, with subtle distressed ink texture.\n- Place the lettering against a rich, vibrant red background.\n- Add a curved decorative brushstroke beneath the city name.\n\n2. ICONIC LANDMARKS\n\nShowcase several instantly recognizable landmarks and architectural attractions of [CITY / LOCATION], arranged in an imaginative, layered architectural collage.\n\n- Include the city's most famous monuments, historic buildings, squares, fountains, and architectural symbols.\n- Position the landmarks at different depths and scales to create a visually rich composition.\n- Preserve recognizable architectural details, silhouettes, facades, columns, windows, statues, and decorative elements.\n- Make the landmarks the central focus of the artwork.\n\n3. FOREGROUND & LOCAL CHARACTER\n\nAdd charming local details that give the poster its identity:\n\n- A vintage automobile associated with the era.\n- Traditional street lamps and decorative street furniture.\n- Outdoor cafés with umbrellas, tables, and chairs.\n- Small trees, flowering branches, and decorative greenery.\n- Local statues, fountains, and subtle cultural elements.\n\n4. ARTISTIC STYLE & COLOR PALETTE\n\nUse an authentic retro illustrated travel-poster aesthetic:\n\n- Hand-drawn black ink outlines.\n- Vintage lithographic and screen-printing textures.\n- Slightly imperfect ink registration.\n- Bold, flat color blocks with minimal shading.\n- Warm cream, vivid crimson red, golden yellow, and deep charcoal black.\n- Subtle aged paper grain and distressed print imperfections.\n- Charming 1950s–1960s European tourism poster atmosphere.\n\n5. LAYOUT & PRINT FINISH\n\n- Vertical 2:3 poster composition.\n- Richly illustrated, tightly arranged architectural details.\n- Balanced visual hierarchy with large typography at the top and landmarks filling the center.\n- Cream-colored vintage paper border.\n- Crisp hand-illustrated details with an authentic antique print finish.\n- Premium collectible travel-art aesthetic.\n\nIMPORTANT: Make the city immediately recognizable through its actual landmarks and local architectural identity. Avoid generic buildings, modern photorealism, 3D rendering, gradients, contemporary graphic design, and photographic elements.\n\nFINAL RESULT: A beautiful, nostalgic, richly detailed vintage travel poster that looks like an original collectible European tourism advertisement from the golden age of travel.",
+   "text": {
+    "en": {
+     "title": "Mid-Century European Vintage Travel Poster",
+     "summary": "A nostalgic 2:3 mid-century European tourism poster featuring bold hand-painted city typography over a layered vintage architectural collage.",
+     "tags": [
+      "Vintage Poster",
+      "Travel Art",
+      "Screen Print",
+      "Architecture"
+     ]
+    },
+    "zh": {
+     "title": "复古欧洲城市建筑拼贴旅游海报",
+     "summary": "融合1950年代石版套印肌理、手绘大标题与多层城市地标建筑拼贴，重现黄金年代复古欧洲旅游海报。",
+     "tags": [
+      "复古海报",
+      "旅游广告",
+      "建筑拼贴",
+      "平版印刷"
+     ]
+    },
+    "zh-TW": {
+     "title": "復古歐洲城市建築拼貼旅遊海報",
+     "summary": "融合1950年代石版套印肌理、手繪大標題與多層城市地標建築拼貼，重現黃金年代復古歐洲旅遊海報。",
+     "tags": [
+      "復古海報",
+      "旅遊廣告",
+      "建築拼貼",
+      "平版印刷"
+     ]
+    },
+    "ko": {
+     "title": "유럽 빈티지 건축 여행 포스터",
+     "summary": "1950~60년대 석판화 질감과 대담한 손글씨 타이틀 아래 도시의 랜드마크와 카페 풍경을 층층이 엮은 복고 여행 포스터입니다.",
+     "tags": [
+      "빈티지포스터",
+      "유럽여행",
+      "건축콜라주",
+      "레트로인쇄"
+     ]
+    }
+   }
+  },
+  {
+   "id": "image-editing-29",
+   "category": "image-editing",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "image-editing-29.webp"
+    ],
+    "poster": "image-editing-29-sm.webp",
+    "width": 1254,
+    "height": 1254
+   },
+   "ratio": "1:1",
+   "author": {
+    "name": "chandrapie",
+    "url": "https://x.com/chandrapie"
+   },
+   "sourceUrl": "https://x.com/chandrapie/status/2123836134866444794",
+   "needsReference": false,
+   "preview": "ChatGPT Images 2.6 prompt 👇 A cinematic fashion editorial portrait captured on a 35mm motion picture camera — an intimate square-format medium three-quarter profile shot of an exceptionally handsome, cool young East Asian man in his mid-20s, standing against a clean off-white",
+   "complete": false,
+   "prompt": "ChatGPT Images 2.6  prompt 👇\n\nA cinematic fashion editorial portrait captured on a 35mm motion picture camera — an intimate square-format medium three-quarter profile shot of an exceptionally handsome, cool young East Asian man in his mid-20s, standing against a clean off-white studio wall, showing his complete upper-body silhouette and posture.\n\nFramed from the waist up at a natural 70-degree three-quarter angle: his body and broad shoulders are angled toward the side, with his left arm folded across his waist and his right forearm raised to hold a thin white cigarette casually between his long, elegant fingers. His head is turned in three-quarter profile gazing coolly into the distance, showcasing his sculpted facial contours, sharp jawline, high nose bridge, and a subtle beauty mark beneath his eye.\n\nHis textured, messy jet-black hair falls in loose layers across his forehead. He wears vintage round thin-wire glasses with both lenses visible in perspective, accented by a delicate silver chain dangling along his neck, carrying an effortless, aloof, bad-boy expression with a faint half-smirk.\n\nHe wears a sleek, fitted dark charcoal-black luxury half-zip knit sweater with the zipper partially open, cleanly outlining his athletic broad shoulders, chest, and arms without any bulky outer coat.\n\nThe setting is a minimalist studio with an even light background. Balanced directional key lighting sculpts his entire upper-body silhouette, jawline, and hands with crisp, flattering depth.\n\nCaptured on an 85mm prime lens at f/2.0. Natural human skin with fine pores, biological subsurface scattering, tactile knit texture, and fine 35mm film grain — photographed on real film, never CGI, never plastic, never 3D render.",
+   "text": {
+    "en": {
+     "title": "35mm Film Studio Portrait with Glasses",
+     "summary": "A 35mm film square fashion portrait of a cool young East Asian man in thin round wire glasses and a charcoal half-zip knit sweater.",
+     "tags": [
+      "35mm Film",
+      "Men's Editorial",
+      "Studio Portrait",
+      "Minimalist"
+     ]
+    },
+    "zh": {
+     "title": "35mm胶片圆框眼镜男装棚拍",
+     "summary": "以35mm电影胶片颗粒与85mm定焦质感，刻画佩戴细框圆眼镜与深灰半拉链针织衫的清冷男装棚拍人像。",
+     "tags": [
+      "胶片人像",
+      "男装时尚",
+      "棚拍肖像",
+      "复古眼镜"
+     ]
+    },
+    "zh-TW": {
+     "title": "35mm底片圓框眼鏡男裝棚拍",
+     "summary": "以35mm電影底片顆粒與85mm定焦質感，刻畫配戴細框圓眼鏡與深灰半拉鍊針織衫的清冷男裝棚拍人像。",
+     "tags": [
+      "底片人像",
+      "男裝時尚",
+      "棚拍肖像",
+      "復古眼鏡"
+     ]
+    },
+    "ko": {
+     "title": "35mm 필름 안경 남성 화보",
+     "summary": "35mm 필름 입자와 85mm 렌즈 감성으로 얇은 둥근 안경과 차콜 하프집 니트를 입은 남성을 담은 미니멀 패션 화보입니다.",
+     "tags": [
+      "35mm필름",
+      "남성화보",
+      "스튜디오인물",
+      "미니멀"
+     ]
+    }
+   }
+  },
+  {
+   "id": "posters-typography-98",
+   "category": "posters-typography",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "posters-typography-98.webp"
+    ],
+    "poster": "posters-typography-98-sm.webp",
+    "width": 900,
+    "height": 1600
+   },
+   "ratio": "9:16",
+   "author": {
+    "name": "AaqibVx",
+    "url": "https://x.com/AaqibVx"
+   },
+   "sourceUrl": "https://x.com/AaqibVx/status/2132065423478981035",
+   "needsReference": false,
+   "preview": "# THE TROPICAL ICON — ULTRA-PREMIUM 8K CINEMATIC WALLPAPER Transform the man in the reference photograph into an extraordinary, iconic luxury fashion editorial portrait. The final image must look like a breathtaking 8K professional photograph captured for an elite international",
+   "complete": false,
+   "prompt": "# THE TROPICAL ICON — ULTRA-PREMIUM 8K CINEMATIC WALLPAPER\n\nTransform the man in the reference photograph into an extraordinary, iconic luxury fashion editorial portrait. The final image must look like a breathtaking 8K professional photograph captured for an elite international fashion magazine.\n\n### 1. FACE & IDENTITY — ABSOLUTE PRIORITY\nPreserve the exact original facial identity of the man. Maintain his natural facial proportions, eyes, nose, lips, jawline, skin tone and recognizable features. No face replacement, no artificial beautification, no exaggerated facial modifications. Keep realistic skin texture and natural details.\n\n### 2. HAIRSTYLE & GROOMING\nMaintain his naturally thick, dark, voluminous curly hairstyle, but refine it into a perfectly styled, effortlessly attractive look. Keep his original beard identity with clean, realistic grooming.\n\n### 3. FASHION — SIGNATURE LUXURY\nReplace the bright orange tropical shirt with a sophisticated premium deep burgundy open-collar designer shirt, featuring subtle luxury detailing and a beautifully tailored fit. Pair it with elegant black tailored trousers. Add premium gold-frame sunglasses with realistic dark lenses. Every clothing detail should look exceptionally realistic and expensive.\n\n### 4. POSE & ATTITUDE\nCreate a confident, effortlessly stylish editorial pose. Slightly angled shoulders, relaxed posture, one hand casually positioned near the pocket. His head should be naturally straight, with a subtle confident expression. The overall attitude should communicate timeless confidence, elegance and star power.\n\n### 5. BACKGROUND & ENVIRONMENT\nCreate a stunning minimalist architectural background featuring a rich deep emerald-green textured wall with subtle natural shadows and sophisticated visual depth. Add a soft cinematic sunlight gradient for a premium editorial atmosphere. Keep the background clean, uncluttered and visually striking.\n\n### 6. CINEMATIC LIGHTING\nProfessional luxury fashion photography lighting, beautifully controlled highlights, realistic shadows, natural skin tones, subtle golden rim lighting, exceptional contrast and sophisticated colour grading.\n\n### 7. PHOTOGRAPHIC QUALITY\nUltra-photorealistic, true 8K UHD quality, extremely detailed facial features, realistic hair strands, visible fabric texture, premium lens rendering, sharp subject focus, professional colour science, high dynamic range, cinematic depth, flawless composition.\n\n### 8. WALLPAPER COMPOSITION\nVertical 9:16 composition, perfectly balanced framing, subject positioned elegantly in the frame, beautiful negative space, premium smartphone wallpaper aesthetics. The image must remain crisp, detailed and visually impressive even on a large 8K display.\n\n**FINAL VISION:** An unforgettable luxury fashion icon portrait — sophisticated, masculine, stylish, cinematic, timeless and extraordinarily realistic. No cartoon appearance, no CGI look, no plastic skin, no distorted anatomy, no text, no watermark. Create a genuine photographic masterpiece.",
+   "text": {
+    "en": {
+     "title": "Burgundy Shirt Emerald Wall Luxury Wallpaper",
+     "summary": "An ultra-photorealistic 9:16 men's luxury fashion portrait styling a reference subject in a deep burgundy shirt against an emerald-green wall.",
+     "tags": [
+      "Men's Fashion",
+      "Wallpaper",
+      "Luxury Editorial",
+      "Portrait"
+     ]
+    },
+    "zh": {
+     "title": "酒红衬衫绿墙高定男装壁纸",
+     "summary": "精准保留参考男士容貌与卷发，换装深酒红开领衬衫与金框墨镜，在祖母绿极简墙面前呈现9:16奢华大片。",
+     "tags": [
+      "男装大片",
+      "手机壁纸",
+      "人像换装",
+      "奢华质感"
+     ]
+    },
+    "zh-TW": {
+     "title": "酒紅襯衫綠牆高訂男裝桌布",
+     "summary": "精準保留參考男士容貌與捲髮，換裝深酒紅開領襯衫與金框墨鏡，在祖母綠極簡牆面前呈現9:16奢華大片。",
+     "tags": [
+      "男裝大片",
+      "手機桌布",
+      "人像換裝",
+      "奢華質感"
+     ]
+    },
+    "ko": {
+     "title": "버건디 셔츠 럭셔리 남성 화보",
+     "summary": "참고 남성의 얼굴을 그대로 살려 딥 버건디 셔츠와 골드 선글라스를 매치하고 에메랄드빛 벽 앞에서 완성한 9:16 럭셔리 화보입니다.",
+     "tags": [
+      "남성패션",
+      "모바일배경",
+      "럭셔리화보",
+      "인물편집"
+     ]
+    }
+   }
+  },
+  {
+   "id": "posters-typography-99",
+   "category": "posters-typography",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "posters-typography-99.webp"
+    ],
+    "poster": "posters-typography-99-sm.webp",
+    "width": 1086,
+    "height": 1448
+   },
+   "ratio": "3:4",
+   "author": {
+    "name": "abs_crea8or",
+    "url": "https://x.com/abs_crea8or"
+   },
+   "sourceUrl": "https://x.com/abs_crea8or/status/2129981136222695575",
+   "needsReference": true,
+   "preview": "Use my uploaded photograph as the ONLY facial identity and appearance reference. Create an ultra-realistic, high-end men's fashion editorial photograph inspired by the reference image, combining luxury winter streetwear photography with bold, contemporary graphic design. -",
+   "complete": false,
+   "prompt": "Use my uploaded photograph as the ONLY facial identity and appearance reference. Create an ultra-realistic, high-end men's fashion editorial photograph inspired by the reference image, combining luxury winter streetwear photography with bold, contemporary graphic design.\n\n- Preserve my exact facial identity, facial structure, skin tone, eyes, nose, lips, ears, and natural facial proportions.\n- Maintain my natural age and realistic skin texture.\n- Do not beautify, reshape, retouch excessively, or change my identity.\n- Keep my hairstyle natural and consistent with my reference photograph.\n- The final subject must clearly look like the same person in my uploaded photograph.\n\nDress me in a premium oversized winter streetwear outfit:\n\n- Long, oversized black wool overcoat with a luxurious structured silhouette.\n- Cream-colored textured knitted sweater underneath.\n- Relaxed-fit black wide-leg tailored trousers.\n- Black-and-white premium low-top sneakers.\n- Dark charcoal or black knitted beanie.\n- Minimal accessories for a clean, sophisticated appearance.\n\nThe outfit should look fashionable, naturally fitted, and editorial-ready.\n\n- Full-body standing fashion pose.\n- One hand casually placed inside the trouser pocket.\n- The other hand slightly raised near the chest in a relaxed natural gesture.\n- One leg positioned slightly forward with a subtle crossed-leg stance.\n- Relaxed shoulders and confident posture.\n- Direct eye contact with the camera.\n- Natural, calm, confident facial expression.\n\nPlace me outside a sophisticated modern European architectural building.\n\nInclude:\n\n- Grey stone building facade.\n- Large dark-framed architectural windows.\n- Broad stone steps.\n- Elegant urban pavement.\n- A few scattered autumn leaves on the ground.\n- Natural overcast daylight with soft shadows.\n\nThe environment should feel like a luxury street-style fashion photoshoot in an upscale city.\n\nAdd bold, oversized, hand-painted neon-yellow brushstroke graphics across the composition.\n\n- Create large dynamic looping brushstroke shapes behind and around the subject.\n- Allow some yellow strokes to overlap the foreground without obscuring the face.\n- Add the year 2027 in large, elegant black handwritten script on a prominent yellow brushstroke banner across the middle-right portion of the image.\n- Place the small uppercase text AI TRENDS in white at the top-left corner.\n- Add a short yellow underline beneath AI TRENDS.\n- Keep all typography clean, sharp, correctly spelled, and professionally positioned.\n\n- Vertical 3:4 aspect ratio.\n- Full-body composition with the entire outfit and sneakers visible.\n- Subject positioned centrally.\n- Eye-level fashion photography perspective.\n- Natural perspective and realistic body proportions.\n- Professional DSLR photography.\n- 50mm lens aesthetic.\n- Sharp focus on the subject with realistic architectural details.\n- Balanced negative space for graphic elements.\n\n- Soft natural daylight.\n- Realistic skin tones and fabric textures.\n- Detailed wool, knitwear, and trouser materials.\n- Natural shadows and highlights.\n- Premium fashion-magazine color grading.\n- Ultra-photorealistic finish.\n- High-resolution professional commercial photography.\n\nThe final image should resemble a premium fashion campaign poster created by a professional fashion photographer and graphic designer.\n\nVisual keywords: Luxury streetwear, urban fashion editorial, oversized winter coat, bold neon-yellow brushstrokes, modern typography, 2027 fashion campaign, contemporary graphic design, premium magazine aesthetic.\n\nIMPORTANT: Prioritize facial identity preservation, realistic anatomy, accurate outfit details, and clean graphic composition. Do not crop the shoes, distort the hands, introduce extra limbs, or allow graphic elements to obscure the subject's face.",
+   "text": {
+    "en": {
+     "title": "Winter Streetwear Neon Brushstroke Campaign Poster",
+     "summary": "A 3:4 luxury men's winter streetwear editorial outside European stone architecture overlaid with dynamic neon-yellow brushstrokes and 2027 typography.",
+     "tags": [
+      "Winter Streetwear",
+      "Graphic Poster",
+      "Neon Accents",
+      "Editorial"
+     ]
+    },
+    "zh": {
+     "title": "霓虹黄笔触冬日街头风潮牌海报",
+     "summary": "保留参考人物真实面部，在欧式石材建筑前身穿黑色长款大衣，并叠加醒目霓虹黄手绘笔触与2027主题排版。",
+     "tags": [
+      "冬日潮牌",
+      "笔触排版",
+      "街头大片",
+      "人像海报"
+     ]
+    },
+    "zh-TW": {
+     "title": "霓虹黃筆觸冬日街頭風潮牌海報",
+     "summary": "保留參考人物真實面部，在歐式石材建築前身穿黑色長版大衣，並疊加醒目霓虹黃手繪筆觸與2027主題排版。",
+     "tags": [
+      "冬日潮牌",
+      "筆觸排版",
+      "街頭大片",
+      "人像海報"
+     ]
+    },
+    "ko": {
+     "title": "네온 브러시 겨울 스트릿 포스터",
+     "summary": "참고 인물의 얼굴을 유지한 채 유럽 석조 건물 앞 오버사이즈 겨울 코트 룩에 네온 옐로 붓터치와 2027 타이포를 더한 화보 포스터입니다.",
+     "tags": [
+      "겨울스트릿",
+      "그래픽포스터",
+      "네온포인트",
+      "에디토리얼"
      ]
     }
    }

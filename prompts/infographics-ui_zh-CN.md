@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.6-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.6 提示词" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-476_cases-111111)](../README_zh-CN.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-504_cases-111111)](../README_zh-CN.md#menu)
 [![Try GPT Image 2.6 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.6-on_APIKO-4F46E5)](https://apiko.app/zh/models/gpt-image-2.6-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=model_try)
 [![GPT Image 2.6 API docs](https://img.shields.io/badge/GPT_Image_2.6-API_docs-111111)](https://apiko.app/zh/docs/api-manual/image-series/gpt-image-2.6-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 📊 信息图与界面 · Awesome GPT Image 2.6 提示词
 
-[← 返回 README](../README_zh-CN.md) · 本页共 69 条。提示词保持原文，未翻译。
+[← 返回 README](../README_zh-CN.md) · 本页共 77 条。提示词保持原文，未翻译。
 
 > 图解、时间线、菜谱卡、幻灯片和 App 界面，标签都写明。
 
@@ -89,9 +89,17 @@
 - [梦幻复古微缩欧洲绘本城市](#infographics-ui-75)
 - [数学代码风概念字标矢量四宫格](#infographics-ui-76)
 - [伊斯坦布尔丝网版画复古旅行海报](#infographics-ui-77)
+- [照片与扁平手绘分屏海报](#infographics-ui-78)
+- [微缩圣诞城市复古旅行插画](#infographics-ui-79)
+- [时尚美妆杂志妆容解析信息图](#infographics-ui-80)
+- [三色套印木刻城市旅行海报](#infographics-ui-81)
+- [日系手绘动画风纽约旅行插画](#infographics-ui-82)
+- [暖调复古丝网剪纸风扁平插画](#infographics-ui-83)
+- [童趣手绘圆形视窗城市插画](#infographics-ui-84)
+- [粗野主义巨阶高定时装杂志封面](#infographics-ui-85)
 
 <a id="infographics-ui-01"></a>
-### 294. 全自动咖啡机工作流程图
+### 314. 全自动咖啡机工作流程图
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#explain-a-process-visually) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-01#infographics-ui-01)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#explain-a-process-visually)
 
@@ -108,7 +116,7 @@ I'd like to understand technically and visually the flow.
 ```
 
 <a id="infographics-ui-02"></a>
-### 295. 农夫市集手机 App 界面
+### 315. 农夫市集手机 App 界面
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#create-an-interface-preview) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-02#infographics-ui-02)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#create-an-interface-preview)
 
@@ -127,7 +135,7 @@ Place the UI mockup in an iPhone frame.
 ```
 
 <a id="infographics-ui-03"></a>
-### 296. 高中生物：细胞呼吸图解
+### 316. 高中生物：细胞呼吸图解
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#create-scientific-and-educational-visuals) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-03#infographics-ui-03)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#create-scientific-and-educational-visuals)
 
@@ -148,7 +156,7 @@ Avoid tiny text, extra decoration, or anything that makes the diagram hard to un
 ```
 
 <a id="infographics-ui-04"></a>
-### 297. 融资路演「市场机会」幻灯片
+### 317. 融资路演「市场机会」幻灯片
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#build-slides-diagrams-and-charts) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-04#infographics-ui-04)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#build-slides-diagrams-and-charts)
 
@@ -179,7 +187,7 @@ Avoid clip art, stock photography, gradients, shadows, decorative elements, or a
 ```
 
 <a id="infographics-ui-06"></a>
-### 298. 三步菜谱卡·均匀棚拍光
+### 318. 三步菜谱卡·均匀棚拍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-06#infographics-ui-06)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-86)
 
@@ -192,7 +200,7 @@ three-step recipe card, even diffused studio light, 85mm lens, shallow depth of 
 ```
 
 <a id="infographics-ui-07"></a>
-### 299. 时间线信息图·雾气轮廓光
+### 319. 时间线信息图·雾气轮廓光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-07#infographics-ui-07)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-87)
 
@@ -205,7 +213,7 @@ timeline infographic, volumetric fog with rim light, 85mm lens, shallow depth of
 ```
 
 <a id="infographics-ui-08"></a>
-### 300. 科学剖面图·柔和窗光
+### 320. 科学剖面图·柔和窗光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-08#infographics-ui-08)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-88)
 
@@ -218,7 +226,7 @@ scientific cross-section, soft window light, 85mm lens, shallow depth of field, 
 ```
 
 <a id="infographics-ui-09"></a>
-### 301. 图标对比图表·硬朗主光
+### 321. 图标对比图表·硬朗主光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-09#infographics-ui-09)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-89)
 
@@ -231,7 +239,7 @@ comparison chart with icons, hard directional key light with subtle fill, film g
 ```
 
 <a id="infographics-ui-11"></a>
-### 302. 三步菜谱卡·暗调氛围光
+### 322. 三步菜谱卡·暗调氛围光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-11#infographics-ui-11)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-91)
 
@@ -244,7 +252,7 @@ three-step recipe card, moody low-key lighting, isometric 3D render look, 3:4 co
 ```
 
 <a id="infographics-ui-12"></a>
-### 303. 时间线信息图·均匀棚拍光
+### 323. 时间线信息图·均匀棚拍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-12#infographics-ui-12)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-92)
 
@@ -257,7 +265,7 @@ timeline infographic, even diffused studio light, isometric 3D render look, 4:5 
 ```
 
 <a id="infographics-ui-13"></a>
-### 304. 科学剖面图·雾气轮廓光
+### 324. 科学剖面图·雾气轮廓光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-13#infographics-ui-13)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-93)
 
@@ -270,7 +278,7 @@ scientific cross-section, volumetric fog with rim light, isometric 3D render loo
 ```
 
 <a id="infographics-ui-14"></a>
-### 305. 图标对比图表·柔和窗光
+### 325. 图标对比图表·柔和窗光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-14#infographics-ui-14)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-94)
 
@@ -283,7 +291,7 @@ comparison chart with icons, soft window light, top-down flat lay, 16:9 composit
 ```
 
 <a id="infographics-ui-16"></a>
-### 306. 三步菜谱卡·黄金时刻逆光
+### 326. 三步菜谱卡·黄金时刻逆光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-16#infographics-ui-16)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-96)
 
@@ -296,7 +304,7 @@ three-step recipe card, golden hour backlight, wide angle, architectural composi
 ```
 
 <a id="infographics-ui-17"></a>
-### 307. 时间线信息图·暗调氛围光
+### 327. 时间线信息图·暗调氛围光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-17#infographics-ui-17)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-97)
 
@@ -309,7 +317,7 @@ timeline infographic, moody low-key lighting, wide angle, architectural composit
 ```
 
 <a id="infographics-ui-18"></a>
-### 308. 科学剖面图·均匀棚拍光
+### 328. 科学剖面图·均匀棚拍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-18#infographics-ui-18)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-98)
 
@@ -322,7 +330,7 @@ scientific cross-section, even diffused studio light, wide angle, architectural 
 ```
 
 <a id="infographics-ui-21"></a>
-### 309. 三步菜谱卡·硬朗主光
+### 329. 三步菜谱卡·硬朗主光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-21#infographics-ui-21)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-101)
 
@@ -335,7 +343,7 @@ three-step recipe card, hard directional key light with subtle fill, 85mm lens, 
 ```
 
 <a id="infographics-ui-22"></a>
-### 310. 时间线信息图·黄金时刻逆光
+### 330. 时间线信息图·黄金时刻逆光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-22#infographics-ui-22)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-102)
 
@@ -348,7 +356,7 @@ timeline infographic, golden hour backlight, 85mm lens, shallow depth of field, 
 ```
 
 <a id="infographics-ui-23"></a>
-### 311. 科学剖面图·暗调氛围光
+### 331. 科学剖面图·暗调氛围光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-23#infographics-ui-23)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-103)
 
@@ -361,7 +369,7 @@ scientific cross-section, moody low-key lighting, 85mm lens, shallow depth of fi
 ```
 
 <a id="infographics-ui-26"></a>
-### 312. 三步菜谱卡·柔和窗光
+### 332. 三步菜谱卡·柔和窗光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-26#infographics-ui-26)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-106)
 
@@ -374,7 +382,7 @@ three-step recipe card, soft window light, isometric 3D render look, 16:9 compos
 ```
 
 <a id="infographics-ui-27"></a>
-### 313. 时间线信息图·硬朗主光
+### 333. 时间线信息图·硬朗主光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-27#infographics-ui-27)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-107)
 
@@ -387,7 +395,7 @@ timeline infographic, hard directional key light with subtle fill, isometric 3D 
 ```
 
 <a id="infographics-ui-28"></a>
-### 314. 科学剖面图·黄金时刻逆光
+### 334. 科学剖面图·黄金时刻逆光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-28#infographics-ui-28)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-108)
 
@@ -400,7 +408,7 @@ scientific cross-section, golden hour backlight, isometric 3D render look, 1:1 c
 ```
 
 <a id="infographics-ui-29"></a>
-### 315. 图标对比图表·暗调氛围光
+### 335. 图标对比图表·暗调氛围光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-29#infographics-ui-29)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-109)
 
@@ -413,7 +421,7 @@ comparison chart with icons, moody low-key lighting, top-down flat lay, 3:4 comp
 ```
 
 <a id="infographics-ui-31"></a>
-### 316. 三步菜谱卡·雾气轮廓光
+### 336. 三步菜谱卡·雾气轮廓光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-31#infographics-ui-31)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-111)
 
@@ -426,7 +434,7 @@ three-step recipe card, volumetric fog with rim light, wide angle, architectural
 ```
 
 <a id="infographics-ui-32"></a>
-### 317. 时间线信息图·柔和窗光
+### 337. 时间线信息图·柔和窗光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-32#infographics-ui-32)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-112)
 
@@ -439,7 +447,7 @@ timeline infographic, soft window light, wide angle, architectural composition, 
 ```
 
 <a id="infographics-ui-33"></a>
-### 318. 卷积神经网络（CNN）结构示意图
+### 338. 卷积神经网络（CNN）结构示意图
 
 作者 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-33#infographics-ui-33)** · [原帖](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/ai-computing/cnn-architecture-en.jpg)
 
@@ -456,7 +464,7 @@ Style: journal-style schematic diagram. Clean flat vector graphics on a white ba
 ```
 
 <a id="infographics-ui-34"></a>
-### 319. 六步数据标注与质量检验流程图
+### 339. 六步数据标注与质量检验流程图
 
 作者 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-34#infographics-ui-34)** · [原帖](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/ai-computing/data-annotation-pipeline-en.jpg)
 
@@ -479,7 +487,7 @@ Style: journal-style experimental workflow figure. Clean flat vector icons on a 
 ```
 
 <a id="infographics-ui-35"></a>
-### 320. 连续流化学反应装置科研插图
+### 340. 连续流化学反应装置科研插图
 
 作者 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-35#infographics-ui-35)** · [原帖](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/chemistry-instruments/continuous-flow-chemistry-en.jpg)
 
@@ -502,7 +510,7 @@ Style: journal-style scientific illustration. Clean semi-realistic vector illust
 ```
 
 <a id="infographics-ui-36"></a>
-### 321. Suzuki 交叉偶联催化循环图
+### 341. Suzuki 交叉偶联催化循环图
 
 作者 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-36#infographics-ui-36)** · [原帖](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/chemistry-instruments/cross-coupling-cycle-en.jpg)
 
@@ -522,7 +530,7 @@ Style: journal-style schematic diagram. Clean flat vector graphics on a white ba
 ```
 
 <a id="infographics-ui-37"></a>
-### 322. 碳捕集与地下封存（CCS）剖面图解
+### 342. 碳捕集与地下封存（CCS）剖面图解
 
 作者 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-37#infographics-ui-37)** · [原帖](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/earth-environment/carbon-capture-storage-en.jpg)
 
@@ -545,7 +553,7 @@ Style: journal-style scientific illustration. Clean semi-realistic vector illust
 ```
 
 <a id="infographics-ui-38"></a>
-### 323. 全球碳循环过程剖面示意图
+### 343. 全球碳循环过程剖面示意图
 
 作者 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-38#infographics-ui-38)** · [原帖](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/earth-environment/carbon-cycle-en.jpg)
 
@@ -561,7 +569,7 @@ Style: journal-style scientific illustration. Clean semi-realistic vector illust
 ```
 
 <a id="infographics-ui-39"></a>
-### 324. 自动驾驶感知—决策—控制架构图
+### 344. 自动驾驶感知—决策—控制架构图
 
 作者 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-39#infographics-ui-39)** · [原帖](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/engineering-systems/autonomous-driving-stack-en.jpg)
 
@@ -580,7 +588,7 @@ Style: journal-style schematic diagram. Clean flat vector graphics on a white ba
 ```
 
 <a id="infographics-ui-40"></a>
-### 325. 斜拉桥结构健康监测系统示意图
+### 345. 斜拉桥结构健康监测系统示意图
 
 作者 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-40#infographics-ui-40)** · [原帖](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/engineering-systems/bridge-health-monitoring-en.jpg)
 
@@ -602,7 +610,7 @@ Style: journal-style scientific illustration. Clean semi-realistic vector illust
 ```
 
 <a id="infographics-ui-41"></a>
-### 326. 小鼠肿瘤实验：分组、给药与取材流程
+### 346. 小鼠肿瘤实验：分组、给药与取材流程
 
 作者 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-41#infographics-ui-41)** · [原帖](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/experimental-workflow/mouse-model-dosing-en.jpg)
 
@@ -623,7 +631,7 @@ Style: journal-style experimental workflow figure. Clean flat vector icons on a 
 ```
 
 <a id="infographics-ui-42"></a>
-### 327. 16S rRNA 菌群测序流程图
+### 347. 16S rRNA 菌群测序流程图
 
 作者 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-42#infographics-ui-42)** · [原帖](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/experimental-workflow/16s-microbiome-en.jpg)
 
@@ -645,7 +653,7 @@ Style: journal-style experimental workflow figure. Clean flat vector icons on a 
 ```
 
 <a id="infographics-ui-43"></a>
-### 328. CAR-T 细胞靶向实体瘤作用图解
+### 348. CAR-T 细胞靶向实体瘤作用图解
 
 作者 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-43#infographics-ui-43)** · [原帖](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/graphical-abstract/car-t-solid-tumor-en.jpg)
 
@@ -664,7 +672,7 @@ Style: journal graphical-abstract illustration. Soft semi-realistic medical illu
 ```
 
 <a id="infographics-ui-44"></a>
-### 329. 抗体偶联药物（ADC）杀伤肿瘤机制图
+### 349. 抗体偶联药物（ADC）杀伤肿瘤机制图
 
 作者 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-44#infographics-ui-44)** · [原帖](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/graphical-abstract/antibody-drug-conjugate-en.jpg)
 
@@ -686,7 +694,7 @@ Style: journal graphical-abstract illustration. Soft semi-realistic medical illu
 ```
 
 <a id="infographics-ui-45"></a>
-### 330. 骨修复 3D 打印组织工程支架图解
+### 350. 骨修复 3D 打印组织工程支架图解
 
 作者 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-45#infographics-ui-45)** · [原帖](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/materials-energy/3d-printed-scaffold-en.jpg)
 
@@ -707,7 +715,7 @@ Style: journal-style scientific illustration. Clean semi-realistic vector illust
 ```
 
 <a id="infographics-ui-46"></a>
-### 331. 六步扣式电池实验室组装流程图
+### 351. 六步扣式电池实验室组装流程图
 
 作者 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-46#infographics-ui-46)** · [原帖](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/materials-energy/coin-cell-assembly-en.jpg)
 
@@ -730,7 +738,7 @@ Style: journal-style experimental workflow figure. Clean flat vector icons on a 
 ```
 
 <a id="infographics-ui-47"></a>
-### 332. 健康大脑与阿尔茨海默病大脑对比图
+### 352. 健康大脑与阿尔茨海默病大脑对比图
 
 作者 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-47#infographics-ui-47)** · [原帖](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/medical-illustration/alzheimers-brain-en.jpg)
 
@@ -748,7 +756,7 @@ Style: journal graphical-abstract illustration. Soft semi-realistic medical illu
 ```
 
 <a id="infographics-ui-48"></a>
-### 333. 肺泡与毛细血管气体交换插图
+### 353. 肺泡与毛细血管气体交换插图
 
 作者 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-48#infographics-ui-48)** · [原帖](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/medical-illustration/alveolar-gas-exchange-en.jpg)
 
@@ -765,7 +773,7 @@ Style: journal-style scientific illustration. Clean semi-realistic vector illust
 ```
 
 <a id="infographics-ui-49"></a>
-### 334. C3 与 C4 植物叶片光合作用对比
+### 354. C3 与 C4 植物叶片光合作用对比
 
 作者 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-49#infographics-ui-49)** · [原帖](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/plant-agriculture/c3-vs-c4-photosynthesis-en.jpg)
 
@@ -785,7 +793,7 @@ Style: journal-style scientific illustration. Clean semi-realistic vector illust
 ```
 
 <a id="infographics-ui-50"></a>
-### 335. 随机区组田间试验小区布局图
+### 355. 随机区组田间试验小区布局图
 
 作者 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-50#infographics-ui-50)** · [原帖](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/plant-agriculture/field-trial-rcbd-en.jpg)
 
@@ -801,7 +809,7 @@ Style: journal-style schematic diagram. Clean flat vector graphics on a white ba
 ```
 
 <a id="infographics-ui-51"></a>
-### 336. 从实验室到临床的转化研究路径
+### 356. 从实验室到临床的转化研究路径
 
 作者 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-51#infographics-ui-51)** · [原帖](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/research-design/bench-to-bedside-en.jpg)
 
@@ -820,7 +828,7 @@ Style: journal-style schematic diagram. Clean flat vector graphics on a white ba
 ```
 
 <a id="infographics-ui-52"></a>
-### 337. 回顾性病例对照研究设计示意图
+### 357. 回顾性病例对照研究设计示意图
 
 作者 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-52#infographics-ui-52)** · [原帖](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/research-design/case-control-design-en.jpg)
 
@@ -839,7 +847,7 @@ Style: journal-style schematic diagram. Clean flat vector graphics on a white ba
 ```
 
 <a id="infographics-ui-53"></a>
-### 338. cGAS-STING 先天免疫通路图
+### 358. cGAS-STING 先天免疫通路图
 
 作者 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-53#infographics-ui-53)** · [原帖](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/signaling-pathway/cgas-sting-en.jpg)
 
@@ -862,7 +870,7 @@ Style: journal-style scientific schematic. Clean flat vector illustration on a w
 ```
 
 <a id="infographics-ui-54"></a>
-### 339. 细胞自噬调控与囊泡演化通路图
+### 359. 细胞自噬调控与囊泡演化通路图
 
 作者 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-54#infographics-ui-54)** · [原帖](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/signaling-pathway/autophagy-en.jpg)
 
@@ -883,7 +891,7 @@ Style: journal-style scientific schematic. Clean flat vector illustration on a w
 ```
 
 <a id="infographics-ui-55"></a>
-### 340. ADDIE 教学设计五阶段循环模型
+### 360. ADDIE 教学设计五阶段循环模型
 
 作者 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-55#infographics-ui-55)** · [原帖](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/social-science/addie-model-en.jpg)
 
@@ -903,7 +911,7 @@ Style: journal-style schematic diagram. Clean flat vector graphics on a white ba
 ```
 
 <a id="infographics-ui-56"></a>
-### 341. AI 赋能教育三层架构示意图
+### 361. AI 赋能教育三层架构示意图
 
 作者 [@Yila-AI (CC BY 4.0)](https://github.com/Yila-AI/awesome-scientific-figure-prompts) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-56#infographics-ui-56)** · [原帖](https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/social-science/ai-enabled-education-framework-en.jpg)
 
@@ -925,7 +933,7 @@ Style: journal-style schematic diagram. Clean flat vector graphics on a white ba
 ```
 
 <a id="infographics-ui-57"></a>
-### 342. 极简建筑摄影与留白杂志风海报
+### 362. 极简建筑摄影与留白杂志风海报
 
 作者 [@Maercihh](https://x.com/Maercihh) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-57#infographics-ui-57)** · [原帖](https://x.com/Maercihh/status/2127394792141476137)
 
@@ -1039,7 +1047,7 @@ Style: journal-style schematic diagram. Clean flat vector graphics on a white ba
 ```
 
 <a id="infographics-ui-58"></a>
-### 343. 浅色调抽象几何视觉识别海报
+### 363. 浅色调抽象几何视觉识别海报
 
 作者 [@Ziha_ai](https://x.com/Ziha_ai) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-58#infographics-ui-58)** · [原帖](https://x.com/Ziha_ai/status/2122922665958899970)
 
@@ -1158,7 +1166,7 @@ Make it quality for the frame printing 50x70 centimeters
 ```
 
 <a id="infographics-ui-59"></a>
-### 344. 阳光街头戴复古绿耳机的 35mm 街拍人像
+### 364. 阳光街头戴复古绿耳机的 35mm 街拍人像
 
 作者 [@johnAGI168](https://x.com/johnAGI168) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-59#infographics-ui-59)** · [原帖](https://x.com/johnAGI168/status/2118581030781382805)
 
@@ -1179,7 +1187,7 @@ Shot on a 35mm prime lens at f/2.2 with gentle highlight halation and fine organ
 ```
 
 <a id="infographics-ui-60"></a>
-### 345. 三色丝网印刷秋日旅行风情海报
+### 365. 三色丝网印刷秋日旅行风情海报
 
 作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-60#infographics-ui-60)** · [原帖](https://x.com/Goodmanprotocol/status/2126526376518033542)
 
@@ -1251,7 +1259,7 @@ FINAL RESULT: An authentic, minimalist, three-ink autumn travel poster that capt
 ```
 
 <a id="infographics-ui-61"></a>
-### 346. 冰雪水花环绕的冬日奢华饮品 3D 广告
+### 366. 冰雪水花环绕的冬日奢华饮品 3D 广告
 
 作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-61#infographics-ui-61)** · [原帖](https://x.com/Goodmanprotocol/status/2125636346048053529)
 
@@ -1342,7 +1350,7 @@ Important: Maintain a clear visual hierarchy. The product must remain the hero, 
 ```
 
 <a id="infographics-ui-62"></a>
-### 347. 2×2 复古拍立得城市旅行手账拼贴
+### 367. 2×2 复古拍立得城市旅行手账拼贴
 
 作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-62#infographics-ui-62)** · [原帖](https://x.com/Naiknelofar788/status/2128720834676359525)
 
@@ -1391,7 +1399,7 @@ Vertical 4:5 composition, high-resolution, realistic travel photography.
 ```
 
 <a id="infographics-ui-63"></a>
-### 348. 炭黑与朱红双色日常街角旅行海报
+### 368. 炭黑与朱红双色日常街角旅行海报
 
 作者 [@Ziha_ai](https://x.com/Ziha_ai) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-63#infographics-ui-63)** · [原帖](https://x.com/Ziha_ai/status/2127241926969872799)
 
@@ -1424,7 +1432,7 @@ Keep signs and inscriptions blank. No other lettering, logos, borders, signature
 ```
 
 <a id="infographics-ui-64"></a>
-### 349. 2×2“几何灵魂图解”灭绝事件概念图谱
+### 369. 2×2“几何灵魂图解”灭绝事件概念图谱
 
 作者 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-64#infographics-ui-64)** · [原帖](https://x.com/Gdgtify/status/2128860124328628695)
 
@@ -1612,7 +1620,7 @@ Avoid losing the emotional gesture of the input.
 ```
 
 <a id="infographics-ui-65"></a>
-### 350. 复古扁平矢量旅行海报转换
+### 370. 复古扁平矢量旅行海报转换
 
 作者 [@Ziha_ai](https://x.com/Ziha_ai) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-65#infographics-ui-65)** · [原帖](https://x.com/Ziha_ai/status/2130169918880674250)
 
@@ -1649,7 +1657,7 @@ Important: Do not retain the original photographic appearance. Completely transf
 ```
 
 <a id="infographics-ui-66"></a>
-### 351. 极简包豪斯几何建筑旅行海报
+### 371. 极简包豪斯几何建筑旅行海报
 
 作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-66#infographics-ui-66)** · [原帖](https://x.com/Naiknelofar788/status/2121823699041157587)
 
@@ -1735,7 +1743,7 @@ Portrait 2:3 aspect ratio. Warm ivory background. No borders, no photographs, no
 ```
 
 <a id="infographics-ui-67"></a>
-### 352. 瑞士平面风几何地标旅行海报
+### 372. 瑞士平面风几何地标旅行海报
 
 作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-67#infographics-ui-67)** · [原帖](https://x.com/Naiknelofar788/status/2121645147356270754)
 
@@ -1830,7 +1838,7 @@ Portrait 2:3 format. No borders, no watermark, no unnecessary text. Preserve the
 ```
 
 <a id="infographics-ui-68"></a>
-### 353. 3D多层立体剪纸城市模型海报
+### 373. 3D多层立体剪纸城市模型海报
 
 作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-68#infographics-ui-68)** · [原帖](https://x.com/Naiknelofar788/status/2122013679248159226)
 
@@ -1933,7 +1941,7 @@ Portrait 2:3 composition. No watermark, no unnecessary text, no photorealistic b
 ```
 
 <a id="infographics-ui-69"></a>
-### 354. 地中海纯白几何建筑仰拍摄影
+### 374. 地中海纯白几何建筑仰拍摄影
 
 作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-69#infographics-ui-69)** · [原帖](https://x.com/Naiknelofar788/status/2122910229214167504)
 
@@ -1984,7 +1992,7 @@ Overall aesthetic: Mediterranean modernism meets contemporary fine-art photograp
 ```
 
 <a id="infographics-ui-70"></a>
-### 355. 手绘水彩风城市旅游导览地图
+### 375. 手绘水彩风城市旅游导览地图
 
 作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-70#infographics-ui-70)** · [原帖](https://x.com/Naiknelofar788/status/2125072697982091620)
 
@@ -2083,7 +2091,7 @@ Avoid photorealism, 3D effects, excessive decoration, crowded labels and inaccur
 ```
 
 <a id="infographics-ui-71"></a>
-### 356. 圆形手账风旅行剪贴拼贴画
+### 376. 圆形手账风旅行剪贴拼贴画
 
 作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-71#infographics-ui-71)** · [原帖](https://x.com/Goodmanprotocol/status/2122203670779748583)
 
@@ -2117,7 +2125,7 @@ Quality: Ultra-detailed, high-resolution, premium editorial design.
 ```
 
 <a id="infographics-ui-72"></a>
-### 357. 立体衍纸卷曲建筑艺术画
+### 377. 立体衍纸卷曲建筑艺术画
 
 作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-72#infographics-ui-72)** · [原帖](https://x.com/Naiknelofar788/status/2122181627057209426)
 
@@ -2216,7 +2224,7 @@ No photographic architecture, no plastic 3D appearance, no flowers, no unnecessa
 ```
 
 <a id="infographics-ui-73"></a>
-### 358. 世界地标复古水彩邮票九宫格
+### 378. 世界地标复古水彩邮票九宫格
 
 作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-73#infographics-ui-73)** · [原帖](https://x.com/Naiknelofar788/status/2125437183528202247)
 
@@ -2304,7 +2312,7 @@ IMPORTANT: Every stamp must feature a different destination and its correctly re
 ```
 
 <a id="infographics-ui-74"></a>
-### 359. 水彩钢笔手绘旅行手账地标集
+### 379. 水彩钢笔手绘旅行手账地标集
 
 作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-74#infographics-ui-74)** · [原帖](https://x.com/Naiknelofar788/status/2124843499841548545)
 
@@ -2364,7 +2372,7 @@ Ensure every landmark label is correctly spelled and clearly readable.
 ```
 
 <a id="infographics-ui-75"></a>
-### 360. 梦幻复古微缩欧洲绘本城市
+### 380. 梦幻复古微缩欧洲绘本城市
 
 作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-75#infographics-ui-75)** · [原帖](https://x.com/Goodmanprotocol/status/2121291447706255657)
 
@@ -2391,7 +2399,7 @@ OUTPUT: Vertical 4:5 composition, exceptionally detailed, dreamy, elegant, nosta
 ```
 
 <a id="infographics-ui-76"></a>
-### 361. 数学代码风概念字标矢量四宫格
+### 381. 数学代码风概念字标矢量四宫格
 
 作者 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-76#infographics-ui-76)** · [原帖](https://x.com/Gdgtify/status/2130985880764743781)
 
@@ -2426,7 +2434,7 @@ Graphics[{
 ```
 
 <a id="infographics-ui-77"></a>
-### 362. 伊斯坦布尔丝网版画复古旅行海报
+### 382. 伊斯坦布尔丝网版画复古旅行海报
 
 作者 [@Alyssa4aicreate](https://x.com/Alyssa4aicreate) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-77#infographics-ui-77)** · [原帖](https://x.com/Alyssa4aicreate/status/2131546099340955935)
 
@@ -2458,6 +2466,417 @@ FINAL OUTPUT: the result should resemble an authentic collectible illustrated tr
 —
 
 Goodman
+```
+
+<a id="infographics-ui-78"></a>
+### 383. 照片与扁平手绘分屏海报
+
+作者 [@Ziha_ai](https://x.com/Ziha_ai) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-78#infographics-ui-78)** · [原帖](https://x.com/Ziha_ai/status/2131959480133038500)
+
+上半部分保留原图照片，下半部分重绘为极简扁平色块卡通插画并配上手写标题与日期标注。
+
+<a href="https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-78#infographics-ui-78"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-78.webp" width="320" alt="照片与扁平手绘分屏海报 – GPT Image 2.6"></a>
+
+**提示词:**
+
+```text
+Transform my uploaded photo into a vertical 3:4 split poster with two equal halves. TOP HALF: My original photo, unchanged. Keep faces, colors and details exactly as they are.
+
+BOTTOM HALF: Redraw the same scene as a minimal, flat cartoon poster. - Keep the same composition, poses, outfits, accessories and people's likeness. - Style: clean hand-drawn dark outlines, solid flat colors, no gradients, no realistic
+
+shading or texture.
+
+soft blush. No skin texture, wrinkles or extra lines.
+
+TEXT (playful handwritten lettering):
+
+- Small 2-3 line quote in a bottom corner
+
+- Faces: very clean and smooth, with simple eyes, brows, nose and mouth, and a
+
+- Sky: a plain, empty cream color. No clouds or small details. Show only a simple sun if it suits the scene.
+
+- Background: keep only the big, important elements (mountains, buildings, sea, large rocks or trees), drawn as simple solid shapes. - Land and water: mostly empty flat color. Remove small stones, grass, clutter, patterns and distant objects. - Leave plenty of open space so the people stand out.
+
+- Large 2-4 word title at top left, inspired by the photo's mood, in 1-3 bold colors - Short tagline below the title
+
+- "[LOCATION], [YEAR]" in small caps near the bottom center - "No. 01" in a free corner with a small underline Keep text correctly spelled and never covering faces. No extra doodles, watermarks, arrows, slider dots or app interface.
+```
+
+<a id="infographics-ui-79"></a>
+### 384. 微缩圣诞城市复古旅行插画
+
+作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-79#infographics-ui-79)** · [原帖](https://x.com/Naiknelofar788/status/2129790917641187490)
+
+以水彩与彩铅手绘质感呈现地标建筑环绕的微缩圣诞市集与雪夜灯火，打造复古明信片风旅行海报。
+
+<a href="https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-79#infographics-ui-79"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-79.webp" width="320" alt="微缩圣诞城市复古旅行插画 – GPT Image 2.6"></a>
+
+**提示词:**
+
+```text
+Create a beautifully detailed miniature Christmas world inspired by [PLACE NAME]. Feature its most recognisable landmark, famous location or architectural symbol as the central focal point. Surround it with charming streets, festive decorations, glowing windows, Christmas markets and beautifully illuminated surroundings.
+
+PLACE IDENTITY
+
+Incorporate authentic elements that make [PLACE NAME] instantly recognisable:
+
+* Famous landmarks and distinctive architecture.
+* Local culture, traditions and regional details.
+* Authentic buildings, streets and landscapes.
+* Traditional festive customs where applicable.
+* Subtle regional or national flag details.
+* Tiny people enjoying the Christmas atmosphere.
+
+CHRISTMAS ELEMENTS
+
+Include beautifully decorated Christmas trees, golden fairy lights, wrapped presents, vintage ornaments, red ribbons, snowflakes, wreaths, glowing lanterns, festive shop windows and charming Christmas market stalls.
+
+EDITORIAL DESIGN
+
+At the top, write the destination name in elegant vintage typography:
+
+“CHRISTMAS IN [PLACE NAME]”
+
+Add a delicate handwritten subtitle:
+
+“A Little Winter Magic From [PLACE NAME]”
+
+Include vintage postcard stamps, handwritten travel notes and subtle aged-paper textures.
+
+ART STYLE
+
+Exquisite hand-painted vintage Christmas travel illustration, nostalgic collectible postcard aesthetic, delicate watercolor and colored-pencil textures, intricate architectural details, charming miniature storytelling, warm golden lighting, gentle snowfall and sophisticated festive atmosphere.
+
+Use a unique colour palette inspired by the destination, blending its local identity with elegant Christmas colours.
+
+FINAL PRESENTATION
+
+Premium vintage Christmas travel poster, beautifully balanced editorial composition, rich details, authentic landmarks, visually captivating and nostalgic.
+
+FORMAT: Full-screen vertical 9:16 smartphone wallpaper, high resolution, edge-to-edge artwork, no borders, no empty margins, no distorted landmarks, no generic fantasy architecture.
+```
+
+<a id="infographics-ui-80"></a>
+### 385. 时尚美妆杂志妆容解析信息图
+
+作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-80#infographics-ui-80)** · [原帖](https://x.com/Naiknelofar788/status/2126926001905266913)
+
+基于上传人像保留真实五官特征，生成视觉直观、排版清爽的9:16现代美妆杂志风妆容要点解析图。
+
+<a href="https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-80#infographics-ui-80"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-80.webp" width="320" alt="时尚美妆杂志妆容解析信息图 – GPT Image 2.6"></a>
+
+> 📎 这条需要你自己上传参考图。
+
+**提示词:**
+
+```text
+Create a high-quality “Makeup Analysis Guide” infographic based on the portrait photo I uploaded. Make it feel professional and clean, like a modern beauty-magazine feature. Use the uploaded photo as the foundation, preserving the person’s real facial features and recognizability without excessive retouching. Prioritize visuals that highlight the key points, with minimal text and no long paragraphs. Use a 9:16 aspect ratio.
+```
+
+<a id="infographics-ui-81"></a>
+### 386. 三色套印木刻城市旅行海报
+
+作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-81#infographics-ui-81)** · [原帖](https://x.com/Goodmanprotocol/status/2121540203324019137)
+
+采用传统三色套印版画质感，将城市三座代表性地标融于连贯滨水构图中，呈现典藏级极简旅行海报。
+
+<a href="https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-81#infographics-ui-81"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-81.webp" width="320" alt="三色套印木刻城市旅行海报 – GPT Image 2.6"></a>
+
+**提示词:**
+
+```text
+COLLECTIBLE THREE-COLOR REDUCTION LINOCUT | CITY TRAVEL POSTER
+
+Create a striking, collectible three-color reduction linocut travel poster featuring [CITY NAME], printed vertically in a 4:5 aspect ratio on pristine, pure-white paper.
+
+COMPOSITION & ARCHITECTURE
+
+Make [PRIMARY LANDMARK] the dominant focal point. Select two additional instantly recognizable landmarks from [CITY NAME], ensuring their architectural forms create a compelling visual contrast.
+
+Bring all three landmarks together along one continuous waterfront, artistically reimagining their geographical positions while preserving their authentic silhouettes, architectural proportions and defining details.
+
+Use an asymmetric, low three-quarter perspective. Ground every structure in a believable waterfront environment with convincing foundations, bridges and architectural connections.
+
+Establish a unified horizontal visual flow through varied building heights, intentional spacing and subtle overlaps. Maintain a balanced, organic composition. Avoid conventional skyline arrangements, stacked architectural tiers or disconnected floating structures.
+
+Include exactly four tiny contemporary pedestrians along the waterfront to introduce scale, atmosphere and subtle human presence.
+
+PRINTMAKING & COLOUR PALETTE
+
+Use exactly three destination-inspired ink colours, carefully selected to reflect the city's character, architecture and atmosphere.
+
+Embrace authentic reduction linocut aesthetics:
+
+- Bold, sculptural carved shapes and confident silhouettes.
+- Rhythmic white negative-space cuts revealing the texture of the paper.
+- Organic, slightly irregular hand-carved edges.
+- Subtle variations in ink density and uneven pressure, suggesting traditional block printing.
+- Strong contrasts between deep architectural shadows and luminous unprinted areas.
+- Waterfront reflections simplified into expressive, broken horizontal marks.
+
+The finished artwork should feel like an authentic, artisan-produced limited-edition print rather than a digitally generated illustration.
+
+TYPOGRAPHY & LAYOUT
+
+Position the text "[CITY NAME]" discreetly in the upper-left corner.
+
+Use a clean, SUIT-style uppercase sans-serif typeface in Regular or Medium weight, with restrained letter spacing and generous surrounding white space.
+
+Keep the typography minimal, sophisticated and secondary to the artwork.
+
+FINAL ART DIRECTION
+
+A refined collectible destination poster combining traditional Japanese-inspired reduction printmaking, contemporary graphic design and distinctive architectural illustration.
+
+Prioritize strong composition, architectural authenticity, elegant negative space, carefully controlled colour separation and timeless visual appeal.
+
+STRICT RESTRICTIONS: No additional text, captions, inscriptions, decorative lettering, logos, borders, signatures or watermarks. Exactly three ink colours, four pedestrians and one continuous waterfront composition.
+```
+
+<a id="infographics-ui-82"></a>
+### 387. 日系手绘动画风纽约旅行插画
+
+作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-82#infographics-ui-82)** · [原帖](https://x.com/Goodmanprotocol/status/2126005633980014821)
+
+以细腻日系赛璐珞线条与温润光影，描绘二十多岁女性在真实纽约街景中驻足漫游的静谧旅途瞬间。
+
+<a href="https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-82#infographics-ui-82"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-82.webp" width="320" alt="日系手绘动画风纽约旅行插画 – GPT Image 2.6"></a>
+
+**提示词:**
+
+```text
+JAPANESE ANIME TRAVEL ILLUSTRATION | DESTINATION [DESTINATION]
+
+Create a beautifully detailed Japanese anime-style travel illustration of [Destination], in a vertical 2:3 aspect ratio, full bleed.
+
+Capture a quiet, candid moment during a real journey, featuring an original adult woman in her mid-twenties in the foreground. Make the destination's authentic architecture, streets, or iconic scenery clearly recognizable and equally important to the composition.
+
+Adapt her appearance, hairstyle, natural hair color, clothing, and accessories to the destination, climate, and season. Give her natural facial features, proportionate eyes with restrained highlights, subtle shading, minimal blush, and a relaxed, expressive appearance. Her emotion should feel genuine and understated rather than posed.
+
+Create a natural interaction with the surroundings. She might watch a passing train, admire distant mountains, notice falling snow, explore a local street, or observe a shop window. Use relaxed shoulders, believable body language, natural hand placement, and casual interactions with travel belongings such as a bag, camera, or scarf. Avoid direct eye contact unless it makes sense within the scene.
+
+Use a waist-up or three-quarter composition from eye level or a slightly low viewpoint. Let the woman occupy approximately 35–45% of the frame, preserving generous space for the surrounding scenery. Include a gentle breeze moving a few loose strands of hair.
+
+Preserve the destination's recognizable architectural silhouettes, authentic materials, realistic street proportions, and geographically accurate scenery. Use one believable viewpoint rather than combining unrelated landmarks.
+
+Render everything with refined hand-drawn Japanese anime linework, delicate dark navy contours, elegant layered hair details, and precise, restrained cel shading. Use clean, softly angular shadow shapes and natural skin tones.
+
+Develop a sophisticated color palette inspired by the destination and season, with atmospheric lighting, muted midtones, controlled luminous highlights, and beautiful warm–cool contrasts. Balance intricate environmental details with enough visual breathing room.
+
+Overall mood: Warm, peaceful, observant, and quietly cinematic, like a beautifully illustrated memory from a meaningful journey. Preserve youthful charm through natural expressions, thoughtful composition, and delicate artistic details.
+
+Avoid: Exaggerated sparkling eyes, star-shaped pupils, heavy blush, doll-like proportions, forced smiles, coy poses, idol styling, fantasy clothing, excessive hair accessories, glossy plastic skin, and light-novel cover aesthetics.
+
+Technical restrictions: No photorealism, 3D rendering, airbrushed shading, excessive bloom, glitter effects, text, logos, borders, or watermarks. Generate for new york
+```
+
+<a id="infographics-ui-83"></a>
+### 388. 暖调复古丝网剪纸风扁平插画
+
+作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-83#infographics-ui-83)** · [原帖](https://x.com/Goodmanprotocol/status/2121607404844617957)
+
+以柔和复古色块、无描边剪纸层次与细腻纸张肌理，打造兼具欧洲旅行海报与绘本温度的扁平插画。
+
+<a href="https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-83#infographics-ui-83"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-83.webp" width="320" alt="暖调复古丝网剪纸风扁平插画 – GPT Image 2.6"></a>
+
+**提示词:**
+
+```text
+WARM VINTAGE FLAT ILLUSTRATION | TEXTURED PAPER ART
+
+Create a beautiful, sophisticated flat illustration of [SUBJECT / SCENE / LOCATION] in a warm vintage storybook aesthetic.
+
+Interpret the entered subject creatively while maintaining its recognizable identity, essential features, natural proportions, and defining details. Build an appealing composition with thoughtfully arranged elements and a clear visual hierarchy.
+
+ILLUSTRATION STYLE
+
+Use large, bold, simplified color shapes resembling layered cut-paper artwork. Apply matte, opaque colors inspired by gouache painting and vintage screen printing. Add subtle, fine-grain texture throughout, creating the appearance of artwork printed on textured paper.
+
+Avoid heavy outlines. Define shapes through contrasting color areas, with slightly irregular, organic edges and a handcrafted appearance.
+
+COLOR PALETTE
+
+Use a harmonious, slightly muted vintage palette featuring dusty blue, peach beige, deep forest green, warm ivory, earthy brown, and occasional mustard-yellow accents.
+
+Use solid, clearly defined color shapes for shadows. Maintain subtle depth without gradients, realistic reflections, or glossy finishes.
+
+COMPOSITION AND DETAILS
+
+Arrange the subject and surrounding elements naturally, creating a balanced, visually engaging composition. Simplify architecture, objects, vegetation, furniture, and other details into clean geometric and organic shapes.
+
+If people are present, illustrate them using simple silhouettes, minimal facial features, and flat colors. Preserve recognizable characteristics without unnecessary realism.
+
+Every element should feel cohesive and belong to the same illustrated world.
+
+FINAL AESTHETIC
+
+The finished artwork should resemble a sophisticated European travel poster combined with a beautifully illustrated children's storybook. Make it elegant, nostalgic, warm, minimal, and visually distinctive.
+
+OUTPUT REQUIREMENTS
+
+- Aspect ratio: 3:4 portrait.
+- Consistent paper grain and matte printed texture.
+- Strong composition and recognizable subject.
+- No photorealism, 3D rendering, anime, watercolor bleeding, or thick black outlines.
+- No unnecessary text, borders, UI elements, or decorative clutter.
+
+Overall style: Warm vintage flat illustration, screen-printed color blocks, organic cut-paper shapes, and subtle tactile paper texture.
+```
+
+<a id="infographics-ui-84"></a>
+### 389. 童趣手绘圆形视窗城市插画
+
+作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-84#infographics-ui-84)** · [原帖](https://x.com/Naiknelofar788/status/2126290527549317468)
+
+在有机笔触勾勒的圆形视窗内汇集城市地标、美食与街头日常元素，呈现出轻快俏皮的手绘旅行插画。
+
+<a href="https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-84#infographics-ui-84"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-84.webp" width="480" alt="童趣手绘圆形视窗城市插画 – GPT Image 2.6"></a>
+
+**提示词:**
+
+```text
+Create an exceptionally charming, whimsical travel illustration featuring [CITY NAME], [COUNTRY], in a playful hand-drawn editorial illustration style.
+
+1. CENTRAL COMPOSITION
+
+Create a large, irregular circular or organic-shaped illustrated window in the centre of the canvas.
+
+Inside this window, bring together the destination’s most iconic landmarks, architecture, transportation and cultural identity in one beautiful miniature travel scene.
+
+The composition should feel like a little illustrated world full of stories and discoveries.
+
+2. ICONIC LANDMARKS
+
+Feature 1–3 recognisable landmarks of the destination.
+
+Preserve their authentic architectural silhouettes and distinctive details while simplifying them into charming hand-drawn illustrations.
+
+3. LOCAL CULTURAL ELEMENTS
+
+Include 2–4 colourful objects representing everyday life and local culture, such as:
+
+Traditional food and drinks.
+Local transportation, buses, trains, bicycles or boats.
+Traditional clothing or cultural objects.
+Famous local street-life elements.
+Small symbols associated with the destination.
+
+Arrange these objects naturally in the foreground and around the landmarks.
+
+4. ARTISTIC STYLE
+
+Whimsical hand-drawn digital illustration, soft cartoon-inspired architecture, delicate ink outlines, playful proportions, simplified shapes and subtle hand-painted details.
+
+Combine flat colours with gentle shading and light textured brushwork.
+
+5. BACKGROUND & DECORATION
+
+Use a warm cream or pale pastel background with a subtle speckled paper texture.
+
+Surround the central illustration with an imperfect, flowing brushstroke border in a destination-inspired accent colour.
+
+Add tiny decorative marks, soft clouds, little birds and organic shapes to create a playful atmosphere.
+
+6. COLOUR PALETTE
+
+Choose a unique harmonious palette inspired by the destination.
+
+Use cheerful yet sophisticated colours, with warm earthy shades, soft pastels and a few vibrant accents.
+
+Never repeat the same colour combination across different destinations.
+
+7. TYPOGRAPHY
+
+Add the city name elegantly, either above or below the illustration.
+
+Use charming handwritten or playful editorial typography.
+
+Include the country name in smaller lettering.
+
+8. FINAL ART DIRECTION
+
+A fusion of illustrated travel journal, whimsical children’s atlas, modern editorial artwork and vintage postcard aesthetics.
+
+Square 1:1 composition, beautifully balanced, charming, colourful, detailed but not overcrowded.
+
+Make every destination visually unique and instantly recognisable.
+
+No photorealism, no 3D effects, no generic landmarks, no watermarks.
+```
+
+<a id="infographics-ui-85"></a>
+### 390. 粗野主义巨阶高定时装杂志封面
+
+作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-85#infographics-ui-85)** · [原帖](https://x.com/Naiknelofar788/status/2125493004811325810)
+
+在巨型石块粗野主义阶梯与当代雕塑装置之间，两位高定女模错落出镜，打造极具建筑张力的时尚封面。
+
+<a href="https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=infographics-ui-85#infographics-ui-85"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/infographics-ui-85.webp" width="320" alt="粗野主义巨阶高定时装杂志封面 – GPT Image 2.6"></a>
+
+**提示词:**
+
+```text
+Create a spectacular surreal architectural environment featuring an enormous sculptural staircase constructed from oversized rectangular stone blocks.
+
+Use brutalist architectural elements, monumental walls, geometric platforms, layered structures and dramatic architectural depth.
+
+Incorporate architectural details inspired by the cultural identity of [CITY, COUNTRY].
+
+The environment should resemble an exclusive contemporary art museum or an extraordinary architectural installation.
+
+2. FASHION MODELS
+
+Feature two elegant female fashion models positioned at different heights on the monumental staircase.
+
+* One model gracefully ascending the lower staircase.
+* Another model standing confidently on an elevated architectural platform.
+* Elegant poses, sophisticated expressions and natural body proportions.
+* High-fashion runway attitude and editorial presence.
+
+Dress them in avant-garde couture outfits inspired by the destination’s cultural heritage, modern fashion and contemporary luxury design.
+
+Use beautiful silhouettes, dramatic fabrics, sculptural dresses and distinctive accessories.
+
+3. SCULPTURAL ART ELEMENTS
+
+Introduce oversized contemporary art installations integrated into the architecture.
+
+Include one or two striking sculptural objects inspired by the destination’s artistic traditions.
+
+The sculptures should appear monumental, mysterious and visually captivating.
+
+4. MAGAZINE ART DIRECTION
+
+At the very top, feature enormous elegant serif typography:
+
+VOGUE
+
+Use refined editorial lettering in a sophisticated champagne-gold or warm ivory tone.
+
+Place the country name in small, delicate uppercase lettering beneath or within the masthead.
+
+Add minimal editorial cover lines around the composition without obstructing the models or architecture.
+
+5. PHOTOGRAPHY AND LIGHTING
+
+Luxury international fashion magazine photography.
+
+* Cinematic architectural composition.
+* Soft diffused natural lighting.
+* Subtle shadows and muted earthy tones.
+* Sophisticated grey, stone, charcoal and warm beige palette.
+* Exceptional architectural textures.
+* Editorial depth and realistic human anatomy.
+* Medium-format fashion photography aesthetic.
+
+6. FINAL PRESENTATION
+
+The final image should look like an exclusive international Vogue fashion editorial photographed inside an extraordinary architectural installation.
+
+Surreal, sophisticated, artistic, monumental, contemporary and visually unforgettable.
+
+Vertical 4:5 magazine-cover composition, photorealistic, exceptionally detailed, premium editorial quality.
 ```
 
 [← 返回 README](../README_zh-CN.md)

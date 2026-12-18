@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.6-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.6 提示詞" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-476_cases-111111)](../README_zh-TW.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-504_cases-111111)](../README_zh-TW.md#menu)
 [![Try GPT Image 2.6 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.6-on_APIKO-4F46E5)](https://apiko.app/zh-tw/models/gpt-image-2.6-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=model_try)
 [![GPT Image 2.6 API docs](https://img.shields.io/badge/GPT_Image_2.6-API_docs-111111)](https://apiko.app/zh-tw/docs/api-manual/image-series/gpt-image-2.6-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=docs)
 
@@ -76,7 +76,7 @@
 - [玻璃水母與黃銅座鐘超現實雕塑](#product-food-60)
 
 <a id="product-food-01"></a>
-### 363. 洗髮精瓶去背，透明背景
+### 391. 洗髮精瓶去背，透明背景
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#create-a-transparent-product-cutout) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-01#product-food-01)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#create-a-transparent-product-cutout)
 
@@ -97,7 +97,7 @@ Do not restyle the product; remove the background and preserve clean alpha trans
 ```
 
 <a id="product-food-02"></a>
-### 364. 復古螺旋槳飛機收藏玩具包裝
+### 392. 復古螺旋槳飛機收藏玩具包裝
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#design-collectible-merchandise) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-02#product-food-02)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#design-collectible-merchandise)
 
@@ -131,7 +131,7 @@ Include ONLY this packaging text (verbatim):
 ```
 
 <a id="product-food-03"></a>
-### 365. 霧面陶瓷瓶·黃金時刻逆光
+### 393. 霧面陶瓷瓶·黃金時刻逆光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-03#product-food-03)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-29)
 
@@ -144,7 +144,7 @@ matte ceramic bottle, golden hour backlight, wide angle, architectural compositi
 ```
 
 <a id="product-food-05"></a>
-### 366. 玻璃香水瓶·均勻棚拍光
+### 394. 玻璃香水瓶·均勻棚拍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-05#product-food-05)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-31)
 
@@ -157,7 +157,7 @@ glass perfume flacon, even diffused studio light, 85mm lens, shallow depth of fi
 ```
 
 <a id="product-food-06"></a>
-### 367. 極簡保養品組·霧氣輪廓光
+### 395. 極簡保養品組·霧氣輪廓光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-06#product-food-06)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-32)
 
@@ -170,7 +170,7 @@ minimal skincare set, volumetric fog with rim light, wide angle, architectural c
 ```
 
 <a id="product-food-07"></a>
-### 368. 精品咖啡包裝·柔和窗光
+### 396. 精品咖啡包裝·柔和窗光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-07#product-food-07)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-33)
 
@@ -183,7 +183,7 @@ premium coffee packaging, soft window light, wide angle, architectural compositi
 ```
 
 <a id="product-food-08"></a>
-### 369. 霧面陶瓷瓶·硬調主光
+### 397. 霧面陶瓷瓶·硬調主光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-08#product-food-08)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-34)
 
@@ -196,7 +196,7 @@ matte ceramic bottle, hard directional key light with subtle fill, 85mm lens, sh
 ```
 
 <a id="product-food-10"></a>
-### 370. 玻璃香水瓶·暗調氛圍光
+### 398. 玻璃香水瓶·暗調氛圍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-10#product-food-10)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-36)
 
@@ -209,7 +209,7 @@ glass perfume flacon, moody low-key lighting, isometric 3D render look, 4:5 comp
 ```
 
 <a id="product-food-11"></a>
-### 371. 極簡保養品組·均勻棚拍光
+### 399. 極簡保養品組·均勻棚拍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-11#product-food-11)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-37)
 
@@ -222,7 +222,7 @@ minimal skincare set, even diffused studio light, 85mm lens, shallow depth of fi
 ```
 
 <a id="product-food-12"></a>
-### 372. 精品咖啡包裝·霧氣輪廓光
+### 400. 精品咖啡包裝·霧氣輪廓光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-12#product-food-12)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-38)
 
@@ -235,7 +235,7 @@ premium coffee packaging, volumetric fog with rim light, 85mm lens, shallow dept
 ```
 
 <a id="product-food-13"></a>
-### 373. 霧面陶瓷瓶·柔和窗光
+### 401. 霧面陶瓷瓶·柔和窗光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-13#product-food-13)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-39)
 
@@ -248,7 +248,7 @@ matte ceramic bottle, soft window light, isometric 3D render look, 4:3 compositi
 ```
 
 <a id="product-food-15"></a>
-### 374. 玻璃香水瓶·黃金時刻逆光
+### 402. 玻璃香水瓶·黃金時刻逆光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-15#product-food-15)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-41)
 
@@ -261,7 +261,7 @@ glass perfume flacon, golden hour backlight, wide angle, architectural compositi
 ```
 
 <a id="product-food-16"></a>
-### 375. 極簡保養品組·暗調氛圍光
+### 403. 極簡保養品組·暗調氛圍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-16#product-food-16)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-42)
 
@@ -274,7 +274,7 @@ minimal skincare set, moody low-key lighting, isometric 3D render look, 4:5 comp
 ```
 
 <a id="product-food-17"></a>
-### 376. 精品咖啡包裝·均勻棚拍光
+### 404. 精品咖啡包裝·均勻棚拍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-17#product-food-17)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-43)
 
@@ -287,7 +287,7 @@ premium coffee packaging, even diffused studio light, isometric 3D render look, 
 ```
 
 <a id="product-food-18"></a>
-### 377. 霧面陶瓷瓶·霧氣輪廓光
+### 405. 霧面陶瓷瓶·霧氣輪廓光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-18#product-food-18)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-44)
 
@@ -300,7 +300,7 @@ matte ceramic bottle, volumetric fog with rim light, wide angle, architectural c
 ```
 
 <a id="product-food-20"></a>
-### 378. 玻璃香水瓶·硬調主光
+### 406. 玻璃香水瓶·硬調主光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-20#product-food-20)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-46)
 
@@ -313,7 +313,7 @@ glass perfume flacon, hard directional key light with subtle fill, 85mm lens, sh
 ```
 
 <a id="product-food-21"></a>
-### 379. 極簡保養品組·黃金時刻逆光
+### 407. 極簡保養品組·黃金時刻逆光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-21#product-food-21)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-47)
 
@@ -326,7 +326,7 @@ minimal skincare set, golden hour backlight, wide angle, architectural compositi
 ```
 
 <a id="product-food-22"></a>
-### 380. 精品咖啡包裝·暗調氛圍光
+### 408. 精品咖啡包裝·暗調氛圍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-22#product-food-22)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-48)
 
@@ -339,7 +339,7 @@ premium coffee packaging, moody low-key lighting, wide angle, architectural comp
 ```
 
 <a id="product-food-23"></a>
-### 381. 霧面陶瓷瓶·均勻棚拍光
+### 409. 霧面陶瓷瓶·均勻棚拍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-23#product-food-23)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-49)
 
@@ -352,7 +352,7 @@ matte ceramic bottle, even diffused studio light, 85mm lens, shallow depth of fi
 ```
 
 <a id="product-food-25"></a>
-### 382. 玻璃香水瓶·柔和窗光
+### 410. 玻璃香水瓶·柔和窗光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-25#product-food-25)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-51)
 
@@ -365,7 +365,7 @@ glass perfume flacon, soft window light, isometric 3D render look, 4:3 compositi
 ```
 
 <a id="product-food-26"></a>
-### 383. 極簡保養品組·硬調主光
+### 411. 極簡保養品組·硬調主光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-26#product-food-26)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-52)
 
@@ -378,7 +378,7 @@ minimal skincare set, hard directional key light with subtle fill, 85mm lens, sh
 ```
 
 <a id="product-food-27"></a>
-### 384. 精品咖啡包裝·黃金時刻逆光
+### 412. 精品咖啡包裝·黃金時刻逆光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-27#product-food-27)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-53)
 
@@ -391,7 +391,7 @@ premium coffee packaging, golden hour backlight, 85mm lens, shallow depth of fie
 ```
 
 <a id="product-food-28"></a>
-### 385. 霧面陶瓷瓶·暗調氛圍光
+### 413. 霧面陶瓷瓶·暗調氛圍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-28#product-food-28)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-54)
 
@@ -404,7 +404,7 @@ matte ceramic bottle, moody low-key lighting, isometric 3D render look, 4:5 comp
 ```
 
 <a id="product-food-30"></a>
-### 386. 玻璃香水瓶·霧氣輪廓光
+### 414. 玻璃香水瓶·霧氣輪廓光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-30#product-food-30)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-56)
 
@@ -417,7 +417,7 @@ glass perfume flacon, volumetric fog with rim light, wide angle, architectural c
 ```
 
 <a id="product-food-31"></a>
-### 387. 俯拍拉麵·均勻棚拍光
+### 415. 俯拍拉麵·均勻棚拍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-31#product-food-31)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-169)
 
@@ -430,7 +430,7 @@ overhead ramen bowl, even diffused studio light, 100mm macro, commercial product
 ```
 
 <a id="product-food-32"></a>
-### 388. 早晨咖啡桌·霧氣輪廓光
+### 416. 早晨咖啡桌·霧氣輪廓光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-32#product-food-32)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-170)
 
@@ -443,7 +443,7 @@ morning coffee table, volumetric fog with rim light, isometric 3D render look, 4
 ```
 
 <a id="product-food-33"></a>
-### 389. 鄉村酸種麵包·柔和窗光
+### 417. 鄉村酸種麵包·柔和窗光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-33#product-food-33)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-171)
 
@@ -456,7 +456,7 @@ rustic sourdough loaf, soft window light, 100mm macro, commercial product photog
 ```
 
 <a id="product-food-34"></a>
-### 390. 吧檯上的調酒·硬調主光
+### 418. 吧檯上的調酒·硬調主光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-34#product-food-34)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-172)
 
@@ -469,7 +469,7 @@ cocktail on bar counter, hard directional key light with subtle fill, film grain
 ```
 
 <a id="product-food-35"></a>
-### 391. 夏日野餐·黃金時刻逆光
+### 419. 夏日野餐·黃金時刻逆光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-35#product-food-35)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-173)
 
@@ -482,7 +482,7 @@ summer picnic spread, golden hour backlight, isometric 3D render look, 4:3 compo
 ```
 
 <a id="product-food-36"></a>
-### 392. 俯拍拉麵·暗調氛圍光
+### 420. 俯拍拉麵·暗調氛圍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-36#product-food-36)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-174)
 
@@ -495,7 +495,7 @@ overhead ramen bowl, moody low-key lighting, film grain, analog color science, 1
 ```
 
 <a id="product-food-37"></a>
-### 393. 早晨咖啡桌·均勻棚拍光
+### 421. 早晨咖啡桌·均勻棚拍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-37#product-food-37)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-175)
 
@@ -508,7 +508,7 @@ morning coffee table, even diffused studio light, wide angle, architectural comp
 ```
 
 <a id="product-food-38"></a>
-### 394. 鄉村酸種麵包·霧氣輪廓光
+### 422. 鄉村酸種麵包·霧氣輪廓光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-38#product-food-38)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-176)
 
@@ -521,7 +521,7 @@ rustic sourdough loaf, volumetric fog with rim light, film grain, analog color s
 ```
 
 <a id="product-food-39"></a>
-### 395. 吧檯上的調酒·柔和窗光
+### 423. 吧檯上的調酒·柔和窗光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-39#product-food-39)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-177)
 
@@ -534,7 +534,7 @@ cocktail on bar counter, soft window light, top-down flat lay, 2:3 composition, 
 ```
 
 <a id="product-food-40"></a>
-### 396. 夏日野餐·硬調主光
+### 424. 夏日野餐·硬調主光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-40#product-food-40)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-178)
 
@@ -547,7 +547,7 @@ summer picnic spread, hard directional key light with subtle fill, wide angle, a
 ```
 
 <a id="product-food-41"></a>
-### 397. 俯拍拉麵·黃金時刻逆光
+### 425. 俯拍拉麵·黃金時刻逆光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-41#product-food-41)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-179)
 
@@ -560,7 +560,7 @@ overhead ramen bowl, golden hour backlight, top-down flat lay, 4:3 composition, 
 ```
 
 <a id="product-food-42"></a>
-### 398. 早晨咖啡桌·暗調氛圍光
+### 426. 早晨咖啡桌·暗調氛圍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-42#product-food-42)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-180)
 
@@ -573,7 +573,7 @@ morning coffee table, moody low-key lighting, 85mm lens, shallow depth of field,
 ```
 
 <a id="product-food-43"></a>
-### 399. 鄉村酸種麵包·均勻棚拍光
+### 427. 鄉村酸種麵包·均勻棚拍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-43#product-food-43)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-181)
 
@@ -586,7 +586,7 @@ rustic sourdough loaf, even diffused studio light, top-down flat lay, 3:4 compos
 ```
 
 <a id="product-food-44"></a>
-### 400. 吧檯上的調酒·霧氣輪廓光
+### 428. 吧檯上的調酒·霧氣輪廓光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-44#product-food-44)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-182)
 
@@ -599,7 +599,7 @@ cocktail on bar counter, volumetric fog with rim light, 100mm macro, commercial 
 ```
 
 <a id="product-food-45"></a>
-### 401. 夏日野餐·柔和窗光
+### 429. 夏日野餐·柔和窗光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-45#product-food-45)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-183)
 
@@ -612,7 +612,7 @@ summer picnic spread, soft window light, 85mm lens, shallow depth of field, 2:3 
 ```
 
 <a id="product-food-46"></a>
-### 402. 俯拍拉麵·硬調主光
+### 430. 俯拍拉麵·硬調主光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-46#product-food-46)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-184)
 
@@ -625,7 +625,7 @@ overhead ramen bowl, hard directional key light with subtle fill, 100mm macro, c
 ```
 
 <a id="product-food-47"></a>
-### 403. 早晨咖啡桌·黃金時刻逆光
+### 431. 早晨咖啡桌·黃金時刻逆光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-47#product-food-47)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-185)
 
@@ -638,7 +638,7 @@ morning coffee table, golden hour backlight, isometric 3D render look, 4:3 compo
 ```
 
 <a id="product-food-48"></a>
-### 404. 鄉村酸種麵包·暗調氛圍光
+### 432. 鄉村酸種麵包·暗調氛圍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-48#product-food-48)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-186)
 
@@ -651,7 +651,7 @@ rustic sourdough loaf, moody low-key lighting, 100mm macro, commercial product p
 ```
 
 <a id="product-food-49"></a>
-### 405. 吧檯上的調酒·均勻棚拍光
+### 433. 吧檯上的調酒·均勻棚拍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-49#product-food-49)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-187)
 
@@ -664,7 +664,7 @@ cocktail on bar counter, even diffused studio light, film grain, analog color sc
 ```
 
 <a id="product-food-50"></a>
-### 406. 夏日野餐·霧氣輪廓光
+### 434. 夏日野餐·霧氣輪廓光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-50#product-food-50)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-188)
 
@@ -677,7 +677,7 @@ summer picnic spread, volumetric fog with rim light, isometric 3D render look, 4
 ```
 
 <a id="product-food-51"></a>
-### 407. 俯拍拉麵·柔和窗光
+### 435. 俯拍拉麵·柔和窗光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-51#product-food-51)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-189)
 
@@ -690,7 +690,7 @@ overhead ramen bowl, soft window light, film grain, analog color science, 2:3 co
 ```
 
 <a id="product-food-52"></a>
-### 408. 早晨咖啡桌·硬調主光
+### 436. 早晨咖啡桌·硬調主光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-52#product-food-52)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-190)
 
@@ -703,7 +703,7 @@ morning coffee table, hard directional key light with subtle fill, wide angle, a
 ```
 
 <a id="product-food-53"></a>
-### 409. 鄉村酸種麵包·黃金時刻逆光
+### 437. 鄉村酸種麵包·黃金時刻逆光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-53#product-food-53)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-191)
 
@@ -716,7 +716,7 @@ rustic sourdough loaf, golden hour backlight, film grain, analog color science, 
 ```
 
 <a id="product-food-54"></a>
-### 410. 吧檯上的調酒·暗調氛圍光
+### 438. 吧檯上的調酒·暗調氛圍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-54#product-food-54)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-192)
 
@@ -729,7 +729,7 @@ cocktail on bar counter, moody low-key lighting, top-down flat lay, 1:1 composit
 ```
 
 <a id="product-food-55"></a>
-### 411. 夏日野餐·均勻棚拍光
+### 439. 夏日野餐·均勻棚拍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-55#product-food-55)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-193)
 
@@ -742,7 +742,7 @@ summer picnic spread, even diffused studio light, wide angle, architectural comp
 ```
 
 <a id="product-food-56"></a>
-### 412. 俯拍拉麵·霧氣輪廓光
+### 440. 俯拍拉麵·霧氣輪廓光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-56#product-food-56)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-194)
 
@@ -755,7 +755,7 @@ overhead ramen bowl, volumetric fog with rim light, top-down flat lay, 4:5 compo
 ```
 
 <a id="product-food-57"></a>
-### 413. 早晨咖啡桌·柔和窗光
+### 441. 早晨咖啡桌·柔和窗光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-57#product-food-57)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-195)
 
@@ -768,7 +768,7 @@ morning coffee table, soft window light, 85mm lens, shallow depth of field, 2:3 
 ```
 
 <a id="product-food-58"></a>
-### 414. 鄉村酸種麵包·硬調主光
+### 442. 鄉村酸種麵包·硬調主光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-58#product-food-58)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-196)
 
@@ -781,7 +781,7 @@ rustic sourdough loaf, hard directional key light with subtle fill, top-down fla
 ```
 
 <a id="product-food-59"></a>
-### 415. 冰箱門上的微縮分身奇趣世界
+### 443. 冰箱門上的微縮分身奇趣世界
 
 作者 [@Fujimoto_hina](https://x.com/Fujimoto_hina) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-59#product-food-59)** · [原帖](https://x.com/Fujimoto_hina/status/2131664247692329389)
 
@@ -807,7 +807,7 @@ rustic sourdough loaf, hard directional key light with subtle fill, top-down fla
 ```
 
 <a id="product-food-60"></a>
-### 416. 玻璃水母與黃銅座鐘超現實雕塑
+### 444. 玻璃水母與黃銅座鐘超現實雕塑
 
 作者 [@Andy4aicreate](https://x.com/Andy4aicreate) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=product-food-60#product-food-60)** · [原帖](https://x.com/Andy4aicreate/status/2125383268895752541)
 

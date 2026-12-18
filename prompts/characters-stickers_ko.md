@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.6-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.6 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-476_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-504_cases-111111)](../README_ko.md#menu)
 [![Try GPT Image 2.6 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.6-on_APIKO-4F46E5)](https://apiko.app/ko/models/gpt-image-2.6-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=model_try)
 [![GPT Image 2.6 API docs](https://img.shields.io/badge/GPT_Image_2.6-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2.6-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 🧩 캐릭터와 스티커 · Awesome GPT Image 2.6 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 30개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 36개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
 > 모든 칸에서 같은 캐릭터를 유지하는 스티커 세트, 동작 프레임, 캐릭터 시트.
 
@@ -50,6 +50,12 @@
 - [스탠드 조명 소파 시네마 스틸](#characters-stickers-32)
 - [구성주의 기하학 기린 일러스트](#characters-stickers-33)
 - [빈티지 레코드숍 CCD 스냅](#characters-stickers-34)
+- [실사 캐릭터 크로스오버 스틸](#characters-stickers-35)
+- [인상파 ICM 슬로우싱크 화보](#characters-stickers-36)
+- [푸른 안개 문틈 파스텔 포스터](#characters-stickers-37)
+- [고전 홍루몽 서예 시네마 포스터](#characters-stickers-38)
+- [천수 법상 아스트랄 인물 화보](#characters-stickers-39)
+- [유리 모자이크 곡선 포스터](#characters-stickers-40)
 
 <a id="characters-stickers-01"></a>
 ### 39. 그림책 숲속 영웅 첫 등장
@@ -1149,6 +1155,210 @@ Inspired by VoxCat
 
 ```text
 Vintage record store · In front of the vinyl cabinet (CCD camera retro direct flash style)  Subject Setup: 23-year-old East Asian woman, cool and elegant facial features, slightly wavy shoulder-length short hair, with a lazy yet focused expression; balanced and athletic body proportions, full and rounded breasts, visually around D to E cup, with a clear and natural bust-to-waist drop, featuring the soft, realistic sag of natural fat tissue; wearing an oversized light smoky gray mesh crewneck knit sweater, with the neckline slipped off one shoulder and neck, the cut extremely loose and casual. Scene Action: Inside a vintage vinyl record store, the character is bending over and leaning forward to select records from a low vinyl record bin, body in a forward-leaning posture, with the loose neckline naturally draping downward significantly, using the droop of the collar and light-shadow depth to subtly and three-dimensionally reveal the full contours of the breasts, fingertips just sliding over a record sleeve. Visual Style: 2000s retro CCD digital camera direct flash style, high contrast, saturated colors, with a slight vintage feel and film grain. Composition Shot: 9:16 vertical frame, slightly low-angle upward half-body shot, character occupying the core of the frame, background is neatly arranged colorful record shelves. Lighting and Color: On-camera direct flash hard light hitting the subject, creating a subtle edge hard shadow behind the character; background colors rich and saturated, the smoky gray clothing forming a texture contrast with the red-and-black miscellaneous record colors in the background. Material Details: Clear knit fiber light spots under the flash, reflective vinyl texture on the black record, realistic and delicate glossy clavicle and chest skin texture, distinct layered strands of hair. Negative Constraints: Prohibit prosthetic-like contours, prohibit excessive exposure of inappropriate elements, prohibit facial distortion or expression inaccuracies, prohibit incorrect finger counts, prohibit low-clarity noise erasing details.
+```
+
+<a id="characters-stickers-35"></a>
+### 69. 실사 캐릭터 크로스오버 스틸
+
+작성자 [@DeepBlueX0](https://x.com/DeepBlueX0) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=characters-stickers-35#characters-stickers-35)** · [원본 게시물](https://x.com/DeepBlueX0/status/2132464622372581551)
+
+실사화된 애니메이션·게임 여성 캐릭터를 다른 명작의 상징적인 장면에 배치한 영화 스틸 컷입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=characters-stickers-35#characters-stickers-35"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/characters-stickers-35.webp" width="320" alt="실사 캐릭터 크로스오버 스틸 – GPT Image 2.6"></a>
+
+**프롬프트:**
+
+```text
+真人化動漫遊戲女角色 × 走錯經典名場面 × 跨作品情境重演 × Live Action Film Still 真人電影截幀。
+
+每張獨立抽取一位不同的成年動漫遊戲女角色，依據原作進行真人選角與造型還原，保留其經典容貌、髮型、主體服裝、身形比例及人物氣質，呈現真實的五官、皮膚與服裝材質。
+
+將她置於另一部知名動漫、遊戲或電影的代表性名場面之中，提取該場面的標誌性構圖、空間關係、關鍵道具及動作特徵，重新演繹具有辨識度的經典瞬間。
+
+根據主角自身的性格與能力，自然改寫她在這個場面中的行為、表情及反應，形成意料之外又符合人物特點的趣味情節。
+
+每張只出現一位主角，以真人電影實拍的方式呈現人物與場景，根據名場面的特點自由選擇攝影機位、鏡頭、光線及電影色調，保留必要的場景線索，突出角色與名場面之間的反差。
+
+六張角色與名場面組合不重複，構圖、景別及敘事獨立變化。
+
+9:16 直式，六張獨立單圖，分別生成，不拼圖、不分屏。左下深藍小圓點，後接白色極細體 DeepBlue。
+
+n=9
+```
+
+<a id="characters-stickers-36"></a>
+### 70. 인상파 ICM 슬로우싱크 화보
+
+작성자 [@DeepBlueX0](https://x.com/DeepBlueX0) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=characters-stickers-36#characters-stickers-36)** · [원본 게시물](https://x.com/DeepBlueX0/status/2132494760409751655)
+
+의도적 카메라 흔들림으로 만든 인상파 색채 흐름 속에 슬로우싱크 플래시로 실사 캐릭터를 선명하게 담아낸 예술 사진입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=characters-stickers-36#characters-stickers-36"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/characters-stickers-36.webp" width="320" alt="인상파 ICM 슬로우싱크 화보 – GPT Image 2.6"></a>
+
+**프롬프트:**
+
+```text
+真人化動漫遊戲女角色 × ICM 有意識的相機移動 × Impressionist Color 印象派色彩 × 慢速同步直閃 × Fine Art Photography 藝術攝影。
+
+每張獨立抽取一位不同的成年動漫遊戲女角色，保留原作具有辨識度的五官、髮型、服飾、身形比例及人物氣質。
+
+將角色置於具有浪漫主義繪畫美感的自然景觀中，捕捉她沉浸於美好時光的自然瞬間。
+
+曝光期間，依據景物的色彩分布與人物動作移動相機，使花草、水面、天空與自然光形成如印象派筆觸般交融的光學色塊。
+
+曝光結束前以短促柔和的直閃凝固人物，使清晰真實的面容自然融入流動的色彩之中。
+
+細膩的色調過渡，詩意的自然光，具有繪畫美感的攝影構圖，優雅的色彩關係與柔美的空間層次。
+
+自由設計場景、人物情緒、姿態、景別及運鏡方向，呈現浪漫、夢幻、溫柔且具有藝術感染力的真人攝影作品。
+
+9:16 直式，逐張獨立單圖。
+
+左下深藍小圓點，後接白色極細體 DeepBlue。
+
+n=9
+```
+
+<a id="characters-stickers-37"></a>
+### 71. 푸른 안개 문틈 파스텔 포스터
+
+작성자 [@DeepBlueX0](https://x.com/DeepBlueX0) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=characters-stickers-37#characters-stickers-37)** · [원본 게시물](https://x.com/DeepBlueX0/status/2126689067295473930)
+
+닫혀 가는 문틈 사이 푸른 안개 빛줄기와 파스텔 가루 속에서 캐릭터의 윤곽이 은은하게 드러나는 미니멀 아트 포스터입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=characters-stickers-37#characters-stickers-37"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/characters-stickers-37.webp" width="320" alt="푸른 안개 문틈 파스텔 포스터 – GPT Image 2.6"></a>
+
+**프롬프트:**
+
+```text
+動漫或遊戲女性角色 × 藍霧透光 × 粉彩筆殘屑 × 閉合瞬間
+
+每張獨立隨機抽取一位不同的熱門成年動漫或遊戲女性角色，保留其標誌性髮型、神情、服裝輪廓、配件與代表色。
+
+深灰背景中，一道即將閉合的不規則細門縫，薄薄藍霧讓穿過縫隙的光束清晰可見，細青粉彩筆殘屑在光束中央逐漸成焦，亮線隨門縫收窄。
+
+角色靠近光束，透過局部受光的髮絲、眉眼、服裝或標誌性配件顯露身份，其餘輪廓自然退入啞灰。根據角色自身的氣質、能力與故事，自由設計人物與光束、門縫及閉合瞬間的關係。
+
+以纖細霧白字體排版角色名稱及其對應作品名稱，文字位置、大小、方向與排列方式隨畫面構成自然調整，與光線、人物輪廓及負空間形成精緻的視覺平衡。
+
+保持統一的藝術語言，自由變化人物姿態、觀看角度、門縫形態、光束方向、粉彩殘屑分布及整體構圖。細膩粉彩質感，大面積留白，安靜、克制，具有神秘感與收藏級藝術海報的美感。
+
+左下深藍色實心圓點，後接極細字體「DeepBlue」。
+
+9:16 直式畫幅，每張分別生成。
+
+n=9
+```
+
+<a id="characters-stickers-38"></a>
+### 72. 고전 홍루몽 서예 시네마 포스터
+
+작성자 [@DeepBlueX0](https://x.com/DeepBlueX0) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=characters-stickers-38#characters-stickers-38)** · [원본 게시물](https://x.com/DeepBlueX0/status/2130597193119887803)
+
+87년판 홍루몽의 고전 미학과 인물별 개성 있는 서예 타이포그래피를 결합한 동양 시네마 인물 포스터입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=characters-stickers-38#characters-stickers-38"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/characters-stickers-38.webp" width="320" alt="고전 홍루몽 서예 시네마 포스터 – GPT Image 2.6"></a>
+
+**프롬프트:**
+
+```text
+87版《紅樓夢》古典影視美學 × 東方詩意電影攝影 × 性格化書法構圖 × 無意識女性魅力。
+
+以八十回脂評本《石頭記》為情節依據，借鑑87版電視劇的人物五官、妝髮、服飾、園林建築、室內陳設、色彩及表演美學，以成年女性重新演繹八位角色。
+
+依序獨立呈現以下八個原著場景：
+
+賢襲人｜第二十一回｜嬌嗔箴寶玉。晨起閨房，溫柔規勸寶玉，賢惠中流露嬌嗔與細膩心思。
+
+識寶釵｜第五十六回｜小惠全大體。議事之間兼顧眾人利益，端莊從容，洞察人情，展現成熟的處世智慧。
+
+慧紫鵑｜第五十七回｜情詞試寶玉。瀟湘館一帶，以黛玉將返回蘇州之言試探寶玉，神情靈動，兼具聰慧、俏皮與關切。
+
+勇晴雯｜第五十二回｜病補雀金裘。冬夜怡紅院，強撐病體，燈下修補孔雀毛捻線織成的雀金裘，病弱中透出倔強、傲氣與堅韌。
+
+俏平兒｜第五十二回｜情掩蝦鬚鐲。冬日怡紅院，私下向麝月交代失鐲之事，秀逸靈巧，兼具仁厚、機敏與處世分寸。
+
+敏探春｜第五十六回｜興利除宿弊。主持家務改革，與眾人商議大觀園管理事宜，英氣果敢、思維敏捷，展現從容自信的決策者氣質。
+
+憨湘雲｜第六十二回｜醉眠芍藥裀。醉臥花叢間的石磴，以鮫帕包裹芍藥花瓣作枕，落花滿身，扇子遺落，蜂蝶環繞，呈現天真豪爽、毫無拘束的自然情態。
+
+痴顰｜第五十七回｜慈姨媽愛語慰痴顰。與薛姨媽、寶釵交談，流露對親情與情感歸宿的渴望，清雅靈秀，兼具敏感、深情與嬌俏。
+
+依各自性格與原著情境，自由捕捉成年女性自然流露的獨特魅力，透過五官神態、靈動眼神、微表情、白皙肌膚、優美體態、古典衣裝及人物互動形成性格反差。保留真實肌膚紋理、自然碎髮、衣料垂墜與動態褶皺，服飾符合人物身份、季節與當下情境，避免刻意擺拍及媚態。
+
+以東方古典繪畫的疏密、虛實、留白與空間層次組織電影構圖，自由設計機位、景別、光影、色彩及敘事瞬間，呈現真實材質、細膩微表情與柔和的年代影像質感。
+
+將對應人物稱謂以性格化行楷大字融入畫面構圖，適度突出首字，依人物性格自由變化筆勢、字形、墨色、大小及疏密。賢則溫潤，識則端凝，慧則靈動，勇則峻拔，俏則秀逸，敏則利落，憨則灑脫，痴則婉轉。
+
+主文字整體尺度約占畫面長邊的三分之一至二分之一，以細仿宋小字呈現對應回數、情節名稱及符合原著的情境時間。依人物姿態、視線、光影與空間留白自由設計文字位置、排列方向及字級關係，使書法真正參與構圖，兼具古典文學氣韻、影視敘事及藝術海報的視覺張力。
+
+2:3直式，八位人物依序逐張獨立生成，每張僅呈現對應人物主題及文字，禁止拼圖、分屏及人物稱謂混用。左下深藍小圓點，後接白色極細體 DeepBlue。
+
+依序逐張獨立調用圖像生成工具，每次僅生成一張單圖（n=1），禁止拼圖及分屏，直至完成指定總張數。
+
+n=8
+```
+
+<a id="characters-stickers-39"></a>
+### 73. 천수 법상 아스트랄 인물 화보
+
+작성자 [@DeepBlueX0](https://x.com/DeepBlueX0) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=characters-stickers-39#characters-stickers-39)** · [원본 게시물](https://x.com/DeepBlueX0/status/2129721800850374918)
+
+실사화된 여성 캐릭터 등 뒤로 반투명한 거대 천수 법상이 빛나며 조각 같은 구도를 이루는 초현실 사진입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=characters-stickers-39#characters-stickers-39"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/characters-stickers-39.webp" width="320" alt="천수 법상 아스트랄 인물 화보 – GPT Image 2.6"></a>
+
+**프롬프트:**
+
+```text
+真人化動漫遊戲女角色 × Thousand-Armed Iconography 千手法相 × Sculptural Choreography 雕塑式編舞 × Astral Manifestation 靈體顯化 × 超現實寫實攝影。
+
+每張獨立隨機抽取一位不同作品的成年動漫遊戲女性角色，真人化呈現，保留原作標誌性外貌、衣裝與人物氣質。
+
+從角色的性格、能力與專屬意象出發，將其精神與力量具象化為身後一尊巨大化的半透明立體法相，呈現全息般的通透質感、空間縱深、內部光流及與周圍環境相互作用的光影。
+
+借鑑千手觀音的多臂構成美學，透過完整手臂的舒展、彎曲、層疊及疏密變化，形成富有韻律的輪廓、優美的負空間與雕塑般的整體構成。依畫面美感自由分配本體與法相的多臂結構。
+
+自由設計本體與法相之間的姿態呼應、手勢編舞、形態關係及能量表現，形成強烈的尺度反差、虛實對比與視覺敘事。
+
+真實肌膚與服裝材質，優雅的人體線條，細膩立體光影，兼具神性、藝術美感與宏大視覺張力。
+
+角色、法相形態、多臂構成、人物姿態、顯化材質、配色、場景與攝影構圖自由抽卡，整組核心創意各異。
+
+9:16，逐張生成獨立單圖。
+
+左下深藍小圓點，後接白色極細體 DeepBlue。
+
+n=3
+```
+
+<a id="characters-stickers-40"></a>
+### 74. 유리 모자이크 곡선 포스터
+
+작성자 [@DeepBlueX0](https://x.com/DeepBlueX0) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=characters-stickers-40#characters-stickers-40)** · [원본 게시물](https://x.com/DeepBlueX0/status/2126976208122589295)
+
+반투명 유리 조각이 물결 곡면을 이루며 캐릭터와 미니어처 장면을 하나의 이음선으로 잇는 정사각형 포스터입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=characters-stickers-40#characters-stickers-40"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/characters-stickers-40.webp" width="480" alt="유리 모자이크 곡선 포스터 – GPT Image 2.6"></a>
+
+**프롬프트:**
+
+```text
+熱門動漫遊戲女性角色 × 牽引曲面測地線 × 琉璃拼嵌 × 同路徑回讀。
+
+從熱門動漫與遊戲中隨機抽取一位成年女性角色，同組角色不重複。
+
+先從角色的代表色或原作場景的環境色中，選一種能襯出琉璃透光的低飽和色，鋪滿整張海報的背景。有色留白從畫面邊緣延續到弧面四周。背景深淺隨角色與場景決定，同組底色各異。
+
+半透明琉璃碎片疏鬆拼嵌成一道在方形中段橫向舒展的波浪弧面，兩端完整入畫。弧面與拼片配色取自角色衣裝和原作場景的光線。從左到右，一條像在曲面上拉緊的奶白細弧，是貫穿整件拼嵌作品的唯一主接縫。
+
+左端的琉璃裡嵌著一幕與角色故事有關、可清楚辨認的微縮場景。從小景中選一道能自然接上衣裝的痕跡，讓奶白細弧順著它原有的走勢延伸，中段正好成為角色一段有辨識度的衣裝外沿。最右端的磨亮琉璃映出同一條細弧的末段與左端同一幕小景的縮影。接縫與倒影在鏡片交界處接成一筆，從右端也能沿著衣緣讀回左端小景。
+
+保留角色標誌性的髮型、神情、衣裝與配飾。依她的姿態及衣裝輪廓決定曲面的起伏，讓人物融入同一件琉璃拼嵌。呈現通透的玻璃厚度、細緻片緣與克制的亮面反光。在較寬的留白處，以寬而細的字體排角色名，下一行小字排作品名。
+
+左下深藍色實心圓點，後接極細字體「DeepBlue」。
+
+n=6
 ```
 
 [← README로 돌아가기](../README_ko.md)

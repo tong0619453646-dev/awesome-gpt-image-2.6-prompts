@@ -3,7 +3,7 @@
 <a href="https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.6-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.6 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-476_cases-111111)](../README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-504_cases-111111)](../README.md#menu)
 [![Try GPT Image 2.6 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.6-on_APIKO-4F46E5)](https://apiko.app/models/gpt-image-2.6-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=model_try)
 [![GPT Image 2.6 API docs](https://img.shields.io/badge/GPT_Image_2.6-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2.6-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 🔤 Posters and typography · Awesome GPT Image 2.6 Prompts
 
-[← Back to the README](../README.md) · 78 cases on this page. The prompts are not translated.
+[← Back to the README](../README.md) · 88 cases on this page. The prompts are not translated.
 
 > Posters, cards, billboards and logos where the wording has to come out exactly.
 
@@ -98,9 +98,19 @@
 - [Still Warm Surreal Mitten Conceptual Poster](#posters-typography-85)
 - [Burgundy Knit Champagne-Studio Luxury Editorial](#posters-typography-86)
 - [Sculptural Architecture Exhibition Menswear Shoot](#posters-typography-87)
+- [Cropped Loungewear Candid Editorial Poster](#posters-typography-88)
+- [Split Photo and Fiber Embroidery Poster](#posters-typography-90)
+- [Red Light Projected Typography Streetwear Portrait](#posters-typography-91)
+- [Luxury Velvet Santa Streetwear Editorial](#posters-typography-92)
+- [Monochrome White Streetwear Burgundy Studio Campaign](#posters-typography-93)
+- [Red Square Winter Fur Fashion Portrait](#posters-typography-94)
+- [Giant Shuttlecock Avant-Garde Sports Ad](#posters-typography-95)
+- [Mid-Century European Vintage Travel Poster](#posters-typography-97)
+- [Burgundy Shirt Emerald Wall Luxury Wallpaper](#posters-typography-98)
+- [Winter Streetwear Neon Brushstroke Campaign Poster](#posters-typography-99)
 
 <a id="posters-typography-02"></a>
-### 94. Streetwear ad with the exact tagline
+### 102. Streetwear ad with the exact tagline
 
 by [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#render-exact-text) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-02#posters-typography-02)** · [Original post](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#render-exact-text)
 
@@ -120,7 +130,7 @@ No extra text, no watermarks, no unrelated logos.
 ```
 
 <a id="posters-typography-03"></a>
-### 95. Field & Flour bakery logo as a transparent PNG
+### 103. Field & Flour bakery logo as a transparent PNG
 
 by [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#design-a-reusable-logo) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-03#posters-typography-03)** · [Original post](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#design-a-reusable-logo)
 
@@ -138,7 +148,7 @@ Fully transparent background. Deliver a single centered logo with generous paddi
 ```
 
 <a id="posters-typography-04"></a>
-### 96. Shampoo billboard on a sunset highway
+### 104. Shampoo billboard on a sunset highway
 
 by [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#create-the-starting-image) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-04#posters-typography-04)** · [Original post](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#create-the-starting-image)
 
@@ -158,7 +168,7 @@ No watermarks, no logos.
 ```
 
 <a id="posters-typography-05"></a>
-### 97. Old teddy bear Christmas card
+### 105. Old teddy bear Christmas card
 
 by [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#design-a-holiday-card) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-05#posters-typography-05)** · [Original post](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#design-a-holiday-card)
 
@@ -193,7 +203,7 @@ Include ONLY this card text (verbatim):
 ```
 
 <a id="posters-typography-06"></a>
-### 98. Photo turned into a Baroque framed gallery poster
+### 106. Photo turned into a Baroque framed gallery poster
 
 by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-06#posters-typography-06)** · [Original post](https://x.com/Goodmanprotocol/status/2118193088128745875)
 
@@ -218,7 +228,7 @@ COMPOSITION & QUALITY: The entire poster must appear as one continuous image. No
 ```
 
 <a id="posters-typography-07"></a>
-### 99. Zen minimalist cover with a paper crane
+### 107. Zen minimalist cover with a paper crane
 
 by [@liyue_ai](https://x.com/liyue_ai) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-07#posters-typography-07)** · [Original post](https://x.com/liyue_ai/status/2118229801660264527)
 
@@ -240,7 +250,7 @@ by [@liyue_ai](https://x.com/liyue_ai) · 9:16 · **[▶ Run on APIKO](https://a
 ```
 
 <a id="posters-typography-08"></a>
-### 100. Photo extended into a poetic print poster
+### 108. Photo extended into a poetic print poster
 
 by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-08#posters-typography-08)** · [Original post](https://x.com/Goodmanprotocol/status/2118690776637161759)
 
@@ -304,7 +314,7 @@ No additional titles, watermarks, unnecessary text, or unrelated decorative elem
 ```
 
 <a id="posters-typography-09"></a>
-### 101. Swiss-style outdoor sports magazine poster
+### 109. Swiss-style outdoor sports magazine poster
 
 by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-09#posters-typography-09)** · [Original post](https://x.com/Goodmanprotocol/status/2119083132691615772)
 
@@ -349,7 +359,7 @@ IMPORTANT: The design must feel like a professionally art-directed magazine cove
 ```
 
 <a id="posters-typography-10"></a>
-### 102. Street-style ad poster template
+### 110. Street-style ad poster template
 
 by [@MrLarus](https://x.com/MrLarus) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-10#posters-typography-10)** · [Original post](https://x.com/MrLarus/status/2119096833293402157)
 
@@ -392,7 +402,7 @@ The final image should feel like a professionally art-directed streetwear or lif
 ```
 
 <a id="posters-typography-12"></a>
-### 103. Risograph concert poster in golden-hour backlight
+### 111. Risograph concert poster in golden-hour backlight
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-12#posters-typography-12)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-58)
 
@@ -405,7 +415,7 @@ risograph concert poster, golden hour backlight, wide angle, architectural compo
 ```
 
 <a id="posters-typography-13"></a>
-### 104. Bold-type movie poster in moody low-key light
+### 112. Bold-type movie poster in moody low-key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-13#posters-typography-13)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-59)
 
@@ -418,7 +428,7 @@ bold typographic movie key art, moody low-key lighting, isometric 3D render look
 ```
 
 <a id="posters-typography-14"></a>
-### 105. Minimal travel poster in even studio light
+### 113. Minimal travel poster in even studio light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-14#posters-typography-14)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-60)
 
@@ -431,7 +441,7 @@ minimal travel poster, even diffused studio light, top-down flat lay, 16:9 compo
 ```
 
 <a id="posters-typography-15"></a>
-### 106. Vintage book cover in fog with rim light
+### 114. Vintage book cover in fog with rim light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-15#posters-typography-15)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-61)
 
@@ -444,7 +454,7 @@ vintage book cover, volumetric fog with rim light, wide angle, architectural com
 ```
 
 <a id="posters-typography-17"></a>
-### 107. Risograph concert poster under a hard key light
+### 115. Risograph concert poster under a hard key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-17#posters-typography-17)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-63)
 
@@ -457,7 +467,7 @@ risograph concert poster, hard directional key light with subtle fill, 85mm lens
 ```
 
 <a id="posters-typography-18"></a>
-### 108. Bold-type movie poster in golden-hour backlight
+### 116. Bold-type movie poster in golden-hour backlight
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-18#posters-typography-18)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-64)
 
@@ -470,7 +480,7 @@ bold typographic movie key art, golden hour backlight, wide angle, architectural
 ```
 
 <a id="posters-typography-19"></a>
-### 109. Minimal travel poster in moody low-key light
+### 117. Minimal travel poster in moody low-key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-19#posters-typography-19)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-65)
 
@@ -483,7 +493,7 @@ minimal travel poster, moody low-key lighting, 100mm macro, commercial product p
 ```
 
 <a id="posters-typography-20"></a>
-### 110. Vintage book cover in even studio light
+### 118. Vintage book cover in even studio light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-20#posters-typography-20)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-66)
 
@@ -496,7 +506,7 @@ vintage book cover, even diffused studio light, 85mm lens, shallow depth of fiel
 ```
 
 <a id="posters-typography-22"></a>
-### 111. Risograph concert poster in soft window light
+### 119. Risograph concert poster in soft window light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-22#posters-typography-22)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-68)
 
@@ -509,7 +519,7 @@ risograph concert poster, soft window light, isometric 3D render look, 1:1 compo
 ```
 
 <a id="posters-typography-23"></a>
-### 112. Bold-type movie poster under a hard key light
+### 120. Bold-type movie poster under a hard key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-23#posters-typography-23)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-69)
 
@@ -522,7 +532,7 @@ bold typographic movie key art, hard directional key light with subtle fill, 85m
 ```
 
 <a id="posters-typography-24"></a>
-### 113. Minimal travel poster in golden-hour backlight
+### 121. Minimal travel poster in golden-hour backlight
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-24#posters-typography-24)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-70)
 
@@ -535,7 +545,7 @@ minimal travel poster, golden hour backlight, film grain, analog color science, 
 ```
 
 <a id="posters-typography-25"></a>
-### 114. Vintage book cover in moody low-key light
+### 122. Vintage book cover in moody low-key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-25#posters-typography-25)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-71)
 
@@ -548,7 +558,7 @@ vintage book cover, moody low-key lighting, isometric 3D render look, 2:3 compos
 ```
 
 <a id="posters-typography-27"></a>
-### 115. Risograph concert poster in fog with rim light
+### 123. Risograph concert poster in fog with rim light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-27#posters-typography-27)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-73)
 
@@ -561,7 +571,7 @@ risograph concert poster, volumetric fog with rim light, wide angle, architectur
 ```
 
 <a id="posters-typography-28"></a>
-### 116. Bold-type movie poster in soft window light
+### 124. Bold-type movie poster in soft window light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-28#posters-typography-28)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-74)
 
@@ -574,7 +584,7 @@ bold typographic movie key art, soft window light, isometric 3D render look, 1:1
 ```
 
 <a id="posters-typography-29"></a>
-### 117. Minimal travel poster under a hard key light
+### 125. Minimal travel poster under a hard key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-29#posters-typography-29)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-75)
 
@@ -587,7 +597,7 @@ minimal travel poster, hard directional key light with subtle fill, top-down fla
 ```
 
 <a id="posters-typography-30"></a>
-### 118. Vintage book cover in golden-hour backlight
+### 126. Vintage book cover in golden-hour backlight
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-30#posters-typography-30)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-76)
 
@@ -600,7 +610,7 @@ vintage book cover, golden hour backlight, wide angle, architectural composition
 ```
 
 <a id="posters-typography-32"></a>
-### 119. Risograph concert poster in even studio light
+### 127. Risograph concert poster in even studio light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-32#posters-typography-32)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-78)
 
@@ -613,7 +623,7 @@ risograph concert poster, even diffused studio light, 85mm lens, shallow depth o
 ```
 
 <a id="posters-typography-33"></a>
-### 120. Bold-type movie poster in fog with rim light
+### 128. Bold-type movie poster in fog with rim light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-33#posters-typography-33)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-79)
 
@@ -626,7 +636,7 @@ bold typographic movie key art, volumetric fog with rim light, wide angle, archi
 ```
 
 <a id="posters-typography-34"></a>
-### 121. Minimal travel poster in soft window light
+### 129. Minimal travel poster in soft window light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-34#posters-typography-34)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-80)
 
@@ -639,7 +649,7 @@ minimal travel poster, soft window light, 100mm macro, commercial product photog
 ```
 
 <a id="posters-typography-35"></a>
-### 122. Vintage book cover under a hard key light
+### 130. Vintage book cover under a hard key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-35#posters-typography-35)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-81)
 
@@ -652,7 +662,7 @@ vintage book cover, hard directional key light with subtle fill, 85mm lens, shal
 ```
 
 <a id="posters-typography-37"></a>
-### 123. Risograph concert poster in moody low-key light
+### 131. Risograph concert poster in moody low-key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-37#posters-typography-37)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-83)
 
@@ -665,7 +675,7 @@ risograph concert poster, moody low-key lighting, isometric 3D render look, 2:3 
 ```
 
 <a id="posters-typography-38"></a>
-### 124. Bold-type movie poster in even studio light
+### 132. Bold-type movie poster in even studio light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-38#posters-typography-38)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-84)
 
@@ -678,7 +688,7 @@ bold typographic movie key art, even diffused studio light, 85mm lens, shallow d
 ```
 
 <a id="posters-typography-39"></a>
-### 125. Oversized letter double-exposure landmark poster
+### 133. Oversized letter double-exposure landmark poster
 
 by [@Aiwithkami](https://x.com/Aiwithkami) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-39#posters-typography-39)** · [Original post](https://x.com/Aiwithkami/status/2125476933056217417)
 
@@ -755,7 +765,7 @@ Avoid ordinary travel-poster layouts, decorative clutter, excessive colours and 
 ```
 
 <a id="posters-typography-40"></a>
-### 126. Surrealist nested arches travel landmark poster
+### 134. Surrealist nested arches travel landmark poster
 
 by [@Naiknelofar788](https://x.com/Naiknelofar788) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-40#posters-typography-40)** · [Original post](https://x.com/Naiknelofar788/status/2122546769049624715)
 
@@ -805,7 +815,7 @@ Keep the nested arches as the signature element in every poster, but change the 
 ```
 
 <a id="posters-typography-41"></a>
-### 127. Hand-drawn ink doodle city travel poster
+### 135. Hand-drawn ink doodle city travel poster
 
 by [@Aiwithkami](https://x.com/Aiwithkami) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-41#posters-typography-41)** · [Original post](https://x.com/Aiwithkami/status/2124401464932184540)
 
@@ -830,7 +840,7 @@ Keep the artwork visually cohesive, highly detailed, charming, and instantly rec
 ```
 
 <a id="posters-typography-42"></a>
-### 128. Pastel watercolor skyline travel postcard
+### 136. Pastel watercolor skyline travel postcard
 
 by [@Naiknelofar788](https://x.com/Naiknelofar788) · 3:2 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-42#posters-typography-42)** · [Original post](https://x.com/Naiknelofar788/status/2124723328414048351)
 
@@ -862,7 +872,7 @@ Little thoughts for different destinations
 ```
 
 <a id="posters-typography-43"></a>
-### 129. Sculptural paper-cutout luxury beauty magazine cover
+### 137. Sculptural paper-cutout luxury beauty magazine cover
 
 by [@sipteaandcoffee](https://x.com/sipteaandcoffee) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-43#posters-typography-43)** · [Original post](https://x.com/sipteaandcoffee/status/2124234296877809889)
 
@@ -896,7 +906,7 @@ Vertical 3:4 composition, ultra-photorealistic, ultra-high-resolution, premium p
 ```
 
 <a id="posters-typography-44"></a>
-### 130. Vintage torn-paper mixed-media collage poster
+### 138. Vintage torn-paper mixed-media collage poster
 
 by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-44#posters-typography-44)** · [Original post](https://x.com/Goodmanprotocol/status/2122624949466923407)
 
@@ -934,7 +944,7 @@ IMPORTANT: Avoid simply placing the original photograph inside a rectangular fra
 ```
 
 <a id="posters-typography-45"></a>
-### 131. Three-Panel Y2K Direct-Flash Selfie Collage
+### 139. Three-Panel Y2K Direct-Flash Selfie Collage
 
 by [@MissDelulu9](https://x.com/MissDelulu9) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-45#posters-typography-45)** · [Original post](https://x.com/MissDelulu9/status/2128425217190150557)
 
@@ -959,7 +969,7 @@ No text, no watermark, no distortion, no warped face, no asymmetrical eyes, no d
 ```
 
 <a id="posters-typography-46"></a>
-### 132. Symbolic Visual Dissection Print Poster (5:7)
+### 140. Symbolic Visual Dissection Print Poster (5:7)
 
 by [@Just_sharon7](https://x.com/Just_sharon7) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-46#posters-typography-46)** · [Original post](https://x.com/Just_sharon7/status/2124546208442069073)
 
@@ -982,7 +992,7 @@ Then ask:
 ```
 
 <a id="posters-typography-47"></a>
-### 133. Split-Canvas Photo-to-Vintage-Adventure Poster
+### 141. Split-Canvas Photo-to-Vintage-Adventure Poster
 
 by [@Maercihh](https://x.com/Maercihh) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-47#posters-typography-47)** · [Original post](https://x.com/Maercihh/status/2123762035490222216)
 
@@ -1082,7 +1092,7 @@ A vertical split transformation rendering the upper half as crisp photorealistic
 ```
 
 <a id="posters-typography-48"></a>
-### 134. 1970s Halftone Cream-Paper Botanical Poster
+### 142. 1970s Halftone Cream-Paper Botanical Poster
 
 by [@Maercihh](https://x.com/Maercihh) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-48#posters-typography-48)** · [Original post](https://x.com/Maercihh/status/2125580413108371664)
 
@@ -1177,7 +1187,7 @@ Reimagines an uploaded plant, fruit, or flower photo into a 1970s retro editoria
 ```
 
 <a id="posters-typography-49"></a>
-### 135. Luxury Commercial Beverage Lifestyle Ad Poster
+### 143. Luxury Commercial Beverage Lifestyle Ad Poster
 
 by [@Maercihh](https://x.com/Maercihh) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-49#posters-typography-49)** · [Original post](https://x.com/Maercihh/status/2128117483643252890)
 
@@ -1316,7 +1326,7 @@ A customizable 3:4 commercial beverage campaign poster combining cinematic lifes
 ```
 
 <a id="posters-typography-50"></a>
-### 136. Hand-Painted Dashed White Fingerprint on Matte Black
+### 144. Hand-Painted Dashed White Fingerprint on Matte Black
 
 by [@churvikv](https://x.com/churvikv) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-50#posters-typography-50)** · [Original post](https://x.com/churvikv/status/2123819465796206817)
 
@@ -1337,7 +1347,7 @@ PALETTE: pure black, charcoal, soft white, pearl grey. Graphic poster feel, mini
 ```
 
 <a id="posters-typography-51"></a>
-### 137. Gilt Cloisonné & Stained-Glass Baroque Sunrise Tower
+### 145. Gilt Cloisonné & Stained-Glass Baroque Sunrise Tower
 
 by [@churvikv](https://x.com/churvikv) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-51#posters-typography-51)** · [Original post](https://x.com/churvikv/status/2122700397856834038)
 
@@ -1368,7 +1378,7 @@ PALETTE: emerald, cobalt, turquoise, violet, ruby red, molten gold, pale gold li
 ```
 
 <a id="posters-typography-52"></a>
-### 138. Cinematic Vintage Tiled Grid Portrait Poster
+### 146. Cinematic Vintage Tiled Grid Portrait Poster
 
 by [@Maercihh](https://x.com/Maercihh) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-52#posters-typography-52)** · [Original post](https://x.com/Maercihh/status/2122671563837436361)
 
@@ -1463,7 +1473,7 @@ Transforms an uploaded portrait into a vertical editorial poster assembled from 
 ```
 
 <a id="posters-typography-53"></a>
-### 139. Oversized Scenic-Filled Destination Travel Poster
+### 147. Oversized Scenic-Filled Destination Travel Poster
 
 by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-53#posters-typography-53)** · [Original post](https://x.com/Goodmanprotocol/status/2127347338096378074)
 
@@ -1515,7 +1525,7 @@ FINAL RESULT: A premium travel poster where the destination's name becomes a gia
 ```
 
 <a id="posters-typography-54"></a>
-### 140. Seasonal Korean Luxury Fashion Magazine Cover
+### 148. Seasonal Korean Luxury Fashion Magazine Cover
 
 by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-54#posters-typography-54)** · [Original post](https://x.com/Goodmanprotocol/status/2125825694693564441)
 
@@ -1582,7 +1592,7 @@ Output: Vertical 9:16 composition, full-bleed photography, premium editorial fin
 ```
 
 <a id="posters-typography-55"></a>
-### 141. 'ÉLORA' Stone-Wall Sunlight Fashion Cover
+### 149. 'ÉLORA' Stone-Wall Sunlight Fashion Cover
 
 by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-55#posters-typography-55)** · [Original post](https://x.com/Goodmanprotocol/status/2120744115751260312)
 
@@ -1614,7 +1624,7 @@ The final composition should resemble an exclusive luxury fashion magazine cover
 ```
 
 <a id="posters-typography-56"></a>
-### 142. Capsule Culture: Product Inside Luxury Blister Pack
+### 150. Capsule Culture: Product Inside Luxury Blister Pack
 
 by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:2 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-56#posters-typography-56)** · [Original post](https://x.com/Goodmanprotocol/status/2121138764651356560)
 
@@ -1643,7 +1653,7 @@ The final result should look like an extraordinary futuristic product launch cam
 ```
 
 <a id="posters-typography-57"></a>
-### 143. Zebra-Print Wrap Dress Luxury Fashion Editorial
+### 151. Zebra-Print Wrap Dress Luxury Fashion Editorial
 
 by [@mehvishs25](https://x.com/mehvishs25) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-57#posters-typography-57)** · [Original post](https://x.com/mehvishs25/status/2128141772257931590)
 
@@ -1674,7 +1684,7 @@ Important: The woman must remain unmistakably identical to the reference image. 
 ```
 
 <a id="posters-typography-58"></a>
-### 144. Electric-Blue Editorial Streetwear Campaign Poster
+### 152. Electric-Blue Editorial Streetwear Campaign Poster
 
 by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-58#posters-typography-58)** · [Original post](https://x.com/Goodmanprotocol/status/2121957609263739112)
 
@@ -1709,7 +1719,7 @@ The final result should look like an authentic, professionally art-directed fash
 ```
 
 <a id="posters-typography-59"></a>
-### 145. Golden-Bronze Sequin & Tousled Bob Beauty Editorial
+### 153. Golden-Bronze Sequin & Tousled Bob Beauty Editorial
 
 by [@mehvishs25](https://x.com/mehvishs25) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-59#posters-typography-59)** · [Original post](https://x.com/mehvishs25/status/2127771926378742095)
 
@@ -1738,7 +1748,7 @@ Negative prompt: Cartoon, anime, illustration, CGI, 3D render, doll-like face, a
 ```
 
 <a id="posters-typography-60"></a>
-### 146. Pastel 'DECEMBER' Balloon Tower Studio Portrait
+### 154. Pastel 'DECEMBER' Balloon Tower Studio Portrait
 
 by [@sada_ai](https://x.com/sada_ai) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-60#posters-typography-60)** · [Original post](https://x.com/sada_ai/status/2119008121196884364)
 
@@ -1755,7 +1765,7 @@ Edit the uploaded photo into a warm, photorealistic December balloon-letter stud
 ```
 
 <a id="posters-typography-61"></a>
-### 147. 'STEP INTO EASE' Oversized Futuristic Clog Ad
+### 155. 'STEP INTO EASE' Oversized Futuristic Clog Ad
 
 by [@ZDuo_MoreAi](https://x.com/ZDuo_MoreAi) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-61#posters-typography-61)** · [Original post](https://x.com/ZDuo_MoreAi/status/2126621875061031055)
 
@@ -1775,7 +1785,7 @@ Style: ultra-clean Apple-style minimalism crossed with a fashion campaign, hyper
 ```
 
 <a id="posters-typography-62"></a>
-### 148. Rose-Pink Coat in a Snowy Lantern Garden
+### 156. Rose-Pink Coat in a Snowy Lantern Garden
 
 by [@AaqibVx](https://x.com/AaqibVx) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-62#posters-typography-62)** · [Original post](https://x.com/AaqibVx/status/2128477103716978927)
 
@@ -1810,7 +1820,7 @@ No text, no watermark, no logos, no distorted hands, no artificial skin, no exag
 ```
 
 <a id="posters-typography-63"></a>
-### 149. Candid Crop-Top Fashion Editorial Snapshot
+### 157. Candid Crop-Top Fashion Editorial Snapshot
 
 by [@DeepBlueX0](https://x.com/DeepBlueX0) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-63#posters-typography-63)** · [Original post](https://x.com/DeepBlueX0/status/2128074988574085217)
 
@@ -1839,7 +1849,7 @@ n=6
 ```
 
 <a id="posters-typography-64"></a>
-### 150. Oriental Fantasy Semi-Realistic 3D Cover
+### 158. Oriental Fantasy Semi-Realistic 3D Cover
 
 by [@DeepBlueX0](https://x.com/DeepBlueX0) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-64#posters-typography-64)** · [Original post](https://x.com/DeepBlueX0/status/2129772558069506105)
 
@@ -1872,7 +1882,7 @@ n=6
 ```
 
 <a id="posters-typography-65"></a>
-### 151. Continuous-Line Modernist Landmark Poster
+### 159. Continuous-Line Modernist Landmark Poster
 
 by [@Ziha_ai](https://x.com/Ziha_ai) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-65#posters-typography-65)** · [Original post](https://x.com/Ziha_ai/status/2131729953397834055)
 
@@ -1903,7 +1913,7 @@ Vertical 4:5 aspect ratio, premium fine-art travel poster.
 ```
 
 <a id="posters-typography-66"></a>
-### 152. Japanese Editorial Pastel Watercolor Portrait
+### 160. Japanese Editorial Pastel Watercolor Portrait
 
 by [@mehvishs25](https://x.com/mehvishs25) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-66#posters-typography-66)** · [Original post](https://x.com/mehvishs25/status/2129234535674191932)
 
@@ -1938,7 +1948,7 @@ Avoid photorealism, 3D rendering, anime styling, cartoonish proportions, thick c
 ```
 
 <a id="posters-typography-67"></a>
-### 153. Spontaneous Elevated-Angle Film Street Portrait
+### 161. Spontaneous Elevated-Angle Film Street Portrait
 
 by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-67#posters-typography-67)** · [Original post](https://x.com/Goodmanprotocol/status/2119349664222986691)
 
@@ -1987,7 +1997,7 @@ OUTPUT: Vertical 9:16, highly detailed photorealism, authentic analog film aesth
 ```
 
 <a id="posters-typography-68"></a>
-### 154. Bespoke Aviation Uniform Editorial Snapshot
+### 162. Bespoke Aviation Uniform Editorial Snapshot
 
 by [@DeepBlueX0](https://x.com/DeepBlueX0) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-68#posters-typography-68)** · [Original post](https://x.com/DeepBlueX0/status/2129600870274986221)
 
@@ -2018,7 +2028,7 @@ n=6
 ```
 
 <a id="posters-typography-70"></a>
-### 155. 3x3 Luxury Editorial Portrait Collage
+### 163. 3x3 Luxury Editorial Portrait Collage
 
 by [@john_my07](https://x.com/john_my07) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-70#posters-typography-70)** · [Original post](https://x.com/john_my07/status/2121113418677801184)
 
@@ -2053,7 +2063,7 @@ No text, logos, watermarks, artificial beauty filters, or facial distortions. Ex
 ```
 
 <a id="posters-typography-71"></a>
-### 156. Split Photo-and-Risograph Symbol Poster
+### 164. Split Photo-and-Risograph Symbol Poster
 
 by [@harboriis](https://x.com/harboriis) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-71#posters-typography-71)** · [Original post](https://x.com/harboriis/status/2130268217159651476)
 
@@ -2082,7 +2092,7 @@ Apply subtle paper grain, Risograph ink stippling, and slight registration shift
 ```
 
 <a id="posters-typography-72"></a>
-### 157. Handheld Vinyl Mini-Figure Collectible Card
+### 165. Handheld Vinyl Mini-Figure Collectible Card
 
 by [@Ziha_ai](https://x.com/Ziha_ai) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-72#posters-typography-72)** · [Original post](https://x.com/Ziha_ai/status/2130228257241096650)
 
@@ -2153,7 +2163,7 @@ Output: One complete, premium-quality 3:4 landscape MINI FIGURE collectible card
 ```
 
 <a id="posters-typography-73"></a>
-### 158. Steep Overhead City Crowd Travel Painting
+### 166. Steep Overhead City Crowd Travel Painting
 
 by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-73#posters-typography-73)** · [Original post](https://x.com/Goodmanprotocol/status/2123066053639246141)
 
@@ -2180,7 +2190,7 @@ Restrictions: No additional text, captions, logos, borders, signatures, or water
 ```
 
 <a id="posters-typography-74"></a>
-### 159. Snowy Pine Forest Teddy-Coat Portrait
+### 167. Snowy Pine Forest Teddy-Coat Portrait
 
 by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-74#posters-typography-74)** · [Original post](https://x.com/Goodmanprotocol/status/2126237467150028807)
 
@@ -2201,7 +2211,7 @@ Use soft, diffused natural winter daylight, cool pastel tones, realistic skin te
 ```
 
 <a id="posters-typography-75"></a>
-### 160. Photo-and-1960s Pop-Art Vertical Diptych
+### 168. Photo-and-1960s Pop-Art Vertical Diptych
 
 by [@harboriis](https://x.com/harboriis) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-75#posters-typography-75)** · [Original post](https://x.com/harboriis/status/2126980337863627168)
 
@@ -2218,7 +2228,7 @@ A 3:4 portrait two-panel vertical diptych divided equally into a top panel and a
 ```
 
 <a id="posters-typography-76"></a>
-### 161. 3D Cereal Typography Milk-Splash Template
+### 169. 3D Cereal Typography Milk-Splash Template
 
 by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-76#posters-typography-76)** · [Original post](https://x.com/Goodmanprotocol/status/2129835366270321079)
 
@@ -2249,7 +2259,7 @@ CUSTOMIZE:
 ```
 
 <a id="posters-typography-77"></a>
-### 162. Floating Postage-Stamp Travel Postcard Surrealism
+### 170. Floating Postage-Stamp Travel Postcard Surrealism
 
 by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-77#posters-typography-77)** · [Original post](https://x.com/Goodmanprotocol/status/2121466614814220385)
 
@@ -2278,7 +2288,7 @@ OUTPUT: Ultra-realistic, visually captivating travel artwork, vertical 4:5 compo
 ```
 
 <a id="posters-typography-78"></a>
-### 163. Cyberpunk Cable-Diver 3D Character Sheet
+### 171. Cyberpunk Cable-Diver 3D Character Sheet
 
 by [@itsPixieVerse](https://x.com/itsPixieVerse) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-78#posters-typography-78)** · [Original post](https://x.com/itsPixieVerse/status/2118978209832435758)
 
@@ -2303,7 +2313,7 @@ Uniform PBR material fidelity throughout.
 ```
 
 <a id="posters-typography-79"></a>
-### 164. 2x2 Black-and-White Mascot Sticker Grid
+### 172. 2x2 Black-and-White Mascot Sticker Grid
 
 by [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-79#posters-typography-79)** · [Original post](https://x.com/Gdgtify/status/2131667879271559437)
 
@@ -2335,7 +2345,7 @@ OUTPUT: an instantly readable editorial icon that could headline a news story or
 ```
 
 <a id="posters-typography-81"></a>
-### 165. Swirling Doodle Negative-Space Word Poster
+### 173. Swirling Doodle Negative-Space Word Poster
 
 by [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-81#posters-typography-81)** · [Original post](https://x.com/Gdgtify/status/2125441849452040314)
 
@@ -2366,7 +2376,7 @@ OUTPUT: 8K, pure black and white, maximum graphic impact.
 ```
 
 <a id="posters-typography-82"></a>
-### 166. Snowy Mountain Pink-Knit 3x3 Collage
+### 174. Snowy Mountain Pink-Knit 3x3 Collage
 
 by [@Ziha_ai](https://x.com/Ziha_ai) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-82#posters-typography-82)** · [Original post](https://x.com/Ziha_ai/status/2121227240994427316)
 
@@ -2407,7 +2417,7 @@ Aspect Ratio: 3:4 portrait collage, high resolution, professional photography qu
 ```
 
 <a id="posters-typography-83"></a>
-### 167. Modern Short Qipao iPhone Magazine Layout
+### 175. Modern Short Qipao iPhone Magazine Layout
 
 by [@cai686888](https://x.com/cai686888) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-83#posters-typography-83)** · [Original post](https://x.com/cai686888/status/2129136083292328084)
 
@@ -2445,7 +2455,7 @@ Captures an East Asian woman in varied modern short qipao designs via candid iPh
 ```
 
 <a id="posters-typography-84"></a>
-### 168. Valparaíso Hand-Drawn Architectural Travel Poster
+### 176. Valparaíso Hand-Drawn Architectural Travel Poster
 
 by [@Andy4aicreate](https://x.com/Andy4aicreate) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-84#posters-typography-84)** · [Original post](https://x.com/Andy4aicreate/status/2126019163009286328)
 
@@ -2474,7 +2484,7 @@ Goodman
 ```
 
 <a id="posters-typography-85"></a>
-### 169. Still Warm Surreal Mitten Conceptual Poster
+### 177. Still Warm Surreal Mitten Conceptual Poster
 
 by [@Alyssa4aicreate](https://x.com/Alyssa4aicreate) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-85#posters-typography-85)** · [Original post](https://x.com/Alyssa4aicreate/status/2131181395523358921)
 
@@ -2504,7 +2514,7 @@ Inspired by Larus Canus
 ```
 
 <a id="posters-typography-86"></a>
-### 170. Burgundy Knit Champagne-Studio Luxury Editorial
+### 178. Burgundy Knit Champagne-Studio Luxury Editorial
 
 by [@AaqibVx](https://x.com/AaqibVx) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-86#posters-typography-86)** · [Original post](https://x.com/AaqibVx/status/2126194329379315944)
 
@@ -2577,7 +2587,7 @@ Exceptional 8K detail, ultra-realistic photography, premium cinematic colour gra
 ```
 
 <a id="posters-typography-87"></a>
-### 171. Sculptural Architecture Exhibition Menswear Shoot
+### 179. Sculptural Architecture Exhibition Menswear Shoot
 
 by [@AaqibVx](https://x.com/AaqibVx) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-87#posters-typography-87)** · [Original post](https://x.com/AaqibVx/status/2125935803608260651)
 
@@ -2615,6 +2625,504 @@ Exceptional photorealism, professional international fashion magazine photograph
 No AI-looking face, no plastic skin, no artificial whitening, no extra fingers, no distorted hands, no unrealistic body proportions, no cartoon effects, no excessive HDR, no fake bokeh, no text, no logos, no watermark.
 
 Aspect ratio: 4:5 vertical portrait.
+```
+
+<a id="posters-typography-88"></a>
+### 180. Cropped Loungewear Candid Editorial Poster
+
+by [@DeepBlueX0](https://x.com/DeepBlueX0) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-88#posters-typography-88)** · [Original post](https://x.com/DeepBlueX0/status/2129185520194662419)
+
+A candid 9:16 iPhone-style home portrait of an East Asian woman in minimalist cropped loungewear paired with bilingual editorial typography.
+
+<a href="https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-88#posters-typography-88"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/posters-typography-88.webp" width="320" alt="Cropped Loungewear Candid Editorial Poster – GPT Image 2.6"></a>
+
+**Prompt:**
+
+```text
+成年東亞女性 × 多樣化寬鬆超短款睡衣 × 極簡剪裁 × 廓形反差 × iPhone 抓拍 × Minimalist Editorial Typography。
+
+每張獨立隨機設計不同款式的睡衣，上裝採用極短衣長，下擺接近胸下線，完整包覆胸部，大幅展現腰腹線條。衣身保持寬鬆、柔軟、自然垂墜，兼顧睡眠舒適性與身材展示。領型、袖型、廓形、材質、配色及上下裝搭配自由變化，保留真實布料張力與動態褶皺。同組服裝結構各異。
+
+二十多歲成年東亞女性，白皙膚色，身材高挑修長，胸臀曲線明顯，腰身纖細。人物特徵、服裝、配色、髮型、場景與機位自由抽卡。
+
+居家日常隨機抽卡，朋友或伴侶視角，iPhone 自然抓拍，隨性動作與構圖，真實肌膚、生活細節、普通光線、手機直出質感。
+
+Minimalist Editorial Typography，中英雙語睡衣款式名稱，一句中文設計賣點文案，字體、字級、配色、位置自由排版。
+
+9:16，逐張生成獨立單圖。
+
+左下深藍小圓點，後接白色極細體 DeepBlue。
+
+n=6
+```
+
+<a id="posters-typography-90"></a>
+### 181. Split Photo and Fiber Embroidery Poster
+
+by [@Ziha_ai](https://x.com/Ziha_ai) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-90#posters-typography-90)** · [Original post](https://x.com/Ziha_ai/status/2132124901293363275)
+
+A 3:4 split editorial poster combining an untouched top photo with a contemporary linen fiber embroidery illustration and magazine typography below.
+
+<a href="https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-90#posters-typography-90"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/posters-typography-90.webp" width="320" alt="Split Photo and Fiber Embroidery Poster – GPT Image 2.6"></a>
+
+**Prompt:**
+
+```text
+Using only the single photo uploaded this time, create a 3:4 vertical "original photo + contemporary fiber embroidery editorial poster," one image per page, no overlapping.
+
+[Fixed layout]
+
+Top and bottom strictly divided by 50%, no seamless seams, no borders, no separation lines, no crossing of midlines.
+
+[Top part]
+
+Directly preserve the original photo, people, facial features, posture, clothing, environment, and colors without any changes. No re-drawing, face editing, color adjustment, deformation, or deletion of the subject.
+
+[Bottom part]
+
+Convert the same photo into a refined contemporary fiber embroidery illustration, accurately reproducing the person and environment. Use satin stitch embroidery, contour embroidery, and long and short needle embroidery to present delicate threads,
+
+three-dimensional needlework, and linen fabric texture, with clear and natural facial features.
+
+[Editing layout]
+
+Refer to Recent design contemporary visual language, using an independent publishing style with asymmetrical composition. Add eye-catching English titles, English subtitles, handwritten text, micro explanations, and a few embroidery doodles, arrows, and stars. The text is clear and accurate, not covering the subject.
+
+[Color and negative space]
+
+The peony blue, persimmon red, mustard yellow, olive green, and warm rice white are flexibly combined. The main illustration occupies 45%-55% of the lower half, while the overall graphics occupy 65%-70%, leaving 30%-35% blank space, with an 8%-12% margin.
+
+[Final Requirements】
+
+The original upper half is kept as is, while the lower half is artistically re-drawn. It is refined, warm, and layered, combining the texture of hand embroidery with high-end art magazine layout. All designs are strictly limited to the lower half.
+```
+
+<a id="posters-typography-91"></a>
+### 182. Red Light Projected Typography Streetwear Portrait
+
+by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-91#posters-typography-91)** · [Original post](https://x.com/Goodmanprotocol/status/2126611993826353619)
+
+A moody low-key close-up portrait of a bearded man in a charcoal hoodie with glowing crimson handwritten text projected across his face.
+
+<a href="https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-91#posters-typography-91"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/posters-typography-91.webp" width="320" alt="Red Light Projected Typography Streetwear Portrait – GPT Image 2.6"></a>
+
+**Prompt:**
+
+```text
+Create an ultra-realistic, cinematic close-up fashion portrait of a young adult man with short, slightly messy dark brown hair, a thick, well-groomed full beard, and a strong masculine facial structure.
+
+COMPOSITION & CAMERA:
+Vertical 9:16 portrait, tightly framed from a slightly low camera angle, capturing the face, neck, shoulders, and upper chest. The subject looks directly down toward the camera with a calm, confident, intense expression. His head is slightly tilted, creating a powerful editorial presence.
+
+WARDROBE:
+Oversized black charcoal hoodie with a thick, naturally folded hood around the neck. The hoodie fabric should have realistic cotton texture, subtle wrinkles, and natural shadows.
+
+SIGNATURE LIGHT EFFECT:
+Bright, glowing crimson-red handwritten typography and abstract signature-like scribbles are projected across the subject's face, forehead, cheeks, beard, neck, and hoodie. The red markings resemble handwritten autographs, energetic calligraphy, and spontaneous graffiti strokes.
+
+The glowing red writing should follow the natural contours of the face and clothing, wrapping around the cheekbones, jawline, neck, and fabric folds. Create realistic red light spill illuminating the skin and hoodie beneath the projected lettering.
+
+Replace any existing words with the exact customizable text: "YOUR NAME". Mix the name with abstract handwritten flourishes and energetic signature strokes. The lettering should appear integrated into the lighting rather than like flat digital text.
+
+LIGHTING & ATMOSPHERE:
+Dramatic low-key cinematic lighting, deep shadows, subtle warm skin highlights, intense crimson-red projected light, and a dark teal-black studio background. High contrast between the red illumination and cool dark surroundings.
+
+PHOTOGRAPHIC STYLE:
+Luxury streetwear campaign, experimental fashion photography, underground editorial aesthetic, cinematic color grading, realistic skin pores, detailed beard texture, natural facial imperfections, sharp facial focus, shallow depth of field, professional full-frame camera photography.
+
+QUALITY:
+Photorealistic, extremely detailed, authentic photographic appearance, sophisticated composition, natural anatomy, realistic lighting interactions, no artificial CGI appearance.
+
+FORMAT:
+Vertical 9:16, high-resolution editorial photography.
+
+AVOID:
+Cartoon aesthetics, plastic skin, excessive retouching, distorted facial features, illegible cluttered typography, watermarks, logos, extra fingers, and artificial-looking neon effects.
+```
+
+<a id="posters-typography-92"></a>
+### 183. Luxury Velvet Santa Streetwear Editorial
+
+by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-92#posters-typography-92)** · [Original post](https://x.com/Goodmanprotocol/status/2127658354726346846)
+
+A bold red-studio Christmas fashion campaign dressing a reference subject in deep-red velvet Santa streetwear beside a scarf-wearing reindeer.
+
+<a href="https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-92#posters-typography-92"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/posters-typography-92.webp" width="320" alt="Luxury Velvet Santa Streetwear Editorial – GPT Image 2.6"></a>
+
+> 📎 Upload your own reference image for this one.
+
+**Prompt:**
+
+```text
+CINEMATIC CHRISTMAS FASHION EDITORIAL | UNIVERSAL EDITION
+
+Create an ultra-realistic, high-end Christmas fashion campaign using the uploaded reference photographs of the person.
+
+1. SUBJECT & IDENTITY PRESERVATION
+
+Use the uploaded photograph as the exact identity reference for the main subject. Preserve their original facial features, face shape, skin tone, hairstyle, facial hair (if present), and natural proportions. Maintain strong facial resemblance and identity consistency. Do not redesign or replace the person's appearance.
+
+2. CHRISTMAS OUTFIT & STYLING
+
+Dress the subject in a luxurious deep-red velvet Santa Claus outfit featuring thick white faux-fur trimming, a matching Santa hat, a stylish black leather belt, and clean white sneakers. Add sleek black rectangular sunglasses for a cool, contemporary streetwear aesthetic.
+
+3. POSE & EXPRESSION
+
+Position the subject standing confidently with arms crossed, chin slightly raised, and a relaxed, charismatic expression. Create a powerful fashion-editorial attitude with natural body language.
+
+4. REINDEER COMPANION
+
+Place a majestic, photorealistic brown reindeer beside the subject, featuring detailed natural fur, impressive antlers, and a festive knitted scarf with traditional red, green, and white Christmas patterns.
+
+5. ENVIRONMENT & COMPOSITION
+
+Create a seamless crimson-red photography studio with a matching red floor and background. Add floating metallic silver confetti throughout the scene for a festive atmosphere. Use dramatic low-angle photography, full-body framing, and a slightly exaggerated foreground perspective.
+
+6. LIGHTING & PHOTOGRAPHY
+
+Professional cinematic studio lighting, soft frontal illumination, subtle rim lighting, realistic shadows, rich velvet textures, detailed fabric rendering, and natural skin tones. Capture the scene like a luxury international Christmas advertising campaign.
+
+7. FINAL VISUAL STYLE
+
+Ultra-photorealistic luxury fashion photography, modern Christmas streetwear editorial, bold cinematic composition, premium commercial photography, realistic anatomy, exceptional detail, sharp focus, and sophisticated festive styling.
+
+IMPORTANT: Use the uploaded photograph strictly as the identity reference. Preserve the person's recognizable appearance while recreating the entire outfit, pose, environment, and Christmas concept. No text, no logos, no watermark, no cartoon effects, or artificial CGI appearance.
+```
+
+<a id="posters-typography-93"></a>
+### 184. Monochrome White Streetwear Burgundy Studio Campaign
+
+by [@AaqibVx](https://x.com/AaqibVx) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-93#posters-typography-93)** · [Original post](https://x.com/AaqibVx/status/2130297195756912669)
+
+A luxury full-body fashion campaign featuring a reference woman in all-white tailored streetwear inside an architectural burgundy studio.
+
+<a href="https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-93#posters-typography-93"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/posters-typography-93.webp" width="320" alt="Monochrome White Streetwear Burgundy Studio Campaign – GPT Image 2.6"></a>
+
+**Prompt:**
+
+```text
+-Create an extraordinary, world-class LUXURY FASHION CAMPAIGN featuring the EXACT SAME WOMAN from the reference photograph.
+
+THE CREATIVE VISION:
+Imagine a multimillion-dollar campaign for an exclusive European luxury fashion house. The photograph must look like a genuine photograph captured by a legendary fashion photographer, not an AI-generated image.
+
+FACE IDENTITY — NON-NEGOTIABLE:
+Preserve her exact original face. Maintain her original facial structure, eyes, eyebrows, nose, lips, jawline, skin tone and natural facial proportions. Keep her beautiful dark eyes, signature sleek black ponytail and recognizable facial identity. No face replacement, no beautification that changes her appearance, no artificial skin.
+
+THE SIGNATURE POSE:
+A striking full-body standing editorial pose.
+She stands confidently in a sophisticated three-quarter position, one leg slightly forward, weight naturally balanced. Both arms relaxed down alongside her body, hands naturally visible and elegantly positioned. Shoulders relaxed, neck straight, head naturally aligned, eyes looking directly into the camera.
+
+Her expression is effortlessly confident, sophisticated and captivating. No exaggerated smile, no awkward body positioning.
+
+THE DESIGNER WARDROBE:
+An exclusive monochromatic WHITE luxury streetwear collection:
+- Beautifully tailored white cropped designer top.
+- Premium oversized white bomber jacket with structured shoulders.
+- High-end white wide-leg cargo trousers with architectural detailing.
+- Statement white leather platform combat boots with refined metallic accents.
+- Minimal silver jewellery.
+
+Every garment must have realistic stitching, premium fabric texture, natural folds and exceptional tailoring.
+
+THE ENVIRONMENT:
+An extraordinary architectural burgundy studio with deep wine-red walls, sculptural design elements, brushed champagne-gold metallic accents and subtle atmospheric lighting.
+
+The background should feel expensive, artistic and sophisticated. Avoid ordinary studio backdrops.
+
+LIGHTING & PHOTOGRAPHY:
+Professional cinematic editorial lighting, beautifully sculpted facial shadows, soft highlights on her hair, realistic skin texture, natural reflections and exquisite contrast between the white outfit and burgundy environment.
+
+Captured with a Hasselblad medium-format camera aesthetic, 85mm fashion portrait lens, exceptional optical clarity and sophisticated film color grading.
+
+FINAL ART DIRECTION:
+Vogue-level luxury editorial.
+Iconic model presence.
+Natural human realism.
+Perfectly controlled composition.
+Premium international fashion-house aesthetics.
+Ultra-detailed 8K photographic finish.
+
+STRICT NEGATIVE INSTRUCTIONS:
+No identity changes, no different face, no artificial whitening, no plastic skin, no distorted anatomy, no extra fingers, no awkward hands, no sitting, no jumping, no raised arms, no cropped feet, no text, no logos, no watermark.
+
+The final image must look like an actual luxury fashion campaign photographed for a world-famous designer label.
+```
+
+<a id="posters-typography-94"></a>
+### 185. Red Square Winter Fur Fashion Portrait
+
+by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-94#posters-typography-94)** · [Original post](https://x.com/Goodmanprotocol/status/2126303668983238817)
+
+A candid winter evening fashion portrait in Moscow's Red Square featuring a blonde woman in an oversized fur coat and black ushanka hat.
+
+<a href="https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-94#posters-typography-94"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/posters-typography-94.webp" width="320" alt="Red Square Winter Fur Fashion Portrait – GPT Image 2.6"></a>
+
+**Prompt:**
+
+```text
+LUXURY RUSSIAN WINTER FASHION PORTRAIT | RED SQUARE, MOSCOW
+
+Create an ultra-realistic winter fashion photograph of an elegant young adult woman standing in Red Square, Moscow, during a cold winter evening.
+
+OUTFIT:
+She wears an oversized, luxurious brown fur coat with rich, realistic fur texture and a large black Russian ushanka fur hat featuring a small traditional red star emblem. Her hands are covered in oversized matching brown fur mittens, with one mitten gently raised near her lips, creating a cozy, sophisticated winter pose.
+
+APPEARANCE:
+Blonde hair falling naturally around her face, delicate facial features, subtle natural makeup, softly flushed cheeks, and a calm, thoughtful expression. She gazes slightly to the side, away from the camera.
+
+BACKGROUND:
+The iconic Moscow Kremlin walls and Spasskaya Tower are clearly visible behind her, illuminated by warm golden architectural lighting. Deep lavender-blue winter twilight sky, subtle falling snowflakes, and a snow-covered Red Square.
+
+PHOTOGRAPHY STYLE:
+High-end editorial winter fashion photography, candid street-style aesthetic, realistic skin texture, intricate fur details, soft direct camera flash, balanced warm and cool lighting, shallow depth of field while keeping the Kremlin recognizable, cinematic color grading, authentic Russian winter atmosphere.
+
+COMPOSITION:
+Vertical 9:16 portrait, waist-up framing, subject positioned centrally in the foreground, natural pose, slightly off-camera gaze, professional DSLR photography, photorealistic, exceptional detail.
+
+No artificial appearance, no watermark, no text.
+```
+
+<a id="posters-typography-95"></a>
+### 186. Giant Shuttlecock Avant-Garde Sports Ad
+
+by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-95#posters-typography-95)** · [Original post](https://x.com/Goodmanprotocol/status/2124756790143488011)
+
+A surreal 1:1 luxury sportswear campaign featuring a female badminton athlete reclining on a monumental shuttlecock in a deep-green mirrored studio.
+
+<a href="https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-95#posters-typography-95"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/posters-typography-95.webp" width="480" alt="Giant Shuttlecock Avant-Garde Sports Ad – GPT Image 2.6"></a>
+
+**Prompt:**
+
+```text
+BADMINTON | AVANT-GARDE SPORTS FASHION ADVERTISING CAMPAIGN
+
+Create an extraordinary, high-end avant-garde sports fashion advertisement that blends professional badminton, surrealist sculpture and luxury editorial photography. The central element is a gigantic badminton shuttlecock, dramatically enlarged and designed as a monumental sculptural installation, resembling an oversized piece of contemporary designer furniture.
+
+1. ATHLETE & POSE
+
+Feature a female professional badminton athlete casually reclining across the curved surface of the enormous shuttlecock. Her pose should feel effortless, confident and fashion-forward, with one arm naturally supporting her upper body and her legs positioned elegantly across the sculpture. Maintain realistic human proportions, natural body positioning and authentic athletic posture. She wears a stylish professional badminton outfit consisting of a modern sports jersey, black athletic shorts, white sports socks and premium badminton court shoes. Her overall appearance should communicate the confidence and elegance of a luxury sportswear campaign.
+
+2. SHUTTLECOCK SCULPTURE
+
+Make the oversized badminton shuttlecock the dominant architectural feature of the composition. Its rounded cork head should have a refined, slightly textured surface, while its large white feathered structure should extend outward in a dramatic, sculptural arrangement. Incorporate realistic feather details, subtle shadows and carefully crafted proportions. The athlete should appear naturally integrated into the sculpture, as though reclining on an extraordinary piece of contemporary furniture.
+
+3. TYPOGRAPHY & GRAPHIC DESIGN
+
+Position the enormous word "BADMINTON" prominently across the upper background in bold, oversized, condensed uppercase typography. Use a warm ivory or cream-white color with a powerful editorial presence. The lettering should be clean, sharp and highly legible, creating a strong visual identity without competing with the athlete. Include a small, subtle badminton shuttlecock graphic near the typography as a complementary design detail.
+
+4. ENVIRONMENT & BACKGROUND
+
+Set the entire composition inside a sophisticated deep burnt-green studio with a rich forest-green backdrop. The environment should feel like a premium advertising photography studio rather than a conventional badminton court. Use a highly polished, glossy mirrored floor that produces beautiful reflections of the athlete, shuttlecock sculpture and studio lighting. Keep the background minimal and uncluttered to emphasize the monumental installation.
+
+5. LIGHTING & VISUAL AESTHETICS
+
+Use cinematic studio lighting with carefully controlled highlights, soft directional shadows and subtle reflections. Illuminate the white shuttlecock sculpture to emphasize its textures and three-dimensional structure while maintaining beautiful skin tones and realistic fabric details. Introduce subtle atmospheric depth and sophisticated color grading for a polished luxury campaign appearance.
+
+6. FINAL ART DIRECTION
+
+The final image should resemble an internationally recognized luxury sportswear advertising campaign, combining avant-garde fashion photography, monumental product sculpture, surreal creative direction and contemporary graphic design. Maintain exceptional photorealism, precise anatomy, realistic materials, sophisticated composition and professional commercial photography quality.
+
+OUTPUT: Square 1:1 aspect ratio, full-body athlete, oversized sculptural shuttlecock, dominant BADMINTON typography, balanced editorial composition, ultra-detailed textures, cinematic lighting, premium advertising finish. No watermark, no unnecessary objects, no distorted anatomy or artificial-looking details.
+```
+
+<a id="posters-typography-97"></a>
+### 187. Mid-Century European Vintage Travel Poster
+
+by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-97#posters-typography-97)** · [Original post](https://x.com/Goodmanprotocol/status/2128870427217039678)
+
+A nostalgic 2:3 mid-century European tourism poster featuring bold hand-painted city typography over a layered vintage architectural collage.
+
+<a href="https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-97#posters-typography-97"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/posters-typography-97.webp" width="320" alt="Mid-Century European Vintage Travel Poster – GPT Image 2.6"></a>
+
+**Prompt:**
+
+```text
+VINTAGE CITY TRAVEL POSTER | RETRO ILLUSTRATED ARCHITECTURAL COLLAGE
+
+Create a stunning, highly detailed vintage European travel poster celebrating [CITY / LOCATION], inspired by mid-century European tourism advertisements, classic screen printing, and nostalgic hand-illustrated travel artwork.
+
+1. MAIN COMPOSITION & TYPOGRAPHY
+
+- Feature the city name in enormous, bold, hand-painted vintage lettering across the upper portion.
+- Use expressive retro typography in warm cream or ivory, with subtle distressed ink texture.
+- Place the lettering against a rich, vibrant red background.
+- Add a curved decorative brushstroke beneath the city name.
+
+2. ICONIC LANDMARKS
+
+Showcase several instantly recognizable landmarks and architectural attractions of [CITY / LOCATION], arranged in an imaginative, layered architectural collage.
+
+- Include the city's most famous monuments, historic buildings, squares, fountains, and architectural symbols.
+- Position the landmarks at different depths and scales to create a visually rich composition.
+- Preserve recognizable architectural details, silhouettes, facades, columns, windows, statues, and decorative elements.
+- Make the landmarks the central focus of the artwork.
+
+3. FOREGROUND & LOCAL CHARACTER
+
+Add charming local details that give the poster its identity:
+
+- A vintage automobile associated with the era.
+- Traditional street lamps and decorative street furniture.
+- Outdoor cafés with umbrellas, tables, and chairs.
+- Small trees, flowering branches, and decorative greenery.
+- Local statues, fountains, and subtle cultural elements.
+
+4. ARTISTIC STYLE & COLOR PALETTE
+
+Use an authentic retro illustrated travel-poster aesthetic:
+
+- Hand-drawn black ink outlines.
+- Vintage lithographic and screen-printing textures.
+- Slightly imperfect ink registration.
+- Bold, flat color blocks with minimal shading.
+- Warm cream, vivid crimson red, golden yellow, and deep charcoal black.
+- Subtle aged paper grain and distressed print imperfections.
+- Charming 1950s–1960s European tourism poster atmosphere.
+
+5. LAYOUT & PRINT FINISH
+
+- Vertical 2:3 poster composition.
+- Richly illustrated, tightly arranged architectural details.
+- Balanced visual hierarchy with large typography at the top and landmarks filling the center.
+- Cream-colored vintage paper border.
+- Crisp hand-illustrated details with an authentic antique print finish.
+- Premium collectible travel-art aesthetic.
+
+IMPORTANT: Make the city immediately recognizable through its actual landmarks and local architectural identity. Avoid generic buildings, modern photorealism, 3D rendering, gradients, contemporary graphic design, and photographic elements.
+
+FINAL RESULT: A beautiful, nostalgic, richly detailed vintage travel poster that looks like an original collectible European tourism advertisement from the golden age of travel.
+```
+
+<a id="posters-typography-98"></a>
+### 188. Burgundy Shirt Emerald Wall Luxury Wallpaper
+
+by [@AaqibVx](https://x.com/AaqibVx) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-98#posters-typography-98)** · [Original post](https://x.com/AaqibVx/status/2132065423478981035)
+
+An ultra-photorealistic 9:16 men's luxury fashion portrait styling a reference subject in a deep burgundy shirt against an emerald-green wall.
+
+<a href="https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-98#posters-typography-98"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/posters-typography-98.webp" width="320" alt="Burgundy Shirt Emerald Wall Luxury Wallpaper – GPT Image 2.6"></a>
+
+**Prompt:**
+
+```text
+# THE TROPICAL ICON — ULTRA-PREMIUM 8K CINEMATIC WALLPAPER
+
+Transform the man in the reference photograph into an extraordinary, iconic luxury fashion editorial portrait. The final image must look like a breathtaking 8K professional photograph captured for an elite international fashion magazine.
+
+### 1. FACE & IDENTITY — ABSOLUTE PRIORITY
+Preserve the exact original facial identity of the man. Maintain his natural facial proportions, eyes, nose, lips, jawline, skin tone and recognizable features. No face replacement, no artificial beautification, no exaggerated facial modifications. Keep realistic skin texture and natural details.
+
+### 2. HAIRSTYLE & GROOMING
+Maintain his naturally thick, dark, voluminous curly hairstyle, but refine it into a perfectly styled, effortlessly attractive look. Keep his original beard identity with clean, realistic grooming.
+
+### 3. FASHION — SIGNATURE LUXURY
+Replace the bright orange tropical shirt with a sophisticated premium deep burgundy open-collar designer shirt, featuring subtle luxury detailing and a beautifully tailored fit. Pair it with elegant black tailored trousers. Add premium gold-frame sunglasses with realistic dark lenses. Every clothing detail should look exceptionally realistic and expensive.
+
+### 4. POSE & ATTITUDE
+Create a confident, effortlessly stylish editorial pose. Slightly angled shoulders, relaxed posture, one hand casually positioned near the pocket. His head should be naturally straight, with a subtle confident expression. The overall attitude should communicate timeless confidence, elegance and star power.
+
+### 5. BACKGROUND & ENVIRONMENT
+Create a stunning minimalist architectural background featuring a rich deep emerald-green textured wall with subtle natural shadows and sophisticated visual depth. Add a soft cinematic sunlight gradient for a premium editorial atmosphere. Keep the background clean, uncluttered and visually striking.
+
+### 6. CINEMATIC LIGHTING
+Professional luxury fashion photography lighting, beautifully controlled highlights, realistic shadows, natural skin tones, subtle golden rim lighting, exceptional contrast and sophisticated colour grading.
+
+### 7. PHOTOGRAPHIC QUALITY
+Ultra-photorealistic, true 8K UHD quality, extremely detailed facial features, realistic hair strands, visible fabric texture, premium lens rendering, sharp subject focus, professional colour science, high dynamic range, cinematic depth, flawless composition.
+
+### 8. WALLPAPER COMPOSITION
+Vertical 9:16 composition, perfectly balanced framing, subject positioned elegantly in the frame, beautiful negative space, premium smartphone wallpaper aesthetics. The image must remain crisp, detailed and visually impressive even on a large 8K display.
+
+**FINAL VISION:** An unforgettable luxury fashion icon portrait — sophisticated, masculine, stylish, cinematic, timeless and extraordinarily realistic. No cartoon appearance, no CGI look, no plastic skin, no distorted anatomy, no text, no watermark. Create a genuine photographic masterpiece.
+```
+
+<a id="posters-typography-99"></a>
+### 189. Winter Streetwear Neon Brushstroke Campaign Poster
+
+by [@abs_crea8or](https://x.com/abs_crea8or) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-99#posters-typography-99)** · [Original post](https://x.com/abs_crea8or/status/2129981136222695575)
+
+A 3:4 luxury men's winter streetwear editorial outside European stone architecture overlaid with dynamic neon-yellow brushstrokes and 2027 typography.
+
+<a href="https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-99#posters-typography-99"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/posters-typography-99.webp" width="320" alt="Winter Streetwear Neon Brushstroke Campaign Poster – GPT Image 2.6"></a>
+
+> 📎 Upload your own reference image for this one.
+
+**Prompt:**
+
+```text
+Use my uploaded photograph as the ONLY facial identity and appearance reference. Create an ultra-realistic, high-end men's fashion editorial photograph inspired by the reference image, combining luxury winter streetwear photography with bold, contemporary graphic design.
+
+- Preserve my exact facial identity, facial structure, skin tone, eyes, nose, lips, ears, and natural facial proportions.
+- Maintain my natural age and realistic skin texture.
+- Do not beautify, reshape, retouch excessively, or change my identity.
+- Keep my hairstyle natural and consistent with my reference photograph.
+- The final subject must clearly look like the same person in my uploaded photograph.
+
+Dress me in a premium oversized winter streetwear outfit:
+
+- Long, oversized black wool overcoat with a luxurious structured silhouette.
+- Cream-colored textured knitted sweater underneath.
+- Relaxed-fit black wide-leg tailored trousers.
+- Black-and-white premium low-top sneakers.
+- Dark charcoal or black knitted beanie.
+- Minimal accessories for a clean, sophisticated appearance.
+
+The outfit should look fashionable, naturally fitted, and editorial-ready.
+
+- Full-body standing fashion pose.
+- One hand casually placed inside the trouser pocket.
+- The other hand slightly raised near the chest in a relaxed natural gesture.
+- One leg positioned slightly forward with a subtle crossed-leg stance.
+- Relaxed shoulders and confident posture.
+- Direct eye contact with the camera.
+- Natural, calm, confident facial expression.
+
+Place me outside a sophisticated modern European architectural building.
+
+Include:
+
+- Grey stone building facade.
+- Large dark-framed architectural windows.
+- Broad stone steps.
+- Elegant urban pavement.
+- A few scattered autumn leaves on the ground.
+- Natural overcast daylight with soft shadows.
+
+The environment should feel like a luxury street-style fashion photoshoot in an upscale city.
+
+Add bold, oversized, hand-painted neon-yellow brushstroke graphics across the composition.
+
+- Create large dynamic looping brushstroke shapes behind and around the subject.
+- Allow some yellow strokes to overlap the foreground without obscuring the face.
+- Add the year 2027 in large, elegant black handwritten script on a prominent yellow brushstroke banner across the middle-right portion of the image.
+- Place the small uppercase text AI TRENDS in white at the top-left corner.
+- Add a short yellow underline beneath AI TRENDS.
+- Keep all typography clean, sharp, correctly spelled, and professionally positioned.
+
+- Vertical 3:4 aspect ratio.
+- Full-body composition with the entire outfit and sneakers visible.
+- Subject positioned centrally.
+- Eye-level fashion photography perspective.
+- Natural perspective and realistic body proportions.
+- Professional DSLR photography.
+- 50mm lens aesthetic.
+- Sharp focus on the subject with realistic architectural details.
+- Balanced negative space for graphic elements.
+
+- Soft natural daylight.
+- Realistic skin tones and fabric textures.
+- Detailed wool, knitwear, and trouser materials.
+- Natural shadows and highlights.
+- Premium fashion-magazine color grading.
+- Ultra-photorealistic finish.
+- High-resolution professional commercial photography.
+
+The final image should resemble a premium fashion campaign poster created by a professional fashion photographer and graphic designer.
+
+Visual keywords: Luxury streetwear, urban fashion editorial, oversized winter coat, bold neon-yellow brushstrokes, modern typography, 2027 fashion campaign, contemporary graphic design, premium magazine aesthetic.
+
+IMPORTANT: Prioritize facial identity preservation, realistic anatomy, accurate outfit details, and clean graphic composition. Do not crop the shoes, distort the hands, introduce extra limbs, or allow graphic elements to obscure the subject's face.
 ```
 
 [← Back to the README](../README.md)

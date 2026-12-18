@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.6-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.6 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-476_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-504_cases-111111)](../README_ko.md#menu)
 [![Try GPT Image 2.6 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.6-on_APIKO-4F46E5)](https://apiko.app/ko/models/gpt-image-2.6-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=model_try)
 [![GPT Image 2.6 API docs](https://img.shields.io/badge/GPT_Image_2.6-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2.6-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=docs)
 
@@ -82,7 +82,7 @@
 - [어두운 계단 직광 플래시 화보](#scenes-places-60)
 
 <a id="scenes-places-01"></a>
-### 417. 일본 옛 골목 감성의 랜드마크
+### 445. 일본 옛 골목 감성의 랜드마크
 
 작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-01#scenes-places-01)** · [원본 게시물](https://x.com/Naiknelofar788/status/2118968665769197976)
 
@@ -109,7 +109,7 @@ Vertical 4:5 composition. No artificial HDR, no exaggerated colours, no cartoon 
 ```
 
 <a id="scenes-places-02"></a>
-### 418. 브루탈리즘 아트리움, 안개와 림 라이트
+### 446. 브루탈리즘 아트리움, 안개와 림 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-02#scenes-places-02)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-197)
 
@@ -122,7 +122,7 @@ brutalist atrium, volumetric fog with rim light, isometric 3D render look, 3:4 c
 ```
 
 <a id="scenes-places-03"></a>
-### 419. 재팬디 거실, 부드러운 창문 빛
+### 447. 재팬디 거실, 부드러운 창문 빛
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-03#scenes-places-03)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-198)
 
@@ -135,7 +135,7 @@ japandi living room, soft window light, top-down flat lay, 4:5 composition, high
 ```
 
 <a id="scenes-places-04"></a>
-### 420. 비에 젖은 도시 거리, 강한 키 라이트
+### 448. 비에 젖은 도시 거리, 강한 키 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-04#scenes-places-04)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-199)
 
@@ -148,7 +148,7 @@ rain-soaked city street, hard directional key light with subtle fill, top-down f
 ```
 
 <a id="scenes-places-05"></a>
-### 421. 사막 파빌리온, 골든아워 역광
+### 449. 사막 파빌리온, 골든아워 역광
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-05#scenes-places-05)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-200)
 
@@ -161,7 +161,7 @@ desert pavilion, golden hour backlight, top-down flat lay, 16:9 composition, hig
 ```
 
 <a id="scenes-places-06"></a>
-### 422. 북유럽 오두막 인테리어, 무디한 로우키 조명
+### 450. 북유럽 오두막 인테리어, 무디한 로우키 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-06#scenes-places-06)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-201)
 
@@ -174,7 +174,7 @@ nordic cabin interior, moody low-key lighting, film grain, analog color science,
 ```
 
 <a id="scenes-places-07"></a>
-### 423. 브루탈리즘 아트리움, 균일한 스튜디오 조명
+### 451. 브루탈리즘 아트리움, 균일한 스튜디오 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-07#scenes-places-07)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-202)
 
@@ -187,7 +187,7 @@ brutalist atrium, even diffused studio light, wide angle, architectural composit
 ```
 
 <a id="scenes-places-08"></a>
-### 424. 재팬디 거실, 안개와 림 라이트
+### 452. 재팬디 거실, 안개와 림 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-08#scenes-places-08)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-203)
 
@@ -200,7 +200,7 @@ japandi living room, volumetric fog with rim light, 100mm macro, commercial prod
 ```
 
 <a id="scenes-places-09"></a>
-### 425. 비에 젖은 도시 거리, 부드러운 창문 빛
+### 453. 비에 젖은 도시 거리, 부드러운 창문 빛
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-09#scenes-places-09)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-204)
 
@@ -213,7 +213,7 @@ rain-soaked city street, soft window light, 100mm macro, commercial product phot
 ```
 
 <a id="scenes-places-10"></a>
-### 426. 사막 파빌리온, 강한 키 라이트
+### 454. 사막 파빌리온, 강한 키 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-10#scenes-places-10)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-205)
 
@@ -226,7 +226,7 @@ desert pavilion, hard directional key light with subtle fill, 100mm macro, comme
 ```
 
 <a id="scenes-places-11"></a>
-### 427. 북유럽 오두막 인테리어, 골든아워 역광
+### 455. 북유럽 오두막 인테리어, 골든아워 역광
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-11#scenes-places-11)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-206)
 
@@ -239,7 +239,7 @@ nordic cabin interior, golden hour backlight, top-down flat lay, 16:9 compositio
 ```
 
 <a id="scenes-places-12"></a>
-### 428. 브루탈리즘 아트리움, 무디한 로우키 조명
+### 456. 브루탈리즘 아트리움, 무디한 로우키 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-12#scenes-places-12)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-207)
 
@@ -252,7 +252,7 @@ brutalist atrium, moody low-key lighting, 85mm lens, shallow depth of field, 4:3
 ```
 
 <a id="scenes-places-13"></a>
-### 429. 재팬디 거실, 균일한 스튜디오 조명
+### 457. 재팬디 거실, 균일한 스튜디오 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-13#scenes-places-13)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-208)
 
@@ -265,7 +265,7 @@ japandi living room, even diffused studio light, film grain, analog color scienc
 ```
 
 <a id="scenes-places-14"></a>
-### 430. 비에 젖은 도시 거리, 안개와 림 라이트
+### 458. 비에 젖은 도시 거리, 안개와 림 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-14#scenes-places-14)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-209)
 
@@ -278,7 +278,7 @@ rain-soaked city street, volumetric fog with rim light, film grain, analog color
 ```
 
 <a id="scenes-places-15"></a>
-### 431. 사막 파빌리온, 부드러운 창문 빛
+### 459. 사막 파빌리온, 부드러운 창문 빛
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-15#scenes-places-15)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-210)
 
@@ -291,7 +291,7 @@ desert pavilion, soft window light, film grain, analog color science, 4:5 compos
 ```
 
 <a id="scenes-places-16"></a>
-### 432. 북유럽 오두막 인테리어, 강한 키 라이트
+### 460. 북유럽 오두막 인테리어, 강한 키 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-16#scenes-places-16)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-211)
 
@@ -304,7 +304,7 @@ nordic cabin interior, hard directional key light with subtle fill, 100mm macro,
 ```
 
 <a id="scenes-places-17"></a>
-### 433. 브루탈리즘 아트리움, 골든아워 역광
+### 461. 브루탈리즘 아트리움, 골든아워 역광
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-17#scenes-places-17)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-212)
 
@@ -317,7 +317,7 @@ brutalist atrium, golden hour backlight, isometric 3D render look, 16:9 composit
 ```
 
 <a id="scenes-places-18"></a>
-### 434. 재팬디 거실, 무디한 로우키 조명
+### 462. 재팬디 거실, 무디한 로우키 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-18#scenes-places-18)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-213)
 
@@ -330,7 +330,7 @@ japandi living room, moody low-key lighting, top-down flat lay, 4:3 composition,
 ```
 
 <a id="scenes-places-19"></a>
-### 435. 비에 젖은 도시 거리, 균일한 스튜디오 조명
+### 463. 비에 젖은 도시 거리, 균일한 스튜디오 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-19#scenes-places-19)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-214)
 
@@ -343,7 +343,7 @@ rain-soaked city street, even diffused studio light, top-down flat lay, 1:1 comp
 ```
 
 <a id="scenes-places-20"></a>
-### 436. 사막 파빌리온, 안개와 림 라이트
+### 464. 사막 파빌리온, 안개와 림 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-20#scenes-places-20)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-215)
 
@@ -356,7 +356,7 @@ desert pavilion, volumetric fog with rim light, top-down flat lay, 3:4 compositi
 ```
 
 <a id="scenes-places-21"></a>
-### 437. 북유럽 오두막 인테리어, 부드러운 창문 빛
+### 465. 북유럽 오두막 인테리어, 부드러운 창문 빛
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-21#scenes-places-21)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-216)
 
@@ -369,7 +369,7 @@ nordic cabin interior, soft window light, film grain, analog color science, 4:5 
 ```
 
 <a id="scenes-places-22"></a>
-### 438. 브루탈리즘 아트리움, 강한 키 라이트
+### 466. 브루탈리즘 아트리움, 강한 키 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-22#scenes-places-22)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-217)
 
@@ -382,7 +382,7 @@ brutalist atrium, hard directional key light with subtle fill, wide angle, archi
 ```
 
 <a id="scenes-places-23"></a>
-### 439. 재팬디 거실, 골든아워 역광
+### 467. 재팬디 거실, 골든아워 역광
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-23#scenes-places-23)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-218)
 
@@ -395,7 +395,7 @@ japandi living room, golden hour backlight, 100mm macro, commercial product phot
 ```
 
 <a id="scenes-places-24"></a>
-### 440. 비에 젖은 도시 거리, 무디한 로우키 조명
+### 468. 비에 젖은 도시 거리, 무디한 로우키 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-24#scenes-places-24)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-219)
 
@@ -408,7 +408,7 @@ rain-soaked city street, moody low-key lighting, 100mm macro, commercial product
 ```
 
 <a id="scenes-places-25"></a>
-### 441. 사막 파빌리온, 균일한 스튜디오 조명
+### 469. 사막 파빌리온, 균일한 스튜디오 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-25#scenes-places-25)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-220)
 
@@ -421,7 +421,7 @@ desert pavilion, even diffused studio light, 100mm macro, commercial product pho
 ```
 
 <a id="scenes-places-26"></a>
-### 442. 북유럽 오두막 인테리어, 안개와 림 라이트
+### 470. 북유럽 오두막 인테리어, 안개와 림 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-26#scenes-places-26)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-221)
 
@@ -434,7 +434,7 @@ nordic cabin interior, volumetric fog with rim light, top-down flat lay, 3:4 com
 ```
 
 <a id="scenes-places-27"></a>
-### 443. 브루탈리즘 아트리움, 부드러운 창문 빛
+### 471. 브루탈리즘 아트리움, 부드러운 창문 빛
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-27#scenes-places-27)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-222)
 
@@ -447,7 +447,7 @@ brutalist atrium, soft window light, 85mm lens, shallow depth of field, 4:5 comp
 ```
 
 <a id="scenes-places-28"></a>
-### 444. 재팬디 거실, 강한 키 라이트
+### 472. 재팬디 거실, 강한 키 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-28#scenes-places-28)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-223)
 
@@ -460,7 +460,7 @@ japandi living room, hard directional key light with subtle fill, film grain, an
 ```
 
 <a id="scenes-places-29"></a>
-### 445. 비에 젖은 도시 거리, 골든아워 역광
+### 473. 비에 젖은 도시 거리, 골든아워 역광
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-29#scenes-places-29)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-224)
 
@@ -473,7 +473,7 @@ rain-soaked city street, golden hour backlight, film grain, analog color science
 ```
 
 <a id="scenes-places-30"></a>
-### 446. 안개 낀 소나무 숲, 부드러운 창문 빛
+### 474. 안개 낀 소나무 숲, 부드러운 창문 빛
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-30#scenes-places-30)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-225)
 
@@ -486,7 +486,7 @@ misty pine forest, soft window light, film grain, analog color science, 3:4 comp
 ```
 
 <a id="scenes-places-31"></a>
-### 447. 해 질 녘 화산 해안, 강한 키 라이트
+### 475. 해 질 녘 화산 해안, 강한 키 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-31#scenes-places-31)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-226)
 
@@ -499,7 +499,7 @@ volcanic coastline at dusk, hard directional key light with subtle fill, isometr
 ```
 
 <a id="scenes-places-32"></a>
-### 448. 알프스 호수 반영, 골든아워 역광
+### 476. 알프스 호수 반영, 골든아워 역광
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-32#scenes-places-32)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-227)
 
@@ -512,7 +512,7 @@ alpine lake reflection, golden hour backlight, wide angle, architectural composi
 ```
 
 <a id="scenes-places-33"></a>
-### 449. 모래 언덕 능선, 무디한 로우키 조명
+### 477. 모래 언덕 능선, 무디한 로우키 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-33#scenes-places-33)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-228)
 
@@ -525,7 +525,7 @@ sand dune ridges, moody low-key lighting, isometric 3D render look, 16:9 composi
 ```
 
 <a id="scenes-places-34"></a>
-### 450. 가을 자작나무 숲, 균일한 스튜디오 조명
+### 478. 가을 자작나무 숲, 균일한 스튜디오 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-34#scenes-places-34)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-229)
 
@@ -538,7 +538,7 @@ autumn birch grove, even diffused studio light, wide angle, architectural compos
 ```
 
 <a id="scenes-places-35"></a>
-### 451. 안개 낀 소나무 숲, 안개와 림 라이트
+### 479. 안개 낀 소나무 숲, 안개와 림 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-35#scenes-places-35)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-230)
 
@@ -551,7 +551,7 @@ misty pine forest, volumetric fog with rim light, top-down flat lay, 1:1 composi
 ```
 
 <a id="scenes-places-36"></a>
-### 452. 해 질 녘 화산 해안, 부드러운 창문 빛
+### 480. 해 질 녘 화산 해안, 부드러운 창문 빛
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-36#scenes-places-36)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-231)
 
@@ -564,7 +564,7 @@ volcanic coastline at dusk, soft window light, wide angle, architectural composi
 ```
 
 <a id="scenes-places-37"></a>
-### 453. 알프스 호수 반영, 강한 키 라이트
+### 481. 알프스 호수 반영, 강한 키 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-37#scenes-places-37)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-232)
 
@@ -577,7 +577,7 @@ alpine lake reflection, hard directional key light with subtle fill, 85mm lens, 
 ```
 
 <a id="scenes-places-38"></a>
-### 454. 모래 언덕 능선, 골든아워 역광
+### 482. 모래 언덕 능선, 골든아워 역광
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-38#scenes-places-38)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-233)
 
@@ -590,7 +590,7 @@ sand dune ridges, golden hour backlight, wide angle, architectural composition, 
 ```
 
 <a id="scenes-places-39"></a>
-### 455. 가을 자작나무 숲, 무디한 로우키 조명
+### 483. 가을 자작나무 숲, 무디한 로우키 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-39#scenes-places-39)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-234)
 
@@ -603,7 +603,7 @@ autumn birch grove, moody low-key lighting, 85mm lens, shallow depth of field, 1
 ```
 
 <a id="scenes-places-40"></a>
-### 456. 안개 낀 소나무 숲, 균일한 스튜디오 조명
+### 484. 안개 낀 소나무 숲, 균일한 스튜디오 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-40#scenes-places-40)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-235)
 
@@ -616,7 +616,7 @@ misty pine forest, even diffused studio light, 100mm macro, commercial product p
 ```
 
 <a id="scenes-places-41"></a>
-### 457. 해 질 녘 화산 해안, 안개와 림 라이트
+### 485. 해 질 녘 화산 해안, 안개와 림 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-41#scenes-places-41)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-236)
 
@@ -629,7 +629,7 @@ volcanic coastline at dusk, volumetric fog with rim light, 85mm lens, shallow de
 ```
 
 <a id="scenes-places-42"></a>
-### 458. 알프스 호수 반영, 부드러운 창문 빛
+### 486. 알프스 호수 반영, 부드러운 창문 빛
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-42#scenes-places-42)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-237)
 
@@ -642,7 +642,7 @@ alpine lake reflection, soft window light, isometric 3D render look, 3:4 composi
 ```
 
 <a id="scenes-places-43"></a>
-### 459. 모래 언덕 능선, 강한 키 라이트
+### 487. 모래 언덕 능선, 강한 키 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-43#scenes-places-43)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-238)
 
@@ -655,7 +655,7 @@ sand dune ridges, hard directional key light with subtle fill, 85mm lens, shallo
 ```
 
 <a id="scenes-places-44"></a>
-### 460. 가을 자작나무 숲, 골든아워 역광
+### 488. 가을 자작나무 숲, 골든아워 역광
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-44#scenes-places-44)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-239)
 
@@ -668,7 +668,7 @@ autumn birch grove, golden hour backlight, isometric 3D render look, 2:3 composi
 ```
 
 <a id="scenes-places-45"></a>
-### 461. 안개 낀 소나무 숲, 무디한 로우키 조명
+### 489. 안개 낀 소나무 숲, 무디한 로우키 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-45#scenes-places-45)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-240)
 
@@ -681,7 +681,7 @@ misty pine forest, moody low-key lighting, film grain, analog color science, 16:
 ```
 
 <a id="scenes-places-46"></a>
-### 462. 해 질 녘 화산 해안, 균일한 스튜디오 조명
+### 490. 해 질 녘 화산 해안, 균일한 스튜디오 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-46#scenes-places-46)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-241)
 
@@ -694,7 +694,7 @@ volcanic coastline at dusk, even diffused studio light, isometric 3D render look
 ```
 
 <a id="scenes-places-47"></a>
-### 463. 알프스 호수 반영, 안개와 림 라이트
+### 491. 알프스 호수 반영, 안개와 림 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-47#scenes-places-47)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-242)
 
@@ -707,7 +707,7 @@ alpine lake reflection, volumetric fog with rim light, wide angle, architectural
 ```
 
 <a id="scenes-places-48"></a>
-### 464. 모래 언덕 능선, 부드러운 창문 빛
+### 492. 모래 언덕 능선, 부드러운 창문 빛
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-48#scenes-places-48)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-243)
 
@@ -720,7 +720,7 @@ sand dune ridges, soft window light, isometric 3D render look, 3:4 composition, 
 ```
 
 <a id="scenes-places-49"></a>
-### 465. 가을 자작나무 숲, 강한 키 라이트
+### 493. 가을 자작나무 숲, 강한 키 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-49#scenes-places-49)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-244)
 
@@ -733,7 +733,7 @@ autumn birch grove, hard directional key light with subtle fill, wide angle, arc
 ```
 
 <a id="scenes-places-50"></a>
-### 466. 안개 낀 소나무 숲, 골든아워 역광
+### 494. 안개 낀 소나무 숲, 골든아워 역광
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-50#scenes-places-50)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-245)
 
@@ -746,7 +746,7 @@ misty pine forest, golden hour backlight, top-down flat lay, 2:3 composition, hi
 ```
 
 <a id="scenes-places-51"></a>
-### 467. 해 질 녘 화산 해안, 무디한 로우키 조명
+### 495. 해 질 녘 화산 해안, 무디한 로우키 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-51#scenes-places-51)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-246)
 
@@ -759,7 +759,7 @@ volcanic coastline at dusk, moody low-key lighting, wide angle, architectural co
 ```
 
 <a id="scenes-places-52"></a>
-### 468. 알프스 호수 반영, 균일한 스튜디오 조명
+### 496. 알프스 호수 반영, 균일한 스튜디오 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-52#scenes-places-52)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-247)
 
@@ -772,7 +772,7 @@ alpine lake reflection, even diffused studio light, 85mm lens, shallow depth of 
 ```
 
 <a id="scenes-places-53"></a>
-### 469. 모래 언덕 능선, 안개와 림 라이트
+### 497. 모래 언덕 능선, 안개와 림 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-53#scenes-places-53)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-248)
 
@@ -785,7 +785,7 @@ sand dune ridges, volumetric fog with rim light, wide angle, architectural compo
 ```
 
 <a id="scenes-places-54"></a>
-### 470. 가을 자작나무 숲, 부드러운 창문 빛
+### 498. 가을 자작나무 숲, 부드러운 창문 빛
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-54#scenes-places-54)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-249)
 
@@ -798,7 +798,7 @@ autumn birch grove, soft window light, 85mm lens, shallow depth of field, 3:4 co
 ```
 
 <a id="scenes-places-55"></a>
-### 471. 안개 낀 소나무 숲, 강한 키 라이트
+### 499. 안개 낀 소나무 숲, 강한 키 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-55#scenes-places-55)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-250)
 
@@ -811,7 +811,7 @@ misty pine forest, hard directional key light with subtle fill, 100mm macro, com
 ```
 
 <a id="scenes-places-56"></a>
-### 472. 해 질 녘 화산 해안, 골든아워 역광
+### 500. 해 질 녘 화산 해안, 골든아워 역광
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-56#scenes-places-56)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-251)
 
@@ -824,7 +824,7 @@ volcanic coastline at dusk, golden hour backlight, 85mm lens, shallow depth of f
 ```
 
 <a id="scenes-places-57"></a>
-### 473. 알프스 호수 반영, 무디한 로우키 조명
+### 501. 알프스 호수 반영, 무디한 로우키 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-57#scenes-places-57)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-252)
 
@@ -837,7 +837,7 @@ alpine lake reflection, moody low-key lighting, isometric 3D render look, 16:9 c
 ```
 
 <a id="scenes-places-58"></a>
-### 474. 거울 엘리베이터 속 블랙 레더 룩 스냅
+### 502. 거울 엘리베이터 속 블랙 레더 룩 스냅
 
 작성자 [@tadasgedgaudas](https://x.com/tadasgedgaudas) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-58#scenes-places-58)** · [원본 게시물](https://x.com/tadasgedgaudas/status/2118284291381875124)
 
@@ -852,7 +852,7 @@ alpine lake reflection, moody low-key lighting, isometric 3D render look, 16:9 c
 ```
 
 <a id="scenes-places-59"></a>
-### 475. 느슨한 땋은 머리와 레이스 가디건의 사색적 인물화
+### 503. 느슨한 땋은 머리와 레이스 가디건의 사색적 인물화
 
 작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-59#scenes-places-59)** · [원본 게시물](https://x.com/Naiknelofar788/status/2128350572583813383)
 
@@ -893,7 +893,7 @@ subject": {
 ```
 
 <a id="scenes-places-60"></a>
-### 476. 어두운 계단 직광 플래시 화보
+### 504. 어두운 계단 직광 플래시 화보
 
 작성자 [@libn498262](https://x.com/libn498262) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-60#scenes-places-60)** · [원본 게시물](https://x.com/libn498262/status/2121081775963386054)
 

@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.6-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.6 提示词" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-476_cases-111111)](../README_zh-CN.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-504_cases-111111)](../README_zh-CN.md#menu)
 [![Try GPT Image 2.6 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.6-on_APIKO-4F46E5)](https://apiko.app/zh/models/gpt-image-2.6-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=model_try)
 [![GPT Image 2.6 API docs](https://img.shields.io/badge/GPT_Image_2.6-API_docs-111111)](https://apiko.app/zh/docs/api-manual/image-series/gpt-image-2.6-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 🔤 海报与文字排版 · Awesome GPT Image 2.6 提示词
 
-[← 返回 README](../README_zh-CN.md) · 本页共 78 条。提示词保持原文，未翻译。
+[← 返回 README](../README_zh-CN.md) · 本页共 88 条。提示词保持原文，未翻译。
 
 > 海报、贺卡、广告牌和 Logo，画面里的文字要一字不差。
 
@@ -98,9 +98,19 @@
 - [毛线手套蒸腾热气概念艺术海报](#posters-typography-85)
 - [香槟粉奢华摄影棚酒红毛衣大片](#posters-typography-86)
 - [雕塑感建筑艺术展厅西装时尚大片](#posters-typography-87)
+- [极简超短睡衣抓拍排版海报](#posters-typography-88)
+- [原图与当代纤维刺绣杂志海报](#posters-typography-90)
+- [绯红投影手写字暗调潮流人像](#posters-typography-91)
+- [奢华丝绒圣诞潮流棚拍大片](#posters-typography-92)
+- [酒红建筑棚拍纯白高定大片](#posters-typography-93)
+- [莫斯科红场冬夜皮草时尚街拍](#posters-typography-94)
+- [巨型羽毛球雕塑先锋运动广告](#posters-typography-95)
+- [复古欧洲城市建筑拼贴旅游海报](#posters-typography-97)
+- [酒红衬衫绿墙高定男装壁纸](#posters-typography-98)
+- [霓虹黄笔触冬日街头风潮牌海报](#posters-typography-99)
 
 <a id="posters-typography-02"></a>
-### 94. 街头品牌广告，标语一字不差
+### 102. 街头品牌广告，标语一字不差
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#render-exact-text) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-02#posters-typography-02)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#render-exact-text)
 
@@ -120,7 +130,7 @@ No extra text, no watermarks, no unrelated logos.
 ```
 
 <a id="posters-typography-03"></a>
-### 95. 面包店 Logo，透明背景 PNG
+### 103. 面包店 Logo，透明背景 PNG
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#design-a-reusable-logo) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-03#posters-typography-03)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#design-a-reusable-logo)
 
@@ -138,7 +148,7 @@ Fully transparent background. Deliver a single centered logo with generous paddi
 ```
 
 <a id="posters-typography-04"></a>
-### 96. 日落高速路边的洗发水广告牌
+### 104. 日落高速路边的洗发水广告牌
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#create-the-starting-image) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-04#posters-typography-04)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#create-the-starting-image)
 
@@ -158,7 +168,7 @@ No watermarks, no logos.
 ```
 
 <a id="posters-typography-05"></a>
-### 97. 旧泰迪熊圣诞贺卡
+### 105. 旧泰迪熊圣诞贺卡
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#design-a-holiday-card) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-05#posters-typography-05)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#design-a-holiday-card)
 
@@ -193,7 +203,7 @@ Include ONLY this card text (verbatim):
 ```
 
 <a id="posters-typography-06"></a>
-### 98. 照片变成巴洛克画框展览海报
+### 106. 照片变成巴洛克画框展览海报
 
 作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-06#posters-typography-06)** · [原帖](https://x.com/Goodmanprotocol/status/2118193088128745875)
 
@@ -218,7 +228,7 @@ COMPOSITION & QUALITY: The entire poster must appear as one continuous image. No
 ```
 
 <a id="posters-typography-07"></a>
-### 99. 东方禅意极简海报：纸鹤与女子
+### 107. 东方禅意极简海报：纸鹤与女子
 
 作者 [@liyue_ai](https://x.com/liyue_ai) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-07#posters-typography-07)** · [原帖](https://x.com/liyue_ai/status/2118229801660264527)
 
@@ -240,7 +250,7 @@ COMPOSITION & QUALITY: The entire poster must appear as one continuous image. No
 ```
 
 <a id="posters-typography-08"></a>
-### 100. 照片延展成诗意印刷海报
+### 108. 照片延展成诗意印刷海报
 
 作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-08#posters-typography-08)** · [原帖](https://x.com/Goodmanprotocol/status/2118690776637161759)
 
@@ -304,7 +314,7 @@ No additional titles, watermarks, unnecessary text, or unrelated decorative elem
 ```
 
 <a id="posters-typography-09"></a>
-### 101. 瑞士风户外运动杂志海报
+### 109. 瑞士风户外运动杂志海报
 
 作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-09#posters-typography-09)** · [原帖](https://x.com/Goodmanprotocol/status/2119083132691615772)
 
@@ -349,7 +359,7 @@ IMPORTANT: The design must feel like a professionally art-directed magazine cove
 ```
 
 <a id="posters-typography-10"></a>
-### 102. 街头风广告海报模板
+### 110. 街头风广告海报模板
 
 作者 [@MrLarus](https://x.com/MrLarus) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-10#posters-typography-10)** · [原帖](https://x.com/MrLarus/status/2119096833293402157)
 
@@ -392,7 +402,7 @@ The final image should feel like a professionally art-directed streetwear or lif
 ```
 
 <a id="posters-typography-12"></a>
-### 103. 孔版印刷演出海报·黄金时刻逆光
+### 111. 孔版印刷演出海报·黄金时刻逆光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-12#posters-typography-12)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-58)
 
@@ -405,7 +415,7 @@ risograph concert poster, golden hour backlight, wide angle, architectural compo
 ```
 
 <a id="posters-typography-13"></a>
-### 104. 大字电影海报·暗调氛围光
+### 112. 大字电影海报·暗调氛围光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-13#posters-typography-13)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-59)
 
@@ -418,7 +428,7 @@ bold typographic movie key art, moody low-key lighting, isometric 3D render look
 ```
 
 <a id="posters-typography-14"></a>
-### 105. 极简旅行海报·均匀棚拍光
+### 113. 极简旅行海报·均匀棚拍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-14#posters-typography-14)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-60)
 
@@ -431,7 +441,7 @@ minimal travel poster, even diffused studio light, top-down flat lay, 16:9 compo
 ```
 
 <a id="posters-typography-15"></a>
-### 106. 复古书封·雾气轮廓光
+### 114. 复古书封·雾气轮廓光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-15#posters-typography-15)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-61)
 
@@ -444,7 +454,7 @@ vintage book cover, volumetric fog with rim light, wide angle, architectural com
 ```
 
 <a id="posters-typography-17"></a>
-### 107. 孔版印刷演出海报·硬朗主光
+### 115. 孔版印刷演出海报·硬朗主光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-17#posters-typography-17)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-63)
 
@@ -457,7 +467,7 @@ risograph concert poster, hard directional key light with subtle fill, 85mm lens
 ```
 
 <a id="posters-typography-18"></a>
-### 108. 大字电影海报·黄金时刻逆光
+### 116. 大字电影海报·黄金时刻逆光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-18#posters-typography-18)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-64)
 
@@ -470,7 +480,7 @@ bold typographic movie key art, golden hour backlight, wide angle, architectural
 ```
 
 <a id="posters-typography-19"></a>
-### 109. 极简旅行海报·暗调氛围光
+### 117. 极简旅行海报·暗调氛围光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-19#posters-typography-19)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-65)
 
@@ -483,7 +493,7 @@ minimal travel poster, moody low-key lighting, 100mm macro, commercial product p
 ```
 
 <a id="posters-typography-20"></a>
-### 110. 复古书封·均匀棚拍光
+### 118. 复古书封·均匀棚拍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-20#posters-typography-20)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-66)
 
@@ -496,7 +506,7 @@ vintage book cover, even diffused studio light, 85mm lens, shallow depth of fiel
 ```
 
 <a id="posters-typography-22"></a>
-### 111. 孔版印刷演出海报·柔和窗光
+### 119. 孔版印刷演出海报·柔和窗光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-22#posters-typography-22)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-68)
 
@@ -509,7 +519,7 @@ risograph concert poster, soft window light, isometric 3D render look, 1:1 compo
 ```
 
 <a id="posters-typography-23"></a>
-### 112. 大字电影海报·硬朗主光
+### 120. 大字电影海报·硬朗主光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-23#posters-typography-23)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-69)
 
@@ -522,7 +532,7 @@ bold typographic movie key art, hard directional key light with subtle fill, 85m
 ```
 
 <a id="posters-typography-24"></a>
-### 113. 极简旅行海报·黄金时刻逆光
+### 121. 极简旅行海报·黄金时刻逆光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-24#posters-typography-24)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-70)
 
@@ -535,7 +545,7 @@ minimal travel poster, golden hour backlight, film grain, analog color science, 
 ```
 
 <a id="posters-typography-25"></a>
-### 114. 复古书封·暗调氛围光
+### 122. 复古书封·暗调氛围光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-25#posters-typography-25)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-71)
 
@@ -548,7 +558,7 @@ vintage book cover, moody low-key lighting, isometric 3D render look, 2:3 compos
 ```
 
 <a id="posters-typography-27"></a>
-### 115. 孔版印刷演出海报·雾气轮廓光
+### 123. 孔版印刷演出海报·雾气轮廓光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-27#posters-typography-27)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-73)
 
@@ -561,7 +571,7 @@ risograph concert poster, volumetric fog with rim light, wide angle, architectur
 ```
 
 <a id="posters-typography-28"></a>
-### 116. 大字电影海报·柔和窗光
+### 124. 大字电影海报·柔和窗光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-28#posters-typography-28)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-74)
 
@@ -574,7 +584,7 @@ bold typographic movie key art, soft window light, isometric 3D render look, 1:1
 ```
 
 <a id="posters-typography-29"></a>
-### 117. 极简旅行海报·硬朗主光
+### 125. 极简旅行海报·硬朗主光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-29#posters-typography-29)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-75)
 
@@ -587,7 +597,7 @@ minimal travel poster, hard directional key light with subtle fill, top-down fla
 ```
 
 <a id="posters-typography-30"></a>
-### 118. 复古书封·黄金时刻逆光
+### 126. 复古书封·黄金时刻逆光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-30#posters-typography-30)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-76)
 
@@ -600,7 +610,7 @@ vintage book cover, golden hour backlight, wide angle, architectural composition
 ```
 
 <a id="posters-typography-32"></a>
-### 119. 孔版印刷演出海报·均匀棚拍光
+### 127. 孔版印刷演出海报·均匀棚拍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-32#posters-typography-32)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-78)
 
@@ -613,7 +623,7 @@ risograph concert poster, even diffused studio light, 85mm lens, shallow depth o
 ```
 
 <a id="posters-typography-33"></a>
-### 120. 大字电影海报·雾气轮廓光
+### 128. 大字电影海报·雾气轮廓光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-33#posters-typography-33)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-79)
 
@@ -626,7 +636,7 @@ bold typographic movie key art, volumetric fog with rim light, wide angle, archi
 ```
 
 <a id="posters-typography-34"></a>
-### 121. 极简旅行海报·柔和窗光
+### 129. 极简旅行海报·柔和窗光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-34#posters-typography-34)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-80)
 
@@ -639,7 +649,7 @@ minimal travel poster, soft window light, 100mm macro, commercial product photog
 ```
 
 <a id="posters-typography-35"></a>
-### 122. 复古书封·硬朗主光
+### 130. 复古书封·硬朗主光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-35#posters-typography-35)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-81)
 
@@ -652,7 +662,7 @@ vintage book cover, hard directional key light with subtle fill, 85mm lens, shal
 ```
 
 <a id="posters-typography-37"></a>
-### 123. 孔版印刷演出海报·暗调氛围光
+### 131. 孔版印刷演出海报·暗调氛围光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-37#posters-typography-37)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-83)
 
@@ -665,7 +675,7 @@ risograph concert poster, moody low-key lighting, isometric 3D render look, 2:3 
 ```
 
 <a id="posters-typography-38"></a>
-### 124. 大字电影海报·均匀棚拍光
+### 132. 大字电影海报·均匀棚拍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-38#posters-typography-38)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-84)
 
@@ -678,7 +688,7 @@ bold typographic movie key art, even diffused studio light, 85mm lens, shallow d
 ```
 
 <a id="posters-typography-39"></a>
-### 125. 超大字母与地标建筑双重曝光海报
+### 133. 超大字母与地标建筑双重曝光海报
 
 作者 [@Aiwithkami](https://x.com/Aiwithkami) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-39#posters-typography-39)** · [原帖](https://x.com/Aiwithkami/status/2125476933056217417)
 
@@ -755,7 +765,7 @@ Avoid ordinary travel-poster layouts, decorative clutter, excessive colours and 
 ```
 
 <a id="posters-typography-40"></a>
-### 126. 超现实嵌套拱门地标旅行艺术海报
+### 134. 超现实嵌套拱门地标旅行艺术海报
 
 作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-40#posters-typography-40)** · [原帖](https://x.com/Naiknelofar788/status/2122546769049624715)
 
@@ -805,7 +815,7 @@ Keep the nested arches as the signature element in every poster, but change the 
 ```
 
 <a id="posters-typography-41"></a>
-### 127. 手绘黑色墨线城市地标复古旅行海报
+### 135. 手绘黑色墨线城市地标复古旅行海报
 
 作者 [@Aiwithkami](https://x.com/Aiwithkami) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-41#posters-typography-41)** · [原帖](https://x.com/Aiwithkami/status/2124401464932184540)
 
@@ -830,7 +840,7 @@ Keep the artwork visually cohesive, highly detailed, charming, and instantly rec
 ```
 
 <a id="posters-typography-42"></a>
-### 128. 粉彩水彩城市地标极简手绘明信片
+### 136. 粉彩水彩城市地标极简手绘明信片
 
 作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-42#posters-typography-42)** · [原帖](https://x.com/Naiknelofar788/status/2124723328414048351)
 
@@ -862,7 +872,7 @@ Little thoughts for different destinations
 ```
 
 <a id="posters-typography-43"></a>
-### 129. 雕塑感镂空折纸美妆杂志封面设计
+### 137. 雕塑感镂空折纸美妆杂志封面设计
 
 作者 [@sipteaandcoffee](https://x.com/sipteaandcoffee) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-43#posters-typography-43)** · [原帖](https://x.com/sipteaandcoffee/status/2124234296877809889)
 
@@ -896,7 +906,7 @@ Vertical 3:4 composition, ultra-photorealistic, ultra-high-resolution, premium p
 ```
 
 <a id="posters-typography-44"></a>
-### 130. 复古撕纸拼贴与手绘混合媒介海报
+### 138. 复古撕纸拼贴与手绘混合媒介海报
 
 作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-44#posters-typography-44)** · [原帖](https://x.com/Goodmanprotocol/status/2122624949466923407)
 
@@ -934,7 +944,7 @@ IMPORTANT: Avoid simply placing the original photograph inside a rectangular fra
 ```
 
 <a id="posters-typography-45"></a>
-### 131. 千禧 Y2K 直闪三格自拍拼贴
+### 139. 千禧 Y2K 直闪三格自拍拼贴
 
 作者 [@MissDelulu9](https://x.com/MissDelulu9) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-45#posters-typography-45)** · [原帖](https://x.com/MissDelulu9/status/2128425217190150557)
 
@@ -959,7 +969,7 @@ No text, no watermark, no distortion, no warped face, no asymmetrical eyes, no d
 ```
 
 <a id="posters-typography-46"></a>
-### 132. 解构主体隐含意象的视觉剖析海报
+### 140. 解构主体隐含意象的视觉剖析海报
 
 作者 [@Just_sharon7](https://x.com/Just_sharon7) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-46#posters-typography-46)** · [原帖](https://x.com/Just_sharon7/status/2124546208442069073)
 
@@ -982,7 +992,7 @@ Then ask:
 ```
 
 <a id="posters-typography-47"></a>
-### 133. 上半写实摄影下半复古手绘的分割海报
+### 141. 上半写实摄影下半复古手绘的分割海报
 
 作者 [@Maercihh](https://x.com/Maercihh) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-47#posters-typography-47)** · [原帖](https://x.com/Maercihh/status/2123762035490222216)
 
@@ -1082,7 +1092,7 @@ Then ask:
 ```
 
 <a id="posters-typography-48"></a>
-### 134. 70 年代复古奶油纸质感植物杂志海报
+### 142. 70 年代复古奶油纸质感植物杂志海报
 
 作者 [@Maercihh](https://x.com/Maercihh) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-48#posters-typography-48)** · [原帖](https://x.com/Maercihh/status/2125580413108371664)
 
@@ -1177,7 +1187,7 @@ Then ask:
 ```
 
 <a id="posters-typography-49"></a>
-### 135. 高端饮品商业生活方式广告海报模板
+### 143. 高端饮品商业生活方式广告海报模板
 
 作者 [@Maercihh](https://x.com/Maercihh) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-49#posters-typography-49)** · [原帖](https://x.com/Maercihh/status/2128117483643252890)
 
@@ -1316,7 +1326,7 @@ Then ask:
 ```
 
 <a id="posters-typography-50"></a>
-### 136. 黑色荔枝皮纹上的手绘白色虚线指纹
+### 144. 黑色荔枝皮纹上的手绘白色虚线指纹
 
 作者 [@churvikv](https://x.com/churvikv) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-50#posters-typography-50)** · [原帖](https://x.com/churvikv/status/2123819465796206817)
 
@@ -1337,7 +1347,7 @@ PALETTE: pure black, charcoal, soft white, pearl grey. Graphic poster feel, mini
 ```
 
 <a id="posters-typography-51"></a>
-### 137. 景泰蓝掐丝珐琅风日出巴洛克钟楼
+### 145. 景泰蓝掐丝珐琅风日出巴洛克钟楼
 
 作者 [@churvikv](https://x.com/churvikv) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-51#posters-typography-51)** · [原帖](https://x.com/churvikv/status/2122700397856834038)
 
@@ -1368,7 +1378,7 @@ PALETTE: emerald, cobalt, turquoise, violet, ruby red, molten gold, pale gold li
 ```
 
 <a id="posters-typography-52"></a>
-### 138. 电影感复古四列瓷砖拼贴人像海报
+### 146. 电影感复古四列瓷砖拼贴人像海报
 
 作者 [@Maercihh](https://x.com/Maercihh) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-52#posters-typography-52)** · [原帖](https://x.com/Maercihh/status/2122671563837436361)
 
@@ -1463,7 +1473,7 @@ PALETTE: emerald, cobalt, turquoise, violet, ruby red, molten gold, pale gold li
 ```
 
 <a id="posters-typography-53"></a>
-### 139. 超大字体镂空填景旅行目的地海报
+### 147. 超大字体镂空填景旅行目的地海报
 
 作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-53#posters-typography-53)** · [原帖](https://x.com/Goodmanprotocol/status/2127347338096378074)
 
@@ -1515,7 +1525,7 @@ FINAL RESULT: A premium travel poster where the destination's name becomes a gia
 ```
 
 <a id="posters-typography-54"></a>
-### 140. 韩系高级时装杂志季节主题封面
+### 148. 韩系高级时装杂志季节主题封面
 
 作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-54#posters-typography-54)** · [原帖](https://x.com/Goodmanprotocol/status/2125825694693564441)
 
@@ -1582,7 +1592,7 @@ Output: Vertical 9:16 composition, full-bleed photography, premium editorial fin
 ```
 
 <a id="posters-typography-55"></a>
-### 141. “ÉLORA”石墙树影午后奢华杂志封面
+### 149. “ÉLORA”石墙树影午后奢华杂志封面
 
 作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-55#posters-typography-55)** · [原帖](https://x.com/Goodmanprotocol/status/2120744115751260312)
 
@@ -1614,7 +1624,7 @@ The final composition should resemble an exclusive luxury fashion magazine cover
 ```
 
 <a id="posters-typography-56"></a>
-### 142. 胶囊文化：嵌入铝箔泡罩的未来感产品广告
+### 150. 胶囊文化：嵌入铝箔泡罩的未来感产品广告
 
 作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-56#posters-typography-56)** · [原帖](https://x.com/Goodmanprotocol/status/2121138764651356560)
 
@@ -1643,7 +1653,7 @@ The final result should look like an extraordinary futuristic product launch cam
 ```
 
 <a id="posters-typography-57"></a>
-### 143. 斑马纹裹身裙奢华时尚杂志人像
+### 151. 斑马纹裹身裙奢华时尚杂志人像
 
 作者 [@mehvishs25](https://x.com/mehvishs25) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-57#posters-typography-57)** · [原帖](https://x.com/mehvishs25/status/2128141772257931590)
 
@@ -1674,7 +1684,7 @@ Important: The woman must remain unmistakably identical to the reference image. 
 ```
 
 <a id="posters-typography-58"></a>
-### 144. 电光蓝潮流街头服饰平面广告海报
+### 152. 电光蓝潮流街头服饰平面广告海报
 
 作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-58#posters-typography-58)** · [原帖](https://x.com/Goodmanprotocol/status/2121957609263739112)
 
@@ -1709,7 +1719,7 @@ The final result should look like an authentic, professionally art-directed fash
 ```
 
 <a id="posters-typography-59"></a>
-### 145. 金铜亮片高领礼服与微乱短发高定美妆大片
+### 153. 金铜亮片高领礼服与微乱短发高定美妆大片
 
 作者 [@mehvishs25](https://x.com/mehvishs25) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-59#posters-typography-59)** · [原帖](https://x.com/mehvishs25/status/2127771926378742095)
 
@@ -1738,7 +1748,7 @@ Negative prompt: Cartoon, anime, illustration, CGI, 3D render, doll-like face, a
 ```
 
 <a id="posters-typography-60"></a>
-### 146. 马卡龙“DECEMBER”立体气球塔棚拍人像
+### 154. 马卡龙“DECEMBER”立体气球塔棚拍人像
 
 作者 [@sada_ai](https://x.com/sada_ai) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-60#posters-typography-60)** · [原帖](https://x.com/sada_ai/status/2119008121196884364)
 
@@ -1755,7 +1765,7 @@ Edit the uploaded photo into a warm, photorealistic December balloon-letter stud
 ```
 
 <a id="posters-typography-61"></a>
-### 147. “STEP INTO EASE”巨型未来感洞洞鞋商业海报
+### 155. “STEP INTO EASE”巨型未来感洞洞鞋商业海报
 
 作者 [@ZDuo_MoreAi](https://x.com/ZDuo_MoreAi) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-61#posters-typography-61)** · [原帖](https://x.com/ZDuo_MoreAi/status/2126621875061031055)
 
@@ -1775,7 +1785,7 @@ Style: ultra-clean Apple-style minimalism crossed with a fashion campaign, hyper
 ```
 
 <a id="posters-typography-62"></a>
-### 148. 雪夜红果园与柔粉大衣冬日高定大片
+### 156. 雪夜红果园与柔粉大衣冬日高定大片
 
 作者 [@AaqibVx](https://x.com/AaqibVx) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-62#posters-typography-62)** · [原帖](https://x.com/AaqibVx/status/2128477103716978927)
 
@@ -1810,7 +1820,7 @@ No text, no watermark, no logos, no distorted hands, no artificial skin, no exag
 ```
 
 <a id="posters-typography-63"></a>
-### 149. 极简杂志排版短款上装街拍
+### 157. 极简杂志排版短款上装街拍
 
 作者 [@DeepBlueX0](https://x.com/DeepBlueX0) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-63#posters-typography-63)** · [原帖](https://x.com/DeepBlueX0/status/2128074988574085217)
 
@@ -1839,7 +1849,7 @@ n=6
 ```
 
 <a id="posters-typography-64"></a>
-### 150. 东方玄幻半写实3D杂志封面
+### 158. 东方玄幻半写实3D杂志封面
 
 作者 [@DeepBlueX0](https://x.com/DeepBlueX0) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-64#posters-typography-64)** · [原帖](https://x.com/DeepBlueX0/status/2129772558069506105)
 
@@ -1872,7 +1882,7 @@ n=6
 ```
 
 <a id="posters-typography-65"></a>
-### 151. 连续线条现代主义城市地标海报
+### 159. 连续线条现代主义城市地标海报
 
 作者 [@Ziha_ai](https://x.com/Ziha_ai) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-65#posters-typography-65)** · [原帖](https://x.com/Ziha_ai/status/2131729953397834055)
 
@@ -1903,7 +1913,7 @@ Vertical 4:5 aspect ratio, premium fine-art travel poster.
 ```
 
 <a id="posters-typography-66"></a>
-### 152. 日式杂志柔彩手绘水彩插画
+### 160. 日式杂志柔彩手绘水彩插画
 
 作者 [@mehvishs25](https://x.com/mehvishs25) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-66#posters-typography-66)** · [原帖](https://x.com/mehvishs25/status/2129234535674191932)
 
@@ -1938,7 +1948,7 @@ Avoid photorealism, 3D rendering, anime styling, cartoonish proportions, thick c
 ```
 
 <a id="posters-typography-67"></a>
-### 153. 高角度街拍胶片感日常人像
+### 161. 高角度街拍胶片感日常人像
 
 作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-67#posters-typography-67)** · [原帖](https://x.com/Goodmanprotocol/status/2119349664222986691)
 
@@ -1987,7 +1997,7 @@ OUTPUT: Vertical 9:16, highly detailed photorealism, authentic analog film aesth
 ```
 
 <a id="posters-typography-68"></a>
-### 154. 多年代航空制服抓拍杂志排版
+### 162. 多年代航空制服抓拍杂志排版
 
 作者 [@DeepBlueX0](https://x.com/DeepBlueX0) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-68#posters-typography-68)** · [原帖](https://x.com/DeepBlueX0/status/2129600870274986221)
 
@@ -2018,7 +2028,7 @@ n=6
 ```
 
 <a id="posters-typography-70"></a>
-### 155. 九宫格多姿态高级时尚人像拼贴
+### 163. 九宫格多姿态高级时尚人像拼贴
 
 作者 [@john_my07](https://x.com/john_my07) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-70#posters-typography-70)** · [原帖](https://x.com/john_my07/status/2121113418677801184)
 
@@ -2053,7 +2063,7 @@ No text, logos, watermarks, artificial beauty filters, or facial distortions. Ex
 ```
 
 <a id="posters-typography-71"></a>
-### 156. 上半摄影下半孔版几何符号海报
+### 164. 上半摄影下半孔版几何符号海报
 
 作者 [@harboriis](https://x.com/harboriis) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-71#posters-typography-71)** · [原帖](https://x.com/harboriis/status/2130268217159651476)
 
@@ -2082,7 +2092,7 @@ Apply subtle paper grain, Risograph ink stippling, and slight registration shift
 ```
 
 <a id="posters-typography-72"></a>
-### 157. 掌心潮玩公仔收藏卡设计
+### 165. 掌心潮玩公仔收藏卡设计
 
 作者 [@Ziha_ai](https://x.com/Ziha_ai) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-72#posters-typography-72)** · [原帖](https://x.com/Ziha_ai/status/2130228257241096650)
 
@@ -2153,7 +2163,7 @@ Output: One complete, premium-quality 3:4 landscape MINI FIGURE collectible card
 ```
 
 <a id="posters-typography-73"></a>
-### 158. 陡峭俯视城市广场旅行绘画海报
+### 166. 陡峭俯视城市广场旅行绘画海报
 
 作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-73#posters-typography-73)** · [原帖](https://x.com/Goodmanprotocol/status/2123066053639246141)
 
@@ -2180,7 +2190,7 @@ Restrictions: No additional text, captions, logos, borders, signatures, or water
 ```
 
 <a id="posters-typography-74"></a>
-### 159. 雪松林泰迪绒外套冬日微笑人像
+### 167. 雪松林泰迪绒外套冬日微笑人像
 
 作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-74#posters-typography-74)** · [原帖](https://x.com/Goodmanprotocol/status/2126237467150028807)
 
@@ -2201,7 +2211,7 @@ Use soft, diffused natural winter daylight, cool pastel tones, realistic skin te
 ```
 
 <a id="posters-typography-75"></a>
-### 160. 写实与60年代波普插画上下双联画
+### 168. 写实与60年代波普插画上下双联画
 
 作者 [@harboriis](https://x.com/harboriis) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-75#posters-typography-75)** · [原帖](https://x.com/harboriis/status/2126980337863627168)
 
@@ -2218,7 +2228,7 @@ A 3:4 portrait two-panel vertical diptych divided equally into a top panel and a
 ```
 
 <a id="posters-typography-76"></a>
-### 161. 立体谷物麦片牛奶飞溅字效模板
+### 169. 立体谷物麦片牛奶飞溅字效模板
 
 作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-76#posters-typography-76)** · [原帖](https://x.com/Goodmanprotocol/status/2129835366270321079)
 
@@ -2249,7 +2259,7 @@ CUSTOMIZE:
 ```
 
 <a id="posters-typography-77"></a>
-### 162. 漂浮齿孔邮票明信片超现实旅拍
+### 170. 漂浮齿孔邮票明信片超现实旅拍
 
 作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-77#posters-typography-77)** · [原帖](https://x.com/Goodmanprotocol/status/2121466614814220385)
 
@@ -2278,7 +2288,7 @@ OUTPUT: Ultra-realistic, visually captivating travel artwork, vertical 4:5 compo
 ```
 
 <a id="posters-typography-78"></a>
-### 163. 赛博朋克电缆潜行者3D角色设定表
+### 171. 赛博朋克电缆潜行者3D角色设定表
 
 作者 [@itsPixieVerse](https://x.com/itsPixieVerse) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-78#posters-typography-78)** · [原帖](https://x.com/itsPixieVerse/status/2118978209832435758)
 
@@ -2303,7 +2313,7 @@ Uniform PBR material fidelity throughout.
 ```
 
 <a id="posters-typography-79"></a>
-### 164. 黑白高反差拟人贴纸徽章四宫格
+### 172. 黑白高反差拟人贴纸徽章四宫格
 
 作者 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-79#posters-typography-79)** · [原帖](https://x.com/Gdgtify/status/2131667879271559437)
 
@@ -2335,7 +2345,7 @@ OUTPUT: an instantly readable editorial icon that could headline a news story or
 ```
 
 <a id="posters-typography-81"></a>
-### 165. 双层黑白涂鸦反白巨型文字海报
+### 173. 双层黑白涂鸦反白巨型文字海报
 
 作者 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-81#posters-typography-81)** · [原帖](https://x.com/Gdgtify/status/2125441849452040314)
 
@@ -2366,7 +2376,7 @@ OUTPUT: 8K, pure black and white, maximum graphic impact.
 ```
 
 <a id="posters-typography-82"></a>
-### 166. 雪山粉彩针织穿搭九宫格旅拍
+### 174. 雪山粉彩针织穿搭九宫格旅拍
 
 作者 [@Ziha_ai](https://x.com/Ziha_ai) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-82#posters-typography-82)** · [原帖](https://x.com/Ziha_ai/status/2121227240994427316)
 
@@ -2407,7 +2417,7 @@ Aspect Ratio: 3:4 portrait collage, high resolution, professional photography qu
 ```
 
 <a id="posters-typography-83"></a>
-### 167. 改良短旗袍手机抓拍杂志排版
+### 175. 改良短旗袍手机抓拍杂志排版
 
 作者 [@cai686888](https://x.com/cai686888) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-83#posters-typography-83)** · [原帖](https://x.com/cai686888/status/2129136083292328084)
 
@@ -2445,7 +2455,7 @@ Aspect Ratio: 3:4 portrait collage, high resolution, professional photography qu
 ```
 
 <a id="posters-typography-84"></a>
-### 168. 瓦尔帕莱索手绘涂鸦复古旅行海报
+### 176. 瓦尔帕莱索手绘涂鸦复古旅行海报
 
 作者 [@Andy4aicreate](https://x.com/Andy4aicreate) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-84#posters-typography-84)** · [原帖](https://x.com/Andy4aicreate/status/2126019163009286328)
 
@@ -2474,7 +2484,7 @@ Goodman
 ```
 
 <a id="posters-typography-85"></a>
-### 169. 毛线手套蒸腾热气概念艺术海报
+### 177. 毛线手套蒸腾热气概念艺术海报
 
 作者 [@Alyssa4aicreate](https://x.com/Alyssa4aicreate) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-85#posters-typography-85)** · [原帖](https://x.com/Alyssa4aicreate/status/2131181395523358921)
 
@@ -2504,7 +2514,7 @@ Inspired by Larus Canus
 ```
 
 <a id="posters-typography-86"></a>
-### 170. 香槟粉奢华摄影棚酒红毛衣大片
+### 178. 香槟粉奢华摄影棚酒红毛衣大片
 
 作者 [@AaqibVx](https://x.com/AaqibVx) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-86#posters-typography-86)** · [原帖](https://x.com/AaqibVx/status/2126194329379315944)
 
@@ -2577,7 +2587,7 @@ Exceptional 8K detail, ultra-realistic photography, premium cinematic colour gra
 ```
 
 <a id="posters-typography-87"></a>
-### 171. 雕塑感建筑艺术展厅西装时尚大片
+### 179. 雕塑感建筑艺术展厅西装时尚大片
 
 作者 [@AaqibVx](https://x.com/AaqibVx) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-87#posters-typography-87)** · [原帖](https://x.com/AaqibVx/status/2125935803608260651)
 
@@ -2615,6 +2625,504 @@ Exceptional photorealism, professional international fashion magazine photograph
 No AI-looking face, no plastic skin, no artificial whitening, no extra fingers, no distorted hands, no unrealistic body proportions, no cartoon effects, no excessive HDR, no fake bokeh, no text, no logos, no watermark.
 
 Aspect ratio: 4:5 vertical portrait.
+```
+
+<a id="posters-typography-88"></a>
+### 180. 极简超短睡衣抓拍排版海报
+
+作者 [@DeepBlueX0](https://x.com/DeepBlueX0) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-88#posters-typography-88)** · [原帖](https://x.com/DeepBlueX0/status/2129185520194662419)
+
+以自然手机抓拍质感呈现东亚女性居家极简短款睡衣造型，并搭配中英双语杂志风文案排版。
+
+<a href="https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-88#posters-typography-88"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/posters-typography-88.webp" width="320" alt="极简超短睡衣抓拍排版海报 – GPT Image 2.6"></a>
+
+**提示词:**
+
+```text
+成年東亞女性 × 多樣化寬鬆超短款睡衣 × 極簡剪裁 × 廓形反差 × iPhone 抓拍 × Minimalist Editorial Typography。
+
+每張獨立隨機設計不同款式的睡衣，上裝採用極短衣長，下擺接近胸下線，完整包覆胸部，大幅展現腰腹線條。衣身保持寬鬆、柔軟、自然垂墜，兼顧睡眠舒適性與身材展示。領型、袖型、廓形、材質、配色及上下裝搭配自由變化，保留真實布料張力與動態褶皺。同組服裝結構各異。
+
+二十多歲成年東亞女性，白皙膚色，身材高挑修長，胸臀曲線明顯，腰身纖細。人物特徵、服裝、配色、髮型、場景與機位自由抽卡。
+
+居家日常隨機抽卡，朋友或伴侶視角，iPhone 自然抓拍，隨性動作與構圖，真實肌膚、生活細節、普通光線、手機直出質感。
+
+Minimalist Editorial Typography，中英雙語睡衣款式名稱，一句中文設計賣點文案，字體、字級、配色、位置自由排版。
+
+9:16，逐張生成獨立單圖。
+
+左下深藍小圓點，後接白色極細體 DeepBlue。
+
+n=6
+```
+
+<a id="posters-typography-90"></a>
+### 181. 原图与当代纤维刺绣杂志海报
+
+作者 [@Ziha_ai](https://x.com/Ziha_ai) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-90#posters-typography-90)** · [原帖](https://x.com/Ziha_ai/status/2132124901293363275)
+
+上下严格对半分屏，上方原样保留照片，下方以亚麻布立体刺绣插画结合独立杂志排版重新演绎。
+
+<a href="https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-90#posters-typography-90"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/posters-typography-90.webp" width="320" alt="原图与当代纤维刺绣杂志海报 – GPT Image 2.6"></a>
+
+**提示词:**
+
+```text
+Using only the single photo uploaded this time, create a 3:4 vertical "original photo + contemporary fiber embroidery editorial poster," one image per page, no overlapping.
+
+[Fixed layout]
+
+Top and bottom strictly divided by 50%, no seamless seams, no borders, no separation lines, no crossing of midlines.
+
+[Top part]
+
+Directly preserve the original photo, people, facial features, posture, clothing, environment, and colors without any changes. No re-drawing, face editing, color adjustment, deformation, or deletion of the subject.
+
+[Bottom part]
+
+Convert the same photo into a refined contemporary fiber embroidery illustration, accurately reproducing the person and environment. Use satin stitch embroidery, contour embroidery, and long and short needle embroidery to present delicate threads,
+
+three-dimensional needlework, and linen fabric texture, with clear and natural facial features.
+
+[Editing layout]
+
+Refer to Recent design contemporary visual language, using an independent publishing style with asymmetrical composition. Add eye-catching English titles, English subtitles, handwritten text, micro explanations, and a few embroidery doodles, arrows, and stars. The text is clear and accurate, not covering the subject.
+
+[Color and negative space]
+
+The peony blue, persimmon red, mustard yellow, olive green, and warm rice white are flexibly combined. The main illustration occupies 45%-55% of the lower half, while the overall graphics occupy 65%-70%, leaving 30%-35% blank space, with an 8%-12% margin.
+
+[Final Requirements】
+
+The original upper half is kept as is, while the lower half is artistically re-drawn. It is refined, warm, and layered, combining the texture of hand embroidery with high-end art magazine layout. All designs are strictly limited to the lower half.
+```
+
+<a id="posters-typography-91"></a>
+### 182. 绯红投影手写字暗调潮流人像
+
+作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-91#posters-typography-91)** · [原帖](https://x.com/Goodmanprotocol/status/2126611993826353619)
+
+暗调电影光影下，将发光绯红手写体与涂鸦线条投影在身穿深灰卫衣的蓄须男性面部与衣褶上。
+
+<a href="https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-91#posters-typography-91"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/posters-typography-91.webp" width="320" alt="绯红投影手写字暗调潮流人像 – GPT Image 2.6"></a>
+
+**提示词:**
+
+```text
+Create an ultra-realistic, cinematic close-up fashion portrait of a young adult man with short, slightly messy dark brown hair, a thick, well-groomed full beard, and a strong masculine facial structure.
+
+COMPOSITION & CAMERA:
+Vertical 9:16 portrait, tightly framed from a slightly low camera angle, capturing the face, neck, shoulders, and upper chest. The subject looks directly down toward the camera with a calm, confident, intense expression. His head is slightly tilted, creating a powerful editorial presence.
+
+WARDROBE:
+Oversized black charcoal hoodie with a thick, naturally folded hood around the neck. The hoodie fabric should have realistic cotton texture, subtle wrinkles, and natural shadows.
+
+SIGNATURE LIGHT EFFECT:
+Bright, glowing crimson-red handwritten typography and abstract signature-like scribbles are projected across the subject's face, forehead, cheeks, beard, neck, and hoodie. The red markings resemble handwritten autographs, energetic calligraphy, and spontaneous graffiti strokes.
+
+The glowing red writing should follow the natural contours of the face and clothing, wrapping around the cheekbones, jawline, neck, and fabric folds. Create realistic red light spill illuminating the skin and hoodie beneath the projected lettering.
+
+Replace any existing words with the exact customizable text: "YOUR NAME". Mix the name with abstract handwritten flourishes and energetic signature strokes. The lettering should appear integrated into the lighting rather than like flat digital text.
+
+LIGHTING & ATMOSPHERE:
+Dramatic low-key cinematic lighting, deep shadows, subtle warm skin highlights, intense crimson-red projected light, and a dark teal-black studio background. High contrast between the red illumination and cool dark surroundings.
+
+PHOTOGRAPHIC STYLE:
+Luxury streetwear campaign, experimental fashion photography, underground editorial aesthetic, cinematic color grading, realistic skin pores, detailed beard texture, natural facial imperfections, sharp facial focus, shallow depth of field, professional full-frame camera photography.
+
+QUALITY:
+Photorealistic, extremely detailed, authentic photographic appearance, sophisticated composition, natural anatomy, realistic lighting interactions, no artificial CGI appearance.
+
+FORMAT:
+Vertical 9:16, high-resolution editorial photography.
+
+AVOID:
+Cartoon aesthetics, plastic skin, excessive retouching, distorted facial features, illegible cluttered typography, watermarks, logos, extra fingers, and artificial-looking neon effects.
+```
+
+<a id="posters-typography-92"></a>
+### 183. 奢华丝绒圣诞潮流棚拍大片
+
+作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-92#posters-typography-92)** · [原帖](https://x.com/Goodmanprotocol/status/2127658354726346846)
+
+保留参考人物面部特征，在全红摄影棚与飘落银色纸屑中身穿丝绒圣诞潮服与写实驯鹿同框出镜。
+
+<a href="https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-92#posters-typography-92"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/posters-typography-92.webp" width="320" alt="奢华丝绒圣诞潮流棚拍大片 – GPT Image 2.6"></a>
+
+> 📎 这条需要你自己上传参考图。
+
+**提示词:**
+
+```text
+CINEMATIC CHRISTMAS FASHION EDITORIAL | UNIVERSAL EDITION
+
+Create an ultra-realistic, high-end Christmas fashion campaign using the uploaded reference photographs of the person.
+
+1. SUBJECT & IDENTITY PRESERVATION
+
+Use the uploaded photograph as the exact identity reference for the main subject. Preserve their original facial features, face shape, skin tone, hairstyle, facial hair (if present), and natural proportions. Maintain strong facial resemblance and identity consistency. Do not redesign or replace the person's appearance.
+
+2. CHRISTMAS OUTFIT & STYLING
+
+Dress the subject in a luxurious deep-red velvet Santa Claus outfit featuring thick white faux-fur trimming, a matching Santa hat, a stylish black leather belt, and clean white sneakers. Add sleek black rectangular sunglasses for a cool, contemporary streetwear aesthetic.
+
+3. POSE & EXPRESSION
+
+Position the subject standing confidently with arms crossed, chin slightly raised, and a relaxed, charismatic expression. Create a powerful fashion-editorial attitude with natural body language.
+
+4. REINDEER COMPANION
+
+Place a majestic, photorealistic brown reindeer beside the subject, featuring detailed natural fur, impressive antlers, and a festive knitted scarf with traditional red, green, and white Christmas patterns.
+
+5. ENVIRONMENT & COMPOSITION
+
+Create a seamless crimson-red photography studio with a matching red floor and background. Add floating metallic silver confetti throughout the scene for a festive atmosphere. Use dramatic low-angle photography, full-body framing, and a slightly exaggerated foreground perspective.
+
+6. LIGHTING & PHOTOGRAPHY
+
+Professional cinematic studio lighting, soft frontal illumination, subtle rim lighting, realistic shadows, rich velvet textures, detailed fabric rendering, and natural skin tones. Capture the scene like a luxury international Christmas advertising campaign.
+
+7. FINAL VISUAL STYLE
+
+Ultra-photorealistic luxury fashion photography, modern Christmas streetwear editorial, bold cinematic composition, premium commercial photography, realistic anatomy, exceptional detail, sharp focus, and sophisticated festive styling.
+
+IMPORTANT: Use the uploaded photograph strictly as the identity reference. Preserve the person's recognizable appearance while recreating the entire outfit, pose, environment, and Christmas concept. No text, no logos, no watermark, no cartoon effects, or artificial CGI appearance.
+```
+
+<a id="posters-typography-93"></a>
+### 184. 酒红建筑棚拍纯白高定大片
+
+作者 [@AaqibVx](https://x.com/AaqibVx) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-93#posters-typography-93)** · [原帖](https://x.com/AaqibVx/status/2130297195756912669)
+
+精准保留参考女性容貌，身穿全白高定飞行员夹克与阔腿工装裤，在酒红雕塑感摄影棚呈现全身大片。
+
+<a href="https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-93#posters-typography-93"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/posters-typography-93.webp" width="320" alt="酒红建筑棚拍纯白高定大片 – GPT Image 2.6"></a>
+
+**提示词:**
+
+```text
+-Create an extraordinary, world-class LUXURY FASHION CAMPAIGN featuring the EXACT SAME WOMAN from the reference photograph.
+
+THE CREATIVE VISION:
+Imagine a multimillion-dollar campaign for an exclusive European luxury fashion house. The photograph must look like a genuine photograph captured by a legendary fashion photographer, not an AI-generated image.
+
+FACE IDENTITY — NON-NEGOTIABLE:
+Preserve her exact original face. Maintain her original facial structure, eyes, eyebrows, nose, lips, jawline, skin tone and natural facial proportions. Keep her beautiful dark eyes, signature sleek black ponytail and recognizable facial identity. No face replacement, no beautification that changes her appearance, no artificial skin.
+
+THE SIGNATURE POSE:
+A striking full-body standing editorial pose.
+She stands confidently in a sophisticated three-quarter position, one leg slightly forward, weight naturally balanced. Both arms relaxed down alongside her body, hands naturally visible and elegantly positioned. Shoulders relaxed, neck straight, head naturally aligned, eyes looking directly into the camera.
+
+Her expression is effortlessly confident, sophisticated and captivating. No exaggerated smile, no awkward body positioning.
+
+THE DESIGNER WARDROBE:
+An exclusive monochromatic WHITE luxury streetwear collection:
+- Beautifully tailored white cropped designer top.
+- Premium oversized white bomber jacket with structured shoulders.
+- High-end white wide-leg cargo trousers with architectural detailing.
+- Statement white leather platform combat boots with refined metallic accents.
+- Minimal silver jewellery.
+
+Every garment must have realistic stitching, premium fabric texture, natural folds and exceptional tailoring.
+
+THE ENVIRONMENT:
+An extraordinary architectural burgundy studio with deep wine-red walls, sculptural design elements, brushed champagne-gold metallic accents and subtle atmospheric lighting.
+
+The background should feel expensive, artistic and sophisticated. Avoid ordinary studio backdrops.
+
+LIGHTING & PHOTOGRAPHY:
+Professional cinematic editorial lighting, beautifully sculpted facial shadows, soft highlights on her hair, realistic skin texture, natural reflections and exquisite contrast between the white outfit and burgundy environment.
+
+Captured with a Hasselblad medium-format camera aesthetic, 85mm fashion portrait lens, exceptional optical clarity and sophisticated film color grading.
+
+FINAL ART DIRECTION:
+Vogue-level luxury editorial.
+Iconic model presence.
+Natural human realism.
+Perfectly controlled composition.
+Premium international fashion-house aesthetics.
+Ultra-detailed 8K photographic finish.
+
+STRICT NEGATIVE INSTRUCTIONS:
+No identity changes, no different face, no artificial whitening, no plastic skin, no distorted anatomy, no extra fingers, no awkward hands, no sitting, no jumping, no raised arms, no cropped feet, no text, no logos, no watermark.
+
+The final image must look like an actual luxury fashion campaign photographed for a world-famous designer label.
+```
+
+<a id="posters-typography-94"></a>
+### 185. 莫斯科红场冬夜皮草时尚街拍
+
+作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-94#posters-typography-94)** · [原帖](https://x.com/Goodmanprotocol/status/2126303668983238817)
+
+雪夜暮色下的莫斯科红场与克里姆林宫前，柔和闪光定格身穿棕色皮草大衣与黑色雷锋帽的优雅冬日人像。
+
+<a href="https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-94#posters-typography-94"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/posters-typography-94.webp" width="320" alt="莫斯科红场冬夜皮草时尚街拍 – GPT Image 2.6"></a>
+
+**提示词:**
+
+```text
+LUXURY RUSSIAN WINTER FASHION PORTRAIT | RED SQUARE, MOSCOW
+
+Create an ultra-realistic winter fashion photograph of an elegant young adult woman standing in Red Square, Moscow, during a cold winter evening.
+
+OUTFIT:
+She wears an oversized, luxurious brown fur coat with rich, realistic fur texture and a large black Russian ushanka fur hat featuring a small traditional red star emblem. Her hands are covered in oversized matching brown fur mittens, with one mitten gently raised near her lips, creating a cozy, sophisticated winter pose.
+
+APPEARANCE:
+Blonde hair falling naturally around her face, delicate facial features, subtle natural makeup, softly flushed cheeks, and a calm, thoughtful expression. She gazes slightly to the side, away from the camera.
+
+BACKGROUND:
+The iconic Moscow Kremlin walls and Spasskaya Tower are clearly visible behind her, illuminated by warm golden architectural lighting. Deep lavender-blue winter twilight sky, subtle falling snowflakes, and a snow-covered Red Square.
+
+PHOTOGRAPHY STYLE:
+High-end editorial winter fashion photography, candid street-style aesthetic, realistic skin texture, intricate fur details, soft direct camera flash, balanced warm and cool lighting, shallow depth of field while keeping the Kremlin recognizable, cinematic color grading, authentic Russian winter atmosphere.
+
+COMPOSITION:
+Vertical 9:16 portrait, waist-up framing, subject positioned centrally in the foreground, natural pose, slightly off-camera gaze, professional DSLR photography, photorealistic, exceptional detail.
+
+No artificial appearance, no watermark, no text.
+```
+
+<a id="posters-typography-95"></a>
+### 186. 巨型羽毛球雕塑先锋运动广告
+
+作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-95#posters-typography-95)** · [原帖](https://x.com/Goodmanprotocol/status/2124756790143488011)
+
+深绿镜面摄影棚内，女子羽毛球运动员优雅倚靠在巨型雕塑羽毛球上，结合醒目大字营造先锋运动广告感。
+
+<a href="https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-95#posters-typography-95"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/posters-typography-95.webp" width="480" alt="巨型羽毛球雕塑先锋运动广告 – GPT Image 2.6"></a>
+
+**提示词:**
+
+```text
+BADMINTON | AVANT-GARDE SPORTS FASHION ADVERTISING CAMPAIGN
+
+Create an extraordinary, high-end avant-garde sports fashion advertisement that blends professional badminton, surrealist sculpture and luxury editorial photography. The central element is a gigantic badminton shuttlecock, dramatically enlarged and designed as a monumental sculptural installation, resembling an oversized piece of contemporary designer furniture.
+
+1. ATHLETE & POSE
+
+Feature a female professional badminton athlete casually reclining across the curved surface of the enormous shuttlecock. Her pose should feel effortless, confident and fashion-forward, with one arm naturally supporting her upper body and her legs positioned elegantly across the sculpture. Maintain realistic human proportions, natural body positioning and authentic athletic posture. She wears a stylish professional badminton outfit consisting of a modern sports jersey, black athletic shorts, white sports socks and premium badminton court shoes. Her overall appearance should communicate the confidence and elegance of a luxury sportswear campaign.
+
+2. SHUTTLECOCK SCULPTURE
+
+Make the oversized badminton shuttlecock the dominant architectural feature of the composition. Its rounded cork head should have a refined, slightly textured surface, while its large white feathered structure should extend outward in a dramatic, sculptural arrangement. Incorporate realistic feather details, subtle shadows and carefully crafted proportions. The athlete should appear naturally integrated into the sculpture, as though reclining on an extraordinary piece of contemporary furniture.
+
+3. TYPOGRAPHY & GRAPHIC DESIGN
+
+Position the enormous word "BADMINTON" prominently across the upper background in bold, oversized, condensed uppercase typography. Use a warm ivory or cream-white color with a powerful editorial presence. The lettering should be clean, sharp and highly legible, creating a strong visual identity without competing with the athlete. Include a small, subtle badminton shuttlecock graphic near the typography as a complementary design detail.
+
+4. ENVIRONMENT & BACKGROUND
+
+Set the entire composition inside a sophisticated deep burnt-green studio with a rich forest-green backdrop. The environment should feel like a premium advertising photography studio rather than a conventional badminton court. Use a highly polished, glossy mirrored floor that produces beautiful reflections of the athlete, shuttlecock sculpture and studio lighting. Keep the background minimal and uncluttered to emphasize the monumental installation.
+
+5. LIGHTING & VISUAL AESTHETICS
+
+Use cinematic studio lighting with carefully controlled highlights, soft directional shadows and subtle reflections. Illuminate the white shuttlecock sculpture to emphasize its textures and three-dimensional structure while maintaining beautiful skin tones and realistic fabric details. Introduce subtle atmospheric depth and sophisticated color grading for a polished luxury campaign appearance.
+
+6. FINAL ART DIRECTION
+
+The final image should resemble an internationally recognized luxury sportswear advertising campaign, combining avant-garde fashion photography, monumental product sculpture, surreal creative direction and contemporary graphic design. Maintain exceptional photorealism, precise anatomy, realistic materials, sophisticated composition and professional commercial photography quality.
+
+OUTPUT: Square 1:1 aspect ratio, full-body athlete, oversized sculptural shuttlecock, dominant BADMINTON typography, balanced editorial composition, ultra-detailed textures, cinematic lighting, premium advertising finish. No watermark, no unnecessary objects, no distorted anatomy or artificial-looking details.
+```
+
+<a id="posters-typography-97"></a>
+### 187. 复古欧洲城市建筑拼贴旅游海报
+
+作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-97#posters-typography-97)** · [原帖](https://x.com/Goodmanprotocol/status/2128870427217039678)
+
+融合1950年代石版套印肌理、手绘大标题与多层城市地标建筑拼贴，重现黄金年代复古欧洲旅游海报。
+
+<a href="https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-97#posters-typography-97"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/posters-typography-97.webp" width="320" alt="复古欧洲城市建筑拼贴旅游海报 – GPT Image 2.6"></a>
+
+**提示词:**
+
+```text
+VINTAGE CITY TRAVEL POSTER | RETRO ILLUSTRATED ARCHITECTURAL COLLAGE
+
+Create a stunning, highly detailed vintage European travel poster celebrating [CITY / LOCATION], inspired by mid-century European tourism advertisements, classic screen printing, and nostalgic hand-illustrated travel artwork.
+
+1. MAIN COMPOSITION & TYPOGRAPHY
+
+- Feature the city name in enormous, bold, hand-painted vintage lettering across the upper portion.
+- Use expressive retro typography in warm cream or ivory, with subtle distressed ink texture.
+- Place the lettering against a rich, vibrant red background.
+- Add a curved decorative brushstroke beneath the city name.
+
+2. ICONIC LANDMARKS
+
+Showcase several instantly recognizable landmarks and architectural attractions of [CITY / LOCATION], arranged in an imaginative, layered architectural collage.
+
+- Include the city's most famous monuments, historic buildings, squares, fountains, and architectural symbols.
+- Position the landmarks at different depths and scales to create a visually rich composition.
+- Preserve recognizable architectural details, silhouettes, facades, columns, windows, statues, and decorative elements.
+- Make the landmarks the central focus of the artwork.
+
+3. FOREGROUND & LOCAL CHARACTER
+
+Add charming local details that give the poster its identity:
+
+- A vintage automobile associated with the era.
+- Traditional street lamps and decorative street furniture.
+- Outdoor cafés with umbrellas, tables, and chairs.
+- Small trees, flowering branches, and decorative greenery.
+- Local statues, fountains, and subtle cultural elements.
+
+4. ARTISTIC STYLE & COLOR PALETTE
+
+Use an authentic retro illustrated travel-poster aesthetic:
+
+- Hand-drawn black ink outlines.
+- Vintage lithographic and screen-printing textures.
+- Slightly imperfect ink registration.
+- Bold, flat color blocks with minimal shading.
+- Warm cream, vivid crimson red, golden yellow, and deep charcoal black.
+- Subtle aged paper grain and distressed print imperfections.
+- Charming 1950s–1960s European tourism poster atmosphere.
+
+5. LAYOUT & PRINT FINISH
+
+- Vertical 2:3 poster composition.
+- Richly illustrated, tightly arranged architectural details.
+- Balanced visual hierarchy with large typography at the top and landmarks filling the center.
+- Cream-colored vintage paper border.
+- Crisp hand-illustrated details with an authentic antique print finish.
+- Premium collectible travel-art aesthetic.
+
+IMPORTANT: Make the city immediately recognizable through its actual landmarks and local architectural identity. Avoid generic buildings, modern photorealism, 3D rendering, gradients, contemporary graphic design, and photographic elements.
+
+FINAL RESULT: A beautiful, nostalgic, richly detailed vintage travel poster that looks like an original collectible European tourism advertisement from the golden age of travel.
+```
+
+<a id="posters-typography-98"></a>
+### 188. 酒红衬衫绿墙高定男装壁纸
+
+作者 [@AaqibVx](https://x.com/AaqibVx) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-98#posters-typography-98)** · [原帖](https://x.com/AaqibVx/status/2132065423478981035)
+
+精准保留参考男士容貌与卷发，换装深酒红开领衬衫与金框墨镜，在祖母绿极简墙面前呈现9:16奢华大片。
+
+<a href="https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-98#posters-typography-98"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/posters-typography-98.webp" width="320" alt="酒红衬衫绿墙高定男装壁纸 – GPT Image 2.6"></a>
+
+**提示词:**
+
+```text
+# THE TROPICAL ICON — ULTRA-PREMIUM 8K CINEMATIC WALLPAPER
+
+Transform the man in the reference photograph into an extraordinary, iconic luxury fashion editorial portrait. The final image must look like a breathtaking 8K professional photograph captured for an elite international fashion magazine.
+
+### 1. FACE & IDENTITY — ABSOLUTE PRIORITY
+Preserve the exact original facial identity of the man. Maintain his natural facial proportions, eyes, nose, lips, jawline, skin tone and recognizable features. No face replacement, no artificial beautification, no exaggerated facial modifications. Keep realistic skin texture and natural details.
+
+### 2. HAIRSTYLE & GROOMING
+Maintain his naturally thick, dark, voluminous curly hairstyle, but refine it into a perfectly styled, effortlessly attractive look. Keep his original beard identity with clean, realistic grooming.
+
+### 3. FASHION — SIGNATURE LUXURY
+Replace the bright orange tropical shirt with a sophisticated premium deep burgundy open-collar designer shirt, featuring subtle luxury detailing and a beautifully tailored fit. Pair it with elegant black tailored trousers. Add premium gold-frame sunglasses with realistic dark lenses. Every clothing detail should look exceptionally realistic and expensive.
+
+### 4. POSE & ATTITUDE
+Create a confident, effortlessly stylish editorial pose. Slightly angled shoulders, relaxed posture, one hand casually positioned near the pocket. His head should be naturally straight, with a subtle confident expression. The overall attitude should communicate timeless confidence, elegance and star power.
+
+### 5. BACKGROUND & ENVIRONMENT
+Create a stunning minimalist architectural background featuring a rich deep emerald-green textured wall with subtle natural shadows and sophisticated visual depth. Add a soft cinematic sunlight gradient for a premium editorial atmosphere. Keep the background clean, uncluttered and visually striking.
+
+### 6. CINEMATIC LIGHTING
+Professional luxury fashion photography lighting, beautifully controlled highlights, realistic shadows, natural skin tones, subtle golden rim lighting, exceptional contrast and sophisticated colour grading.
+
+### 7. PHOTOGRAPHIC QUALITY
+Ultra-photorealistic, true 8K UHD quality, extremely detailed facial features, realistic hair strands, visible fabric texture, premium lens rendering, sharp subject focus, professional colour science, high dynamic range, cinematic depth, flawless composition.
+
+### 8. WALLPAPER COMPOSITION
+Vertical 9:16 composition, perfectly balanced framing, subject positioned elegantly in the frame, beautiful negative space, premium smartphone wallpaper aesthetics. The image must remain crisp, detailed and visually impressive even on a large 8K display.
+
+**FINAL VISION:** An unforgettable luxury fashion icon portrait — sophisticated, masculine, stylish, cinematic, timeless and extraordinarily realistic. No cartoon appearance, no CGI look, no plastic skin, no distorted anatomy, no text, no watermark. Create a genuine photographic masterpiece.
+```
+
+<a id="posters-typography-99"></a>
+### 189. 霓虹黄笔触冬日街头风潮牌海报
+
+作者 [@abs_crea8or](https://x.com/abs_crea8or) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-99#posters-typography-99)** · [原帖](https://x.com/abs_crea8or/status/2129981136222695575)
+
+保留参考人物真实面部，在欧式石材建筑前身穿黑色长款大衣，并叠加醒目霓虹黄手绘笔触与2027主题排版。
+
+<a href="https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=posters-typography-99#posters-typography-99"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/posters-typography-99.webp" width="320" alt="霓虹黄笔触冬日街头风潮牌海报 – GPT Image 2.6"></a>
+
+> 📎 这条需要你自己上传参考图。
+
+**提示词:**
+
+```text
+Use my uploaded photograph as the ONLY facial identity and appearance reference. Create an ultra-realistic, high-end men's fashion editorial photograph inspired by the reference image, combining luxury winter streetwear photography with bold, contemporary graphic design.
+
+- Preserve my exact facial identity, facial structure, skin tone, eyes, nose, lips, ears, and natural facial proportions.
+- Maintain my natural age and realistic skin texture.
+- Do not beautify, reshape, retouch excessively, or change my identity.
+- Keep my hairstyle natural and consistent with my reference photograph.
+- The final subject must clearly look like the same person in my uploaded photograph.
+
+Dress me in a premium oversized winter streetwear outfit:
+
+- Long, oversized black wool overcoat with a luxurious structured silhouette.
+- Cream-colored textured knitted sweater underneath.
+- Relaxed-fit black wide-leg tailored trousers.
+- Black-and-white premium low-top sneakers.
+- Dark charcoal or black knitted beanie.
+- Minimal accessories for a clean, sophisticated appearance.
+
+The outfit should look fashionable, naturally fitted, and editorial-ready.
+
+- Full-body standing fashion pose.
+- One hand casually placed inside the trouser pocket.
+- The other hand slightly raised near the chest in a relaxed natural gesture.
+- One leg positioned slightly forward with a subtle crossed-leg stance.
+- Relaxed shoulders and confident posture.
+- Direct eye contact with the camera.
+- Natural, calm, confident facial expression.
+
+Place me outside a sophisticated modern European architectural building.
+
+Include:
+
+- Grey stone building facade.
+- Large dark-framed architectural windows.
+- Broad stone steps.
+- Elegant urban pavement.
+- A few scattered autumn leaves on the ground.
+- Natural overcast daylight with soft shadows.
+
+The environment should feel like a luxury street-style fashion photoshoot in an upscale city.
+
+Add bold, oversized, hand-painted neon-yellow brushstroke graphics across the composition.
+
+- Create large dynamic looping brushstroke shapes behind and around the subject.
+- Allow some yellow strokes to overlap the foreground without obscuring the face.
+- Add the year 2027 in large, elegant black handwritten script on a prominent yellow brushstroke banner across the middle-right portion of the image.
+- Place the small uppercase text AI TRENDS in white at the top-left corner.
+- Add a short yellow underline beneath AI TRENDS.
+- Keep all typography clean, sharp, correctly spelled, and professionally positioned.
+
+- Vertical 3:4 aspect ratio.
+- Full-body composition with the entire outfit and sneakers visible.
+- Subject positioned centrally.
+- Eye-level fashion photography perspective.
+- Natural perspective and realistic body proportions.
+- Professional DSLR photography.
+- 50mm lens aesthetic.
+- Sharp focus on the subject with realistic architectural details.
+- Balanced negative space for graphic elements.
+
+- Soft natural daylight.
+- Realistic skin tones and fabric textures.
+- Detailed wool, knitwear, and trouser materials.
+- Natural shadows and highlights.
+- Premium fashion-magazine color grading.
+- Ultra-photorealistic finish.
+- High-resolution professional commercial photography.
+
+The final image should resemble a premium fashion campaign poster created by a professional fashion photographer and graphic designer.
+
+Visual keywords: Luxury streetwear, urban fashion editorial, oversized winter coat, bold neon-yellow brushstrokes, modern typography, 2027 fashion campaign, contemporary graphic design, premium magazine aesthetic.
+
+IMPORTANT: Prioritize facial identity preservation, realistic anatomy, accurate outfit details, and clean graphic composition. Do not crop the shoes, distort the hands, introduce extra limbs, or allow graphic elements to obscure the subject's face.
 ```
 
 [← 返回 README](../README_zh-CN.md)

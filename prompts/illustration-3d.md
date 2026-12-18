@@ -3,7 +3,7 @@
 <a href="https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.6-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.6 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-476_cases-111111)](../README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-504_cases-111111)](../README.md#menu)
 [![Try GPT Image 2.6 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.6-on_APIKO-4F46E5)](https://apiko.app/models/gpt-image-2.6-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=model_try)
 [![GPT Image 2.6 API docs](https://img.shields.io/badge/GPT_Image_2.6-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2.6-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 🎨 Illustration and 3D · Awesome GPT Image 2.6 Prompts
 
-[← Back to the README](../README.md) · 78 cases on this page. The prompts are not translated.
+[← Back to the README](../README.md) · 79 cases on this page. The prompts are not translated.
 
 > Picture books, manga panels, paper-cut scenes, clay busts and material studies.
 
@@ -98,9 +98,10 @@
 - [Silver-Haired Butterfly-Wing Anime Swordswoman](#illustration-3d-79)
 - [Crimson Bustier Staircase 35mm Cinema Still](#illustration-3d-80)
 - [Violet Bunny-Eared Fantasy Anime Portrait](#illustration-3d-81)
+- [Glossy 3D Vinyl Toy Head Render](#illustration-3d-82)
 
 <a id="illustration-3d-01"></a>
-### 216. Paper-cut championship scene at three complexity levels
+### 235. Paper-cut championship scene at three complexity levels
 
 by [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#compare-complexity) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-01#illustration-3d-01)** · [Original post](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#compare-complexity)
 
@@ -115,7 +116,7 @@ A premium handcrafted layered paper-cut illustration of a football team celebrat
 ```
 
 <a id="illustration-3d-02"></a>
-### 217. Four-panel comic: the pet home alone
+### 236. Four-panel comic: the pet home alone
 
 by [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#turn-a-story-into-a-comic-strip) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-02#illustration-3d-02)** · [Original post](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#turn-a-story-into-a-comic-strip)
 
@@ -134,7 +135,7 @@ Panel 4: The door opens. The pet is seated perfectly by the entrance, alert and 
 ```
 
 <a id="illustration-3d-04"></a>
-### 218. Anime rainy-window scene in golden-hour backlight
+### 237. Anime rainy-window scene in golden-hour backlight
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-04#illustration-3d-04)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-113)
 
@@ -147,7 +148,7 @@ anime rainy window scene, golden hour backlight, 85mm lens, shallow depth of fie
 ```
 
 <a id="illustration-3d-05"></a>
-### 219. Watercolor botanical study in moody low-key light
+### 238. Watercolor botanical study in moody low-key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-05#illustration-3d-05)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-114)
 
@@ -160,7 +161,7 @@ watercolor botanical study, moody low-key lighting, isometric 3D render look, 4:
 ```
 
 <a id="illustration-3d-06"></a>
-### 220. Paper-cut village landscape in even studio light
+### 239. Paper-cut village landscape in even studio light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-06#illustration-3d-06)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-115)
 
@@ -173,7 +174,7 @@ paper-cut village landscape, even diffused studio light, 100mm macro, commercial
 ```
 
 <a id="illustration-3d-07"></a>
-### 221. Gouache picture-book spread in fog with rim light
+### 240. Gouache picture-book spread in fog with rim light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-07#illustration-3d-07)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-116)
 
@@ -186,7 +187,7 @@ gouache children book spread, volumetric fog with rim light, isometric 3D render
 ```
 
 <a id="illustration-3d-08"></a>
-### 222. Retro manga panel in soft window light
+### 241. Retro manga panel in soft window light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-08#illustration-3d-08)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-117)
 
@@ -199,7 +200,7 @@ retro manga panel, soft window light, 100mm macro, commercial product photograph
 ```
 
 <a id="illustration-3d-09"></a>
-### 223. Anime rainy-window scene under a hard key light
+### 242. Anime rainy-window scene under a hard key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-09#illustration-3d-09)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-118)
 
@@ -212,7 +213,7 @@ anime rainy window scene, hard directional key light with subtle fill, isometric
 ```
 
 <a id="illustration-3d-10"></a>
-### 224. Watercolor botanical study in golden-hour backlight
+### 243. Watercolor botanical study in golden-hour backlight
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-10#illustration-3d-10)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-119)
 
@@ -225,7 +226,7 @@ watercolor botanical study, golden hour backlight, wide angle, architectural com
 ```
 
 <a id="illustration-3d-11"></a>
-### 225. Paper-cut village landscape in moody low-key light
+### 244. Paper-cut village landscape in moody low-key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-11#illustration-3d-11)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-120)
 
@@ -238,7 +239,7 @@ paper-cut village landscape, moody low-key lighting, film grain, analog color sc
 ```
 
 <a id="illustration-3d-12"></a>
-### 226. Gouache picture-book spread in even studio light
+### 245. Gouache picture-book spread in even studio light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-12#illustration-3d-12)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-121)
 
@@ -251,7 +252,7 @@ gouache children book spread, even diffused studio light, wide angle, architectu
 ```
 
 <a id="illustration-3d-13"></a>
-### 227. Retro manga panel in fog with rim light
+### 246. Retro manga panel in fog with rim light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-13#illustration-3d-13)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-122)
 
@@ -264,7 +265,7 @@ retro manga panel, volumetric fog with rim light, film grain, analog color scien
 ```
 
 <a id="illustration-3d-14"></a>
-### 228. Anime rainy-window scene in soft window light
+### 247. Anime rainy-window scene in soft window light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-14#illustration-3d-14)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-123)
 
@@ -277,7 +278,7 @@ anime rainy window scene, soft window light, wide angle, architectural compositi
 ```
 
 <a id="illustration-3d-15"></a>
-### 229. Watercolor botanical study under a hard key light
+### 248. Watercolor botanical study under a hard key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-15#illustration-3d-15)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-124)
 
@@ -290,7 +291,7 @@ watercolor botanical study, hard directional key light with subtle fill, 85mm le
 ```
 
 <a id="illustration-3d-16"></a>
-### 230. Paper-cut village landscape in golden-hour backlight
+### 249. Paper-cut village landscape in golden-hour backlight
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-16#illustration-3d-16)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-125)
 
@@ -303,7 +304,7 @@ paper-cut village landscape, golden hour backlight, top-down flat lay, 3:4 compo
 ```
 
 <a id="illustration-3d-17"></a>
-### 231. Gouache picture-book spread in moody low-key light
+### 250. Gouache picture-book spread in moody low-key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-17#illustration-3d-17)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-126)
 
@@ -316,7 +317,7 @@ gouache children book spread, moody low-key lighting, 85mm lens, shallow depth o
 ```
 
 <a id="illustration-3d-18"></a>
-### 232. Retro manga panel in even studio light
+### 251. Retro manga panel in even studio light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-18#illustration-3d-18)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-127)
 
@@ -329,7 +330,7 @@ retro manga panel, even diffused studio light, top-down flat lay, 2:3 compositio
 ```
 
 <a id="illustration-3d-19"></a>
-### 233. Anime rainy-window scene in fog with rim light
+### 252. Anime rainy-window scene in fog with rim light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-19#illustration-3d-19)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-128)
 
@@ -342,7 +343,7 @@ anime rainy window scene, volumetric fog with rim light, 85mm lens, shallow dept
 ```
 
 <a id="illustration-3d-20"></a>
-### 234. Watercolor botanical study in soft window light
+### 253. Watercolor botanical study in soft window light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-20#illustration-3d-20)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-129)
 
@@ -355,7 +356,7 @@ watercolor botanical study, soft window light, isometric 3D render look, 4:3 com
 ```
 
 <a id="illustration-3d-21"></a>
-### 235. Paper-cut village landscape under a hard key light
+### 254. Paper-cut village landscape under a hard key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-21#illustration-3d-21)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-130)
 
@@ -368,7 +369,7 @@ paper-cut village landscape, hard directional key light with subtle fill, 100mm 
 ```
 
 <a id="illustration-3d-22"></a>
-### 236. Gouache picture-book spread in golden-hour backlight
+### 255. Gouache picture-book spread in golden-hour backlight
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-22#illustration-3d-22)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-131)
 
@@ -381,7 +382,7 @@ gouache children book spread, golden hour backlight, isometric 3D render look, 3
 ```
 
 <a id="illustration-3d-24"></a>
-### 237. Anime rainy-window scene in even studio light
+### 256. Anime rainy-window scene in even studio light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-24#illustration-3d-24)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-133)
 
@@ -394,7 +395,7 @@ anime rainy window scene, even diffused studio light, isometric 3D render look, 
 ```
 
 <a id="illustration-3d-25"></a>
-### 238. Watercolor botanical study in fog with rim light
+### 257. Watercolor botanical study in fog with rim light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-25#illustration-3d-25)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-134)
 
@@ -407,7 +408,7 @@ watercolor botanical study, volumetric fog with rim light, wide angle, architect
 ```
 
 <a id="illustration-3d-26"></a>
-### 239. Paper-cut village landscape in soft window light
+### 258. Paper-cut village landscape in soft window light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-26#illustration-3d-26)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-135)
 
@@ -420,7 +421,7 @@ paper-cut village landscape, soft window light, film grain, analog color science
 ```
 
 <a id="illustration-3d-27"></a>
-### 240. Gouache picture-book spread under a hard key light
+### 259. Gouache picture-book spread under a hard key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-27#illustration-3d-27)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-136)
 
@@ -433,7 +434,7 @@ gouache children book spread, hard directional key light with subtle fill, wide 
 ```
 
 <a id="illustration-3d-28"></a>
-### 241. Retro manga panel in golden-hour backlight
+### 260. Retro manga panel in golden-hour backlight
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-28#illustration-3d-28)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-137)
 
@@ -446,7 +447,7 @@ retro manga panel, golden hour backlight, film grain, analog color science, 3:4 
 ```
 
 <a id="illustration-3d-29"></a>
-### 242. Anime rainy-window scene in moody low-key light
+### 261. Anime rainy-window scene in moody low-key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-29#illustration-3d-29)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-138)
 
@@ -459,7 +460,7 @@ anime rainy window scene, moody low-key lighting, wide angle, architectural comp
 ```
 
 <a id="illustration-3d-30"></a>
-### 243. Watercolor botanical study in even studio light
+### 262. Watercolor botanical study in even studio light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-30#illustration-3d-30)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-139)
 
@@ -472,7 +473,7 @@ watercolor botanical study, even diffused studio light, 85mm lens, shallow depth
 ```
 
 <a id="illustration-3d-31"></a>
-### 244. Paper-cut village landscape in fog with rim light
+### 263. Paper-cut village landscape in fog with rim light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-31#illustration-3d-31)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-140)
 
@@ -485,7 +486,7 @@ paper-cut village landscape, volumetric fog with rim light, top-down flat lay, 1
 ```
 
 <a id="illustration-3d-32"></a>
-### 245. Glass prism still life under a hard key light
+### 264. Glass prism still life under a hard key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-32#illustration-3d-32)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-141)
 
@@ -498,7 +499,7 @@ glass prism still life, hard directional key light with subtle fill, isometric 3
 ```
 
 <a id="illustration-3d-33"></a>
-### 246. Clay character bust in golden-hour backlight
+### 265. Clay character bust in golden-hour backlight
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-33#illustration-3d-33)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-142)
 
@@ -511,7 +512,7 @@ clay character bust, golden hour backlight, top-down flat lay, 4:5 composition, 
 ```
 
 <a id="illustration-3d-34"></a>
-### 247. Liquid chrome lettering in moody low-key light
+### 266. Liquid chrome lettering in moody low-key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-34#illustration-3d-34)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-143)
 
@@ -524,7 +525,7 @@ liquid chrome lettering, moody low-key lighting, top-down flat lay, 2:3 composit
 ```
 
 <a id="illustration-3d-35"></a>
-### 248. Fabric drape study in even studio light
+### 267. Fabric drape study in even studio light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-35#illustration-3d-35)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-144)
 
@@ -537,7 +538,7 @@ fabric drape study, even diffused studio light, 85mm lens, shallow depth of fiel
 ```
 
 <a id="illustration-3d-36"></a>
-### 249. Mineral texture close-up in fog with rim light
+### 268. Mineral texture close-up in fog with rim light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-36#illustration-3d-36)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-145)
 
@@ -550,7 +551,7 @@ macro mineral texture, volumetric fog with rim light, film grain, analog color s
 ```
 
 <a id="illustration-3d-37"></a>
-### 250. Glass prism still life in soft window light
+### 269. Glass prism still life in soft window light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-37#illustration-3d-37)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-146)
 
@@ -563,7 +564,7 @@ glass prism still life, soft window light, wide angle, architectural composition
 ```
 
 <a id="illustration-3d-38"></a>
-### 251. Clay character bust under a hard key light
+### 270. Clay character bust under a hard key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-38#illustration-3d-38)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-147)
 
@@ -576,7 +577,7 @@ clay character bust, hard directional key light with subtle fill, 100mm macro, c
 ```
 
 <a id="illustration-3d-39"></a>
-### 252. Liquid chrome lettering in golden-hour backlight
+### 271. Liquid chrome lettering in golden-hour backlight
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-39#illustration-3d-39)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-148)
 
@@ -589,7 +590,7 @@ liquid chrome lettering, golden hour backlight, 100mm macro, commercial product 
 ```
 
 <a id="illustration-3d-40"></a>
-### 253. Fabric drape study in moody low-key light
+### 272. Fabric drape study in moody low-key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-40#illustration-3d-40)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-149)
 
@@ -602,7 +603,7 @@ fabric drape study, moody low-key lighting, isometric 3D render look, 2:3 compos
 ```
 
 <a id="illustration-3d-41"></a>
-### 254. Mineral texture close-up in even studio light
+### 273. Mineral texture close-up in even studio light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-41#illustration-3d-41)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-150)
 
@@ -615,7 +616,7 @@ macro mineral texture, even diffused studio light, top-down flat lay, 16:9 compo
 ```
 
 <a id="illustration-3d-42"></a>
-### 255. Glass prism still life in fog with rim light
+### 274. Glass prism still life in fog with rim light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-42#illustration-3d-42)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-151)
 
@@ -628,7 +629,7 @@ glass prism still life, volumetric fog with rim light, 85mm lens, shallow depth 
 ```
 
 <a id="illustration-3d-43"></a>
-### 256. Clay character bust in soft window light
+### 275. Clay character bust in soft window light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-43#illustration-3d-43)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-152)
 
@@ -641,7 +642,7 @@ clay character bust, soft window light, film grain, analog color science, 1:1 co
 ```
 
 <a id="illustration-3d-44"></a>
-### 257. Liquid chrome lettering under a hard key light
+### 276. Liquid chrome lettering under a hard key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-44#illustration-3d-44)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-153)
 
@@ -654,7 +655,7 @@ liquid chrome lettering, hard directional key light with subtle fill, film grain
 ```
 
 <a id="illustration-3d-45"></a>
-### 258. Fabric drape study in golden-hour backlight
+### 277. Fabric drape study in golden-hour backlight
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-45#illustration-3d-45)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-154)
 
@@ -667,7 +668,7 @@ fabric drape study, golden hour backlight, wide angle, architectural composition
 ```
 
 <a id="illustration-3d-46"></a>
-### 259. Mineral texture close-up in moody low-key light
+### 278. Mineral texture close-up in moody low-key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-46#illustration-3d-46)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-155)
 
@@ -680,7 +681,7 @@ macro mineral texture, moody low-key lighting, 100mm macro, commercial product p
 ```
 
 <a id="illustration-3d-47"></a>
-### 260. Glass prism still life in even studio light
+### 279. Glass prism still life in even studio light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-47#illustration-3d-47)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-156)
 
@@ -693,7 +694,7 @@ glass prism still life, even diffused studio light, isometric 3D render look, 16
 ```
 
 <a id="illustration-3d-48"></a>
-### 261. Clay character bust in fog with rim light
+### 280. Clay character bust in fog with rim light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-48#illustration-3d-48)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-157)
 
@@ -706,7 +707,7 @@ clay character bust, volumetric fog with rim light, top-down flat lay, 4:3 compo
 ```
 
 <a id="illustration-3d-49"></a>
-### 262. Liquid chrome lettering in soft window light
+### 281. Liquid chrome lettering in soft window light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-49#illustration-3d-49)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-158)
 
@@ -719,7 +720,7 @@ liquid chrome lettering, soft window light, top-down flat lay, 1:1 composition, 
 ```
 
 <a id="illustration-3d-50"></a>
-### 263. Fabric drape study under a hard key light
+### 282. Fabric drape study under a hard key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-50#illustration-3d-50)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-159)
 
@@ -732,7 +733,7 @@ fabric drape study, hard directional key light with subtle fill, 85mm lens, shal
 ```
 
 <a id="illustration-3d-51"></a>
-### 264. Mineral texture close-up in golden-hour backlight
+### 283. Mineral texture close-up in golden-hour backlight
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-51#illustration-3d-51)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-160)
 
@@ -745,7 +746,7 @@ macro mineral texture, golden hour backlight, film grain, analog color science, 
 ```
 
 <a id="illustration-3d-52"></a>
-### 265. Glass prism still life in moody low-key light
+### 284. Glass prism still life in moody low-key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-52#illustration-3d-52)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-161)
 
@@ -758,7 +759,7 @@ glass prism still life, moody low-key lighting, wide angle, architectural compos
 ```
 
 <a id="illustration-3d-53"></a>
-### 266. Clay character bust in even studio light
+### 285. Clay character bust in even studio light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-53#illustration-3d-53)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-162)
 
@@ -771,7 +772,7 @@ clay character bust, even diffused studio light, 100mm macro, commercial product
 ```
 
 <a id="illustration-3d-54"></a>
-### 267. Liquid chrome lettering in fog with rim light
+### 286. Liquid chrome lettering in fog with rim light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-54#illustration-3d-54)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-163)
 
@@ -784,7 +785,7 @@ liquid chrome lettering, volumetric fog with rim light, 100mm macro, commercial 
 ```
 
 <a id="illustration-3d-55"></a>
-### 268. Fabric drape study in soft window light
+### 287. Fabric drape study in soft window light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-55#illustration-3d-55)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-164)
 
@@ -797,7 +798,7 @@ fabric drape study, soft window light, isometric 3D render look, 1:1 composition
 ```
 
 <a id="illustration-3d-56"></a>
-### 269. Mineral texture close-up under a hard key light
+### 288. Mineral texture close-up under a hard key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-56#illustration-3d-56)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-165)
 
@@ -810,7 +811,7 @@ macro mineral texture, hard directional key light with subtle fill, top-down fla
 ```
 
 <a id="illustration-3d-57"></a>
-### 270. Glass prism still life in golden-hour backlight
+### 289. Glass prism still life in golden-hour backlight
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-57#illustration-3d-57)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-166)
 
@@ -823,7 +824,7 @@ glass prism still life, golden hour backlight, 85mm lens, shallow depth of field
 ```
 
 <a id="illustration-3d-58"></a>
-### 271. Clay character bust in moody low-key light
+### 290. Clay character bust in moody low-key light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-58#illustration-3d-58)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-167)
 
@@ -836,7 +837,7 @@ clay character bust, moody low-key lighting, film grain, analog color science, 2
 ```
 
 <a id="illustration-3d-59"></a>
-### 272. Liquid chrome lettering in even studio light
+### 291. Liquid chrome lettering in even studio light
 
 by [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-59#illustration-3d-59)** · [Original post](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-168)
 
@@ -849,7 +850,7 @@ liquid chrome lettering, even diffused studio light, film grain, analog color sc
 ```
 
 <a id="illustration-3d-60"></a>
-### 273. Diptych poster: photo and Japanese retro flat art
+### 292. Diptych poster: photo and Japanese retro flat art
 
 by [@Just_sharon7](https://x.com/Just_sharon7) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-60#illustration-3d-60)** · [Original post](https://x.com/Just_sharon7/status/2125896985832288732)
 
@@ -882,7 +883,7 @@ Avoid: Award logos, gradients, 3D effects, excessive decoration, and generic tem
 ```
 
 <a id="illustration-3d-61"></a>
-### 274. Minimalist Japanese editorial watercolor from reference
+### 293. Minimalist Japanese editorial watercolor from reference
 
 by [@Maercihh](https://x.com/Maercihh) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-61#illustration-3d-61)** · [Original post](https://x.com/Maercihh/status/2124501062627598678)
 
@@ -987,7 +988,7 @@ by [@Maercihh](https://x.com/Maercihh) · 4:5 · **[▶ Run on APIKO](https://ap
 ```
 
 <a id="illustration-3d-63"></a>
-### 275. 19th-century botanical watercolor plate of dragon fruit
+### 294. 19th-century botanical watercolor plate of dragon fruit
 
 by [@sipteaandcoffee](https://x.com/sipteaandcoffee) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-63#illustration-3d-63)** · [Original post](https://x.com/sipteaandcoffee/status/2123882892279349442)
 
@@ -1000,7 +1001,7 @@ A highly detailed scientific botanical study of dragon fruit (Selenicereus undat
 ```
 
 <a id="illustration-3d-64"></a>
-### 276. Stop-motion miniature city model with ink doodles
+### 295. Stop-motion miniature city model with ink doodles
 
 by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:2 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-64#illustration-3d-64)** · [Original post](https://x.com/Goodmanprotocol/status/2120887954801635549)
 
@@ -1027,7 +1028,7 @@ IMPORTANT: Every generation should feature architecture, landmarks, transport, a
 ```
 
 <a id="illustration-3d-65"></a>
-### 277. Photo extending into a hand-drawn ink sketchbook world
+### 296. Photo extending into a hand-drawn ink sketchbook world
 
 by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-65#illustration-3d-65)** · [Original post](https://x.com/Goodmanprotocol/status/2122379105413013674)
 
@@ -1069,7 +1070,7 @@ Ultra-detailed, artistic, visually intelligent, photorealistic, minimalist, surr
 ```
 
 <a id="illustration-3d-66"></a>
-### 278. Simplified Flat-Shaded Character Icon
+### 297. Simplified Flat-Shaded Character Icon
 
 by [@moltikuji](https://x.com/moltikuji) · 3:2 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-66#illustration-3d-66)** · [Original post](https://x.com/moltikuji/status/2118154925654131146)
 
@@ -1096,7 +1097,7 @@ Transforms a character into a clean avatar using bold black eye lines, minimal f
 ```
 
 <a id="illustration-3d-67"></a>
-### 279. 20mm High-Angle Bedroom POV Selfie
+### 298. 20mm High-Angle Bedroom POV Selfie
 
 by [@johnAGI168](https://x.com/johnAGI168) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-67#illustration-3d-67)** · [Original post](https://x.com/johnAGI168/status/2118247837683044650)
 
@@ -1117,7 +1118,7 @@ Captured with natural wide-angle perspective stretching height from head to feet
 ```
 
 <a id="illustration-3d-68"></a>
-### 280. Modern Short Qipao Candid Snapshot & Magazine Type
+### 299. Modern Short Qipao Candid Snapshot & Magazine Type
 
 by [@DeepBlueX0](https://x.com/DeepBlueX0) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-68#illustration-3d-68)** · [Original post](https://x.com/DeepBlueX0/status/2128883527047688598)
 
@@ -1142,7 +1143,7 @@ A 9:16 iPhone-style candid street snapshot of a young East Asian woman in a tail
 ```
 
 <a id="illustration-3d-69"></a>
-### 281. Modern Paint-Splash Backdrop With Clean Character Mask
+### 300. Modern Paint-Splash Backdrop With Clean Character Mask
 
 by [@glum_ai](https://x.com/glum_ai) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-69#illustration-3d-69)** · [Original post](https://x.com/glum_ai/status/2126242376851300706)
 
@@ -1157,7 +1158,7 @@ Places an untouched original character against a vibrant modern art backdrop of 
 ```
 
 <a id="illustration-3d-70"></a>
-### 282. 35mm Indoor Couple Joyful Shoulder-Ride Portrait
+### 301. 35mm Indoor Couple Joyful Shoulder-Ride Portrait
 
 by [@johnAGI168](https://x.com/johnAGI168) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-70#illustration-3d-70)** · [Original post](https://x.com/johnAGI168/status/2125994239326830643)
 
@@ -1180,7 +1181,7 @@ Captured on an 85mm prime lens at f/2.2. Real human skin with fine visible pores
 ```
 
 <a id="illustration-3d-71"></a>
-### 283. 35mm High-Rise Balcony Night Side-Profile Still
+### 302. 35mm High-Rise Balcony Night Side-Profile Still
 
 by [@johnAGI168](https://x.com/johnAGI168) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-71#illustration-3d-71)** · [Original post](https://x.com/johnAGI168/status/2125792403743297654)
 
@@ -1203,7 +1204,7 @@ Captured on an 85mm cinema prime lens at f/1.8 for rich night bokeh. Real human 
 ```
 
 <a id="illustration-3d-72"></a>
-### 284. Nine-Tier Outfit Evolution Candid Grid
+### 303. Nine-Tier Outfit Evolution Candid Grid
 
 by [@DeepBlueX0](https://x.com/DeepBlueX0) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-72#illustration-3d-72)** · [Original post](https://x.com/DeepBlueX0/status/2119420417505120765)
 
@@ -1239,7 +1240,7 @@ n=5，單獨出5圖，不拼圖
 ```
 
 <a id="illustration-3d-73"></a>
-### 285. Surreal 3D Pop-Out Framed Art
+### 304. Surreal 3D Pop-Out Framed Art
 
 by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-73#illustration-3d-73)** · [Original post](https://x.com/Goodmanprotocol/status/2122284153567924407)
 
@@ -1272,7 +1273,7 @@ IMPORTANT: The artwork must look like a real photograph physically escaping its 
 ```
 
 <a id="illustration-3d-74"></a>
-### 286. Sunlit First-Love Back-Embrace Film Still
+### 305. Sunlit First-Love Back-Embrace Film Still
 
 by [@johnAGI168](https://x.com/johnAGI168) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-74#illustration-3d-74)** · [Original post](https://x.com/johnAGI168/status/2119277962939818026)
 
@@ -1293,7 +1294,7 @@ Captured on a 50mm portrait prime at f/1.8 with light diffusion bloom, creamy bo
 ```
 
 <a id="illustration-3d-75"></a>
-### 287. Dramatic Height-Contrast Morning Hug Portrait
+### 306. Dramatic Height-Contrast Morning Hug Portrait
 
 by [@johnAGI168](https://x.com/johnAGI168) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-75#illustration-3d-75)** · [Original post](https://x.com/johnAGI168/status/2119424566023827509)
 
@@ -1314,7 +1315,7 @@ Captured on a 50mm portrait prime at f/2.2 with creamy optical falloff and fine 
 ```
 
 <a id="illustration-3d-76"></a>
-### 288. Golden-Hour High-Rise Couple Embrace Still
+### 307. Golden-Hour High-Rise Couple Embrace Still
 
 by [@johnAGI168](https://x.com/johnAGI168) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-76#illustration-3d-76)** · [Original post](https://x.com/johnAGI168/status/2118908691311112213)
 
@@ -1335,7 +1336,7 @@ Captured on a 50mm cinema prime at f/1.8 with gentle highlight halation, creamy 
 ```
 
 <a id="illustration-3d-77"></a>
-### 289. Vintage Train Aisle Running Gown Shot
+### 308. Vintage Train Aisle Running Gown Shot
 
 by [@alanblogsooo](https://x.com/alanblogsooo) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-77#illustration-3d-77)** · [Original post](https://x.com/alanblogsooo/status/2120885067438497997)
 
@@ -1350,7 +1351,7 @@ Captures a joyful woman in a pale pink satin gown running toward the camera down
 ```
 
 <a id="illustration-3d-78"></a>
-### 290. Rainy-Evening Kitchen Home-Cooking Film Still
+### 309. Rainy-Evening Kitchen Home-Cooking Film Still
 
 by [@Andy4aicreate](https://x.com/Andy4aicreate) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-78#illustration-3d-78)** · [Original post](https://x.com/Andy4aicreate/status/2122211200599793843)
 
@@ -1375,7 +1376,7 @@ John
 ```
 
 <a id="illustration-3d-79"></a>
-### 291. Silver-Haired Butterfly-Wing Anime Swordswoman
+### 310. Silver-Haired Butterfly-Wing Anime Swordswoman
 
 by [@taoartc](https://x.com/taoartc) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-79#illustration-3d-79)** · [Original post](https://x.com/taoartc/status/2120765908125876695)
 
@@ -1390,7 +1391,7 @@ An elaborate full-body anime fantasy illustration of an adult woman in a three-q
 ```
 
 <a id="illustration-3d-80"></a>
-### 292. Crimson Bustier Staircase 35mm Cinema Still
+### 311. Crimson Bustier Staircase 35mm Cinema Still
 
 by [@johnAGI168](https://x.com/johnAGI168) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-80#illustration-3d-80)** · [Original post](https://x.com/johnAGI168/status/2123635139473199611)
 
@@ -1413,7 +1414,7 @@ Captured on an 85mm prime lens at f/1.6 for intense subject separation. Real hum
 ```
 
 <a id="illustration-3d-81"></a>
-### 293. Violet Bunny-Eared Fantasy Anime Portrait
+### 312. Violet Bunny-Eared Fantasy Anime Portrait
 
 by [@taoartc](https://x.com/taoartc) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-81#illustration-3d-81)** · [Original post](https://x.com/taoartc/status/2123062919835603378)
 
@@ -1429,6 +1430,23 @@ A polished anime fantasy illustration in a vertical composition, showing an adul
 A pair of tall black rabbit ears rises above a miniature tilted purple top hat decorated with clusters of glossy dark-purple and bright green grapes. She wears pink gemstone drop earrings and a dark violet lace choker with an ornate gold setting and a large magenta jewel. Her outfit is a revealing, strapless deep-purple fantasy dress: sculpted corset cups with scalloped edges, delicate gold vine and leaf ornaments crossing the bodice, a translucent dark mesh panel over her midriff, and a short, asymmetrical skirt with layered purple fabric and small green leaf motifs. Fine ribbons, dangling gold charms, glossy satin highlights, and carefully drawn seams add intricate costume detail.
 
 Behind her, a dark luxurious setting is filled with vertical golden strands, hanging crystal drops, floating warm light particles, grape clusters, and reflective purple spheres. Strong warm light enters from the upper left, creating bright highlights across her hair, shoulders, chest, and thighs; golden reflections scatter over the platform and the folds of her skirt. Rich violet, plum, black, and champagne-gold palette, crisp expressive anime linework, smooth luminous skin shading, detailed hair strands, sparkling jewelry, layered fabric texture, and an elegant, playful fantasy mood.
+```
+
+<a id="illustration-3d-82"></a>
+### 313. Glossy 3D Vinyl Toy Head Render
+
+by [@Naiknelofar788](https://x.com/Naiknelofar788) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-82#illustration-3d-82)** · [Original post](https://x.com/Naiknelofar788/status/2125826260169642035)
+
+A sleek glossy 3D vinyl designer toy floating head portrait from a reference photo, styled with sculpted hair, playful clips, and retro sunglasses.
+
+<a href="https://apiko.app/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-82#illustration-3d-82"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/illustration-3d-82.webp" width="480" alt="Glossy 3D Vinyl Toy Head Render – GPT Image 2.6"></a>
+
+> 📎 Upload your own reference image for this one.
+
+**Prompt:**
+
+```text
+Create a premium glossy 3D "designer toy" render of the subject(s) using the uploaded image as the only reference. Render one floating head per person (no duplication), cropped cleanly below the jaw with a visible neck and full head comfortably framed. Style: high-quality vinyl figure with ultra-smooth, simplified forms, rounded volumes, and strong glossy reflections across key facial areas. Hair should be sculpted, glossy, and stylized, with embedded playful accessories. Include oversized retro wraparound sunglasses with vibrant, matching frame/lens colors. Use strong studio lighting with pronounced highlights. Background: blue sky with soft clouds.
 ```
 
 [← Back to the README](../README.md)

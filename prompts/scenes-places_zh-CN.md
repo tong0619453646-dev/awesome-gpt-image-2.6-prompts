@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.6-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.6 提示词" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-476_cases-111111)](../README_zh-CN.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-504_cases-111111)](../README_zh-CN.md#menu)
 [![Try GPT Image 2.6 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.6-on_APIKO-4F46E5)](https://apiko.app/zh/models/gpt-image-2.6-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=model_try)
 [![GPT Image 2.6 API docs](https://img.shields.io/badge/GPT_Image_2.6-API_docs-111111)](https://apiko.app/zh/docs/api-manual/image-series/gpt-image-2.6-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=docs)
 
@@ -82,7 +82,7 @@
 - [昏暗楼梯间直闪夜间街头时尚摄影](#scenes-places-60)
 
 <a id="scenes-places-01"></a>
-### 417. 老日本街巷氛围的地标街拍
+### 445. 老日本街巷氛围的地标街拍
 
 作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-01#scenes-places-01)** · [原帖](https://x.com/Naiknelofar788/status/2118968665769197976)
 
@@ -109,7 +109,7 @@ Vertical 4:5 composition. No artificial HDR, no exaggerated colours, no cartoon 
 ```
 
 <a id="scenes-places-02"></a>
-### 418. 粗野主义中庭·雾气轮廓光
+### 446. 粗野主义中庭·雾气轮廓光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-02#scenes-places-02)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-197)
 
@@ -122,7 +122,7 @@ brutalist atrium, volumetric fog with rim light, isometric 3D render look, 3:4 c
 ```
 
 <a id="scenes-places-03"></a>
-### 419. 日式北欧客厅·柔和窗光
+### 447. 日式北欧客厅·柔和窗光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-03#scenes-places-03)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-198)
 
@@ -135,7 +135,7 @@ japandi living room, soft window light, top-down flat lay, 4:5 composition, high
 ```
 
 <a id="scenes-places-04"></a>
-### 420. 雨后城市街道·硬朗主光
+### 448. 雨后城市街道·硬朗主光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-04#scenes-places-04)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-199)
 
@@ -148,7 +148,7 @@ rain-soaked city street, hard directional key light with subtle fill, top-down f
 ```
 
 <a id="scenes-places-05"></a>
-### 421. 沙漠凉亭·黄金时刻逆光
+### 449. 沙漠凉亭·黄金时刻逆光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-05#scenes-places-05)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-200)
 
@@ -161,7 +161,7 @@ desert pavilion, golden hour backlight, top-down flat lay, 16:9 composition, hig
 ```
 
 <a id="scenes-places-06"></a>
-### 422. 北欧木屋室内·暗调氛围光
+### 450. 北欧木屋室内·暗调氛围光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-06#scenes-places-06)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-201)
 
@@ -174,7 +174,7 @@ nordic cabin interior, moody low-key lighting, film grain, analog color science,
 ```
 
 <a id="scenes-places-07"></a>
-### 423. 粗野主义中庭·均匀棚拍光
+### 451. 粗野主义中庭·均匀棚拍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-07#scenes-places-07)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-202)
 
@@ -187,7 +187,7 @@ brutalist atrium, even diffused studio light, wide angle, architectural composit
 ```
 
 <a id="scenes-places-08"></a>
-### 424. 日式北欧客厅·雾气轮廓光
+### 452. 日式北欧客厅·雾气轮廓光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-08#scenes-places-08)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-203)
 
@@ -200,7 +200,7 @@ japandi living room, volumetric fog with rim light, 100mm macro, commercial prod
 ```
 
 <a id="scenes-places-09"></a>
-### 425. 雨后城市街道·柔和窗光
+### 453. 雨后城市街道·柔和窗光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-09#scenes-places-09)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-204)
 
@@ -213,7 +213,7 @@ rain-soaked city street, soft window light, 100mm macro, commercial product phot
 ```
 
 <a id="scenes-places-10"></a>
-### 426. 沙漠凉亭·硬朗主光
+### 454. 沙漠凉亭·硬朗主光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-10#scenes-places-10)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-205)
 
@@ -226,7 +226,7 @@ desert pavilion, hard directional key light with subtle fill, 100mm macro, comme
 ```
 
 <a id="scenes-places-11"></a>
-### 427. 北欧木屋室内·黄金时刻逆光
+### 455. 北欧木屋室内·黄金时刻逆光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-11#scenes-places-11)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-206)
 
@@ -239,7 +239,7 @@ nordic cabin interior, golden hour backlight, top-down flat lay, 16:9 compositio
 ```
 
 <a id="scenes-places-12"></a>
-### 428. 粗野主义中庭·暗调氛围光
+### 456. 粗野主义中庭·暗调氛围光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-12#scenes-places-12)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-207)
 
@@ -252,7 +252,7 @@ brutalist atrium, moody low-key lighting, 85mm lens, shallow depth of field, 4:3
 ```
 
 <a id="scenes-places-13"></a>
-### 429. 日式北欧客厅·均匀棚拍光
+### 457. 日式北欧客厅·均匀棚拍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-13#scenes-places-13)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-208)
 
@@ -265,7 +265,7 @@ japandi living room, even diffused studio light, film grain, analog color scienc
 ```
 
 <a id="scenes-places-14"></a>
-### 430. 雨后城市街道·雾气轮廓光
+### 458. 雨后城市街道·雾气轮廓光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-14#scenes-places-14)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-209)
 
@@ -278,7 +278,7 @@ rain-soaked city street, volumetric fog with rim light, film grain, analog color
 ```
 
 <a id="scenes-places-15"></a>
-### 431. 沙漠凉亭·柔和窗光
+### 459. 沙漠凉亭·柔和窗光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-15#scenes-places-15)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-210)
 
@@ -291,7 +291,7 @@ desert pavilion, soft window light, film grain, analog color science, 4:5 compos
 ```
 
 <a id="scenes-places-16"></a>
-### 432. 北欧木屋室内·硬朗主光
+### 460. 北欧木屋室内·硬朗主光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-16#scenes-places-16)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-211)
 
@@ -304,7 +304,7 @@ nordic cabin interior, hard directional key light with subtle fill, 100mm macro,
 ```
 
 <a id="scenes-places-17"></a>
-### 433. 粗野主义中庭·黄金时刻逆光
+### 461. 粗野主义中庭·黄金时刻逆光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-17#scenes-places-17)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-212)
 
@@ -317,7 +317,7 @@ brutalist atrium, golden hour backlight, isometric 3D render look, 16:9 composit
 ```
 
 <a id="scenes-places-18"></a>
-### 434. 日式北欧客厅·暗调氛围光
+### 462. 日式北欧客厅·暗调氛围光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-18#scenes-places-18)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-213)
 
@@ -330,7 +330,7 @@ japandi living room, moody low-key lighting, top-down flat lay, 4:3 composition,
 ```
 
 <a id="scenes-places-19"></a>
-### 435. 雨后城市街道·均匀棚拍光
+### 463. 雨后城市街道·均匀棚拍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-19#scenes-places-19)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-214)
 
@@ -343,7 +343,7 @@ rain-soaked city street, even diffused studio light, top-down flat lay, 1:1 comp
 ```
 
 <a id="scenes-places-20"></a>
-### 436. 沙漠凉亭·雾气轮廓光
+### 464. 沙漠凉亭·雾气轮廓光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-20#scenes-places-20)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-215)
 
@@ -356,7 +356,7 @@ desert pavilion, volumetric fog with rim light, top-down flat lay, 3:4 compositi
 ```
 
 <a id="scenes-places-21"></a>
-### 437. 北欧木屋室内·柔和窗光
+### 465. 北欧木屋室内·柔和窗光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-21#scenes-places-21)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-216)
 
@@ -369,7 +369,7 @@ nordic cabin interior, soft window light, film grain, analog color science, 4:5 
 ```
 
 <a id="scenes-places-22"></a>
-### 438. 粗野主义中庭·硬朗主光
+### 466. 粗野主义中庭·硬朗主光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-22#scenes-places-22)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-217)
 
@@ -382,7 +382,7 @@ brutalist atrium, hard directional key light with subtle fill, wide angle, archi
 ```
 
 <a id="scenes-places-23"></a>
-### 439. 日式北欧客厅·黄金时刻逆光
+### 467. 日式北欧客厅·黄金时刻逆光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-23#scenes-places-23)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-218)
 
@@ -395,7 +395,7 @@ japandi living room, golden hour backlight, 100mm macro, commercial product phot
 ```
 
 <a id="scenes-places-24"></a>
-### 440. 雨后城市街道·暗调氛围光
+### 468. 雨后城市街道·暗调氛围光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-24#scenes-places-24)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-219)
 
@@ -408,7 +408,7 @@ rain-soaked city street, moody low-key lighting, 100mm macro, commercial product
 ```
 
 <a id="scenes-places-25"></a>
-### 441. 沙漠凉亭·均匀棚拍光
+### 469. 沙漠凉亭·均匀棚拍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-25#scenes-places-25)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-220)
 
@@ -421,7 +421,7 @@ desert pavilion, even diffused studio light, 100mm macro, commercial product pho
 ```
 
 <a id="scenes-places-26"></a>
-### 442. 北欧木屋室内·雾气轮廓光
+### 470. 北欧木屋室内·雾气轮廓光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-26#scenes-places-26)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-221)
 
@@ -434,7 +434,7 @@ nordic cabin interior, volumetric fog with rim light, top-down flat lay, 3:4 com
 ```
 
 <a id="scenes-places-27"></a>
-### 443. 粗野主义中庭·柔和窗光
+### 471. 粗野主义中庭·柔和窗光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-27#scenes-places-27)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-222)
 
@@ -447,7 +447,7 @@ brutalist atrium, soft window light, 85mm lens, shallow depth of field, 4:5 comp
 ```
 
 <a id="scenes-places-28"></a>
-### 444. 日式北欧客厅·硬朗主光
+### 472. 日式北欧客厅·硬朗主光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-28#scenes-places-28)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-223)
 
@@ -460,7 +460,7 @@ japandi living room, hard directional key light with subtle fill, film grain, an
 ```
 
 <a id="scenes-places-29"></a>
-### 445. 雨后城市街道·黄金时刻逆光
+### 473. 雨后城市街道·黄金时刻逆光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-29#scenes-places-29)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-224)
 
@@ -473,7 +473,7 @@ rain-soaked city street, golden hour backlight, film grain, analog color science
 ```
 
 <a id="scenes-places-30"></a>
-### 446. 雾中松林·柔和窗光
+### 474. 雾中松林·柔和窗光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-30#scenes-places-30)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-225)
 
@@ -486,7 +486,7 @@ misty pine forest, soft window light, film grain, analog color science, 3:4 comp
 ```
 
 <a id="scenes-places-31"></a>
-### 447. 黄昏火山海岸·硬朗主光
+### 475. 黄昏火山海岸·硬朗主光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-31#scenes-places-31)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-226)
 
@@ -499,7 +499,7 @@ volcanic coastline at dusk, hard directional key light with subtle fill, isometr
 ```
 
 <a id="scenes-places-32"></a>
-### 448. 高山湖泊倒影·黄金时刻逆光
+### 476. 高山湖泊倒影·黄金时刻逆光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-32#scenes-places-32)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-227)
 
@@ -512,7 +512,7 @@ alpine lake reflection, golden hour backlight, wide angle, architectural composi
 ```
 
 <a id="scenes-places-33"></a>
-### 449. 沙丘脊线·暗调氛围光
+### 477. 沙丘脊线·暗调氛围光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-33#scenes-places-33)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-228)
 
@@ -525,7 +525,7 @@ sand dune ridges, moody low-key lighting, isometric 3D render look, 16:9 composi
 ```
 
 <a id="scenes-places-34"></a>
-### 450. 秋日白桦林·均匀棚拍光
+### 478. 秋日白桦林·均匀棚拍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-34#scenes-places-34)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-229)
 
@@ -538,7 +538,7 @@ autumn birch grove, even diffused studio light, wide angle, architectural compos
 ```
 
 <a id="scenes-places-35"></a>
-### 451. 雾中松林·雾气轮廓光
+### 479. 雾中松林·雾气轮廓光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-35#scenes-places-35)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-230)
 
@@ -551,7 +551,7 @@ misty pine forest, volumetric fog with rim light, top-down flat lay, 1:1 composi
 ```
 
 <a id="scenes-places-36"></a>
-### 452. 黄昏火山海岸·柔和窗光
+### 480. 黄昏火山海岸·柔和窗光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-36#scenes-places-36)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-231)
 
@@ -564,7 +564,7 @@ volcanic coastline at dusk, soft window light, wide angle, architectural composi
 ```
 
 <a id="scenes-places-37"></a>
-### 453. 高山湖泊倒影·硬朗主光
+### 481. 高山湖泊倒影·硬朗主光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-37#scenes-places-37)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-232)
 
@@ -577,7 +577,7 @@ alpine lake reflection, hard directional key light with subtle fill, 85mm lens, 
 ```
 
 <a id="scenes-places-38"></a>
-### 454. 沙丘脊线·黄金时刻逆光
+### 482. 沙丘脊线·黄金时刻逆光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-38#scenes-places-38)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-233)
 
@@ -590,7 +590,7 @@ sand dune ridges, golden hour backlight, wide angle, architectural composition, 
 ```
 
 <a id="scenes-places-39"></a>
-### 455. 秋日白桦林·暗调氛围光
+### 483. 秋日白桦林·暗调氛围光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-39#scenes-places-39)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-234)
 
@@ -603,7 +603,7 @@ autumn birch grove, moody low-key lighting, 85mm lens, shallow depth of field, 1
 ```
 
 <a id="scenes-places-40"></a>
-### 456. 雾中松林·均匀棚拍光
+### 484. 雾中松林·均匀棚拍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-40#scenes-places-40)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-235)
 
@@ -616,7 +616,7 @@ misty pine forest, even diffused studio light, 100mm macro, commercial product p
 ```
 
 <a id="scenes-places-41"></a>
-### 457. 黄昏火山海岸·雾气轮廓光
+### 485. 黄昏火山海岸·雾气轮廓光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-41#scenes-places-41)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-236)
 
@@ -629,7 +629,7 @@ volcanic coastline at dusk, volumetric fog with rim light, 85mm lens, shallow de
 ```
 
 <a id="scenes-places-42"></a>
-### 458. 高山湖泊倒影·柔和窗光
+### 486. 高山湖泊倒影·柔和窗光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-42#scenes-places-42)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-237)
 
@@ -642,7 +642,7 @@ alpine lake reflection, soft window light, isometric 3D render look, 3:4 composi
 ```
 
 <a id="scenes-places-43"></a>
-### 459. 沙丘脊线·硬朗主光
+### 487. 沙丘脊线·硬朗主光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-43#scenes-places-43)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-238)
 
@@ -655,7 +655,7 @@ sand dune ridges, hard directional key light with subtle fill, 85mm lens, shallo
 ```
 
 <a id="scenes-places-44"></a>
-### 460. 秋日白桦林·黄金时刻逆光
+### 488. 秋日白桦林·黄金时刻逆光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-44#scenes-places-44)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-239)
 
@@ -668,7 +668,7 @@ autumn birch grove, golden hour backlight, isometric 3D render look, 2:3 composi
 ```
 
 <a id="scenes-places-45"></a>
-### 461. 雾中松林·暗调氛围光
+### 489. 雾中松林·暗调氛围光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-45#scenes-places-45)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-240)
 
@@ -681,7 +681,7 @@ misty pine forest, moody low-key lighting, film grain, analog color science, 16:
 ```
 
 <a id="scenes-places-46"></a>
-### 462. 黄昏火山海岸·均匀棚拍光
+### 490. 黄昏火山海岸·均匀棚拍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-46#scenes-places-46)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-241)
 
@@ -694,7 +694,7 @@ volcanic coastline at dusk, even diffused studio light, isometric 3D render look
 ```
 
 <a id="scenes-places-47"></a>
-### 463. 高山湖泊倒影·雾气轮廓光
+### 491. 高山湖泊倒影·雾气轮廓光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-47#scenes-places-47)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-242)
 
@@ -707,7 +707,7 @@ alpine lake reflection, volumetric fog with rim light, wide angle, architectural
 ```
 
 <a id="scenes-places-48"></a>
-### 464. 沙丘脊线·柔和窗光
+### 492. 沙丘脊线·柔和窗光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-48#scenes-places-48)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-243)
 
@@ -720,7 +720,7 @@ sand dune ridges, soft window light, isometric 3D render look, 3:4 composition, 
 ```
 
 <a id="scenes-places-49"></a>
-### 465. 秋日白桦林·硬朗主光
+### 493. 秋日白桦林·硬朗主光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-49#scenes-places-49)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-244)
 
@@ -733,7 +733,7 @@ autumn birch grove, hard directional key light with subtle fill, wide angle, arc
 ```
 
 <a id="scenes-places-50"></a>
-### 466. 雾中松林·黄金时刻逆光
+### 494. 雾中松林·黄金时刻逆光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-50#scenes-places-50)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-245)
 
@@ -746,7 +746,7 @@ misty pine forest, golden hour backlight, top-down flat lay, 2:3 composition, hi
 ```
 
 <a id="scenes-places-51"></a>
-### 467. 黄昏火山海岸·暗调氛围光
+### 495. 黄昏火山海岸·暗调氛围光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-51#scenes-places-51)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-246)
 
@@ -759,7 +759,7 @@ volcanic coastline at dusk, moody low-key lighting, wide angle, architectural co
 ```
 
 <a id="scenes-places-52"></a>
-### 468. 高山湖泊倒影·均匀棚拍光
+### 496. 高山湖泊倒影·均匀棚拍光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-52#scenes-places-52)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-247)
 
@@ -772,7 +772,7 @@ alpine lake reflection, even diffused studio light, 85mm lens, shallow depth of 
 ```
 
 <a id="scenes-places-53"></a>
-### 469. 沙丘脊线·雾气轮廓光
+### 497. 沙丘脊线·雾气轮廓光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-53#scenes-places-53)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-248)
 
@@ -785,7 +785,7 @@ sand dune ridges, volumetric fog with rim light, wide angle, architectural compo
 ```
 
 <a id="scenes-places-54"></a>
-### 470. 秋日白桦林·柔和窗光
+### 498. 秋日白桦林·柔和窗光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-54#scenes-places-54)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-249)
 
@@ -798,7 +798,7 @@ autumn birch grove, soft window light, 85mm lens, shallow depth of field, 3:4 co
 ```
 
 <a id="scenes-places-55"></a>
-### 471. 雾中松林·硬朗主光
+### 499. 雾中松林·硬朗主光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-55#scenes-places-55)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-250)
 
@@ -811,7 +811,7 @@ misty pine forest, hard directional key light with subtle fill, 100mm macro, com
 ```
 
 <a id="scenes-places-56"></a>
-### 472. 黄昏火山海岸·黄金时刻逆光
+### 500. 黄昏火山海岸·黄金时刻逆光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-56#scenes-places-56)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-251)
 
@@ -824,7 +824,7 @@ volcanic coastline at dusk, golden hour backlight, 85mm lens, shallow depth of f
 ```
 
 <a id="scenes-places-57"></a>
-### 473. 高山湖泊倒影·暗调氛围光
+### 501. 高山湖泊倒影·暗调氛围光
 
 作者 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-57#scenes-places-57)** · [原帖](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-252)
 
@@ -837,7 +837,7 @@ alpine lake reflection, moody low-key lighting, isometric 3D render look, 16:9 c
 ```
 
 <a id="scenes-places-58"></a>
-### 474. 镜面电梯内的暗黑皮衣链条辣妹自拍
+### 502. 镜面电梯内的暗黑皮衣链条辣妹自拍
 
 作者 [@tadasgedgaudas](https://x.com/tadasgedgaudas) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-58#scenes-places-58)** · [原帖](https://x.com/tadasgedgaudas/status/2118284291381875124)
 
@@ -852,7 +852,7 @@ alpine lake reflection, moody low-key lighting, isometric 3D render look, 16:9 c
 ```
 
 <a id="scenes-places-59"></a>
-### 475. 慵懒侧编发蕾丝开衫沉思少女写照
+### 503. 慵懒侧编发蕾丝开衫沉思少女写照
 
 作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-59#scenes-places-59)** · [原帖](https://x.com/Naiknelofar788/status/2128350572583813383)
 
@@ -893,7 +893,7 @@ subject": {
 ```
 
 <a id="scenes-places-60"></a>
-### 476. 昏暗楼梯间直闪夜间街头时尚摄影
+### 504. 昏暗楼梯间直闪夜间街头时尚摄影
 
 作者 [@libn498262](https://x.com/libn498262) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=scenes-places-60#scenes-places-60)** · [原帖](https://x.com/libn498262/status/2121081775963386054)
 

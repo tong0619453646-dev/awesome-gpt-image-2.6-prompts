@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.6-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.6 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-476_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-504_cases-111111)](../README_ko.md#menu)
 [![Try GPT Image 2.6 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.6-on_APIKO-4F46E5)](https://apiko.app/ko/models/gpt-image-2.6-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=model_try)
 [![GPT Image 2.6 API docs](https://img.shields.io/badge/GPT_Image_2.6-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2.6-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 🎨 일러스트와 3D · Awesome GPT Image 2.6 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 78개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 79개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
 > 그림책, 만화 컷, 종이 공예 장면, 클레이 흉상, 재질 연구.
 
@@ -98,9 +98,10 @@
 - [은발 나비 날개 판타지 검희](#illustration-3d-79)
 - [진홍빛 드레스 35mm 영화 스틸](#illustration-3d-80)
 - [보랏빛 바니 판타지 애니 일러스트](#illustration-3d-81)
+- [글로시 3D 디자이너 토이 헤드](#illustration-3d-82)
 
 <a id="illustration-3d-01"></a>
-### 216. 종이 공예 우승 장면, complexity 3단계 비교
+### 235. 종이 공예 우승 장면, complexity 3단계 비교
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#compare-complexity) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-01#illustration-3d-01)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#compare-complexity)
 
@@ -115,7 +116,7 @@ A premium handcrafted layered paper-cut illustration of a football team celebrat
 ```
 
 <a id="illustration-3d-02"></a>
-### 217. 4컷 만화: 혼자 남은 반려동물
+### 236. 4컷 만화: 혼자 남은 반려동물
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#turn-a-story-into-a-comic-strip) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-02#illustration-3d-02)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#turn-a-story-into-a-comic-strip)
 
@@ -134,7 +135,7 @@ Panel 4: The door opens. The pet is seated perfectly by the entrance, alert and 
 ```
 
 <a id="illustration-3d-04"></a>
-### 218. 비 오는 창가 애니 장면, 골든아워 역광
+### 237. 비 오는 창가 애니 장면, 골든아워 역광
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-04#illustration-3d-04)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-113)
 
@@ -147,7 +148,7 @@ anime rainy window scene, golden hour backlight, 85mm lens, shallow depth of fie
 ```
 
 <a id="illustration-3d-05"></a>
-### 219. 수채 식물 연구, 무디한 로우키 조명
+### 238. 수채 식물 연구, 무디한 로우키 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-05#illustration-3d-05)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-114)
 
@@ -160,7 +161,7 @@ watercolor botanical study, moody low-key lighting, isometric 3D render look, 4:
 ```
 
 <a id="illustration-3d-06"></a>
-### 220. 종이 공예 마을 풍경, 균일한 스튜디오 조명
+### 239. 종이 공예 마을 풍경, 균일한 스튜디오 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-06#illustration-3d-06)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-115)
 
@@ -173,7 +174,7 @@ paper-cut village landscape, even diffused studio light, 100mm macro, commercial
 ```
 
 <a id="illustration-3d-07"></a>
-### 221. 과슈 그림책 펼침면, 안개와 림 라이트
+### 240. 과슈 그림책 펼침면, 안개와 림 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-07#illustration-3d-07)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-116)
 
@@ -186,7 +187,7 @@ gouache children book spread, volumetric fog with rim light, isometric 3D render
 ```
 
 <a id="illustration-3d-08"></a>
-### 222. 레트로 만화 컷, 부드러운 창문 빛
+### 241. 레트로 만화 컷, 부드러운 창문 빛
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-08#illustration-3d-08)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-117)
 
@@ -199,7 +200,7 @@ retro manga panel, soft window light, 100mm macro, commercial product photograph
 ```
 
 <a id="illustration-3d-09"></a>
-### 223. 비 오는 창가 애니 장면, 강한 키 라이트
+### 242. 비 오는 창가 애니 장면, 강한 키 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-09#illustration-3d-09)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-118)
 
@@ -212,7 +213,7 @@ anime rainy window scene, hard directional key light with subtle fill, isometric
 ```
 
 <a id="illustration-3d-10"></a>
-### 224. 수채 식물 연구, 골든아워 역광
+### 243. 수채 식물 연구, 골든아워 역광
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-10#illustration-3d-10)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-119)
 
@@ -225,7 +226,7 @@ watercolor botanical study, golden hour backlight, wide angle, architectural com
 ```
 
 <a id="illustration-3d-11"></a>
-### 225. 종이 공예 마을 풍경, 무디한 로우키 조명
+### 244. 종이 공예 마을 풍경, 무디한 로우키 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-11#illustration-3d-11)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-120)
 
@@ -238,7 +239,7 @@ paper-cut village landscape, moody low-key lighting, film grain, analog color sc
 ```
 
 <a id="illustration-3d-12"></a>
-### 226. 과슈 그림책 펼침면, 균일한 스튜디오 조명
+### 245. 과슈 그림책 펼침면, 균일한 스튜디오 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-12#illustration-3d-12)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-121)
 
@@ -251,7 +252,7 @@ gouache children book spread, even diffused studio light, wide angle, architectu
 ```
 
 <a id="illustration-3d-13"></a>
-### 227. 레트로 만화 컷, 안개와 림 라이트
+### 246. 레트로 만화 컷, 안개와 림 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-13#illustration-3d-13)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-122)
 
@@ -264,7 +265,7 @@ retro manga panel, volumetric fog with rim light, film grain, analog color scien
 ```
 
 <a id="illustration-3d-14"></a>
-### 228. 비 오는 창가 애니 장면, 부드러운 창문 빛
+### 247. 비 오는 창가 애니 장면, 부드러운 창문 빛
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-14#illustration-3d-14)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-123)
 
@@ -277,7 +278,7 @@ anime rainy window scene, soft window light, wide angle, architectural compositi
 ```
 
 <a id="illustration-3d-15"></a>
-### 229. 수채 식물 연구, 강한 키 라이트
+### 248. 수채 식물 연구, 강한 키 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-15#illustration-3d-15)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-124)
 
@@ -290,7 +291,7 @@ watercolor botanical study, hard directional key light with subtle fill, 85mm le
 ```
 
 <a id="illustration-3d-16"></a>
-### 230. 종이 공예 마을 풍경, 골든아워 역광
+### 249. 종이 공예 마을 풍경, 골든아워 역광
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-16#illustration-3d-16)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-125)
 
@@ -303,7 +304,7 @@ paper-cut village landscape, golden hour backlight, top-down flat lay, 3:4 compo
 ```
 
 <a id="illustration-3d-17"></a>
-### 231. 과슈 그림책 펼침면, 무디한 로우키 조명
+### 250. 과슈 그림책 펼침면, 무디한 로우키 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-17#illustration-3d-17)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-126)
 
@@ -316,7 +317,7 @@ gouache children book spread, moody low-key lighting, 85mm lens, shallow depth o
 ```
 
 <a id="illustration-3d-18"></a>
-### 232. 레트로 만화 컷, 균일한 스튜디오 조명
+### 251. 레트로 만화 컷, 균일한 스튜디오 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-18#illustration-3d-18)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-127)
 
@@ -329,7 +330,7 @@ retro manga panel, even diffused studio light, top-down flat lay, 2:3 compositio
 ```
 
 <a id="illustration-3d-19"></a>
-### 233. 비 오는 창가 애니 장면, 안개와 림 라이트
+### 252. 비 오는 창가 애니 장면, 안개와 림 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-19#illustration-3d-19)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-128)
 
@@ -342,7 +343,7 @@ anime rainy window scene, volumetric fog with rim light, 85mm lens, shallow dept
 ```
 
 <a id="illustration-3d-20"></a>
-### 234. 수채 식물 연구, 부드러운 창문 빛
+### 253. 수채 식물 연구, 부드러운 창문 빛
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-20#illustration-3d-20)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-129)
 
@@ -355,7 +356,7 @@ watercolor botanical study, soft window light, isometric 3D render look, 4:3 com
 ```
 
 <a id="illustration-3d-21"></a>
-### 235. 종이 공예 마을 풍경, 강한 키 라이트
+### 254. 종이 공예 마을 풍경, 강한 키 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-21#illustration-3d-21)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-130)
 
@@ -368,7 +369,7 @@ paper-cut village landscape, hard directional key light with subtle fill, 100mm 
 ```
 
 <a id="illustration-3d-22"></a>
-### 236. 과슈 그림책 펼침면, 골든아워 역광
+### 255. 과슈 그림책 펼침면, 골든아워 역광
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-22#illustration-3d-22)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-131)
 
@@ -381,7 +382,7 @@ gouache children book spread, golden hour backlight, isometric 3D render look, 3
 ```
 
 <a id="illustration-3d-24"></a>
-### 237. 비 오는 창가 애니 장면, 균일한 스튜디오 조명
+### 256. 비 오는 창가 애니 장면, 균일한 스튜디오 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-24#illustration-3d-24)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-133)
 
@@ -394,7 +395,7 @@ anime rainy window scene, even diffused studio light, isometric 3D render look, 
 ```
 
 <a id="illustration-3d-25"></a>
-### 238. 수채 식물 연구, 안개와 림 라이트
+### 257. 수채 식물 연구, 안개와 림 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-25#illustration-3d-25)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-134)
 
@@ -407,7 +408,7 @@ watercolor botanical study, volumetric fog with rim light, wide angle, architect
 ```
 
 <a id="illustration-3d-26"></a>
-### 239. 종이 공예 마을 풍경, 부드러운 창문 빛
+### 258. 종이 공예 마을 풍경, 부드러운 창문 빛
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-26#illustration-3d-26)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-135)
 
@@ -420,7 +421,7 @@ paper-cut village landscape, soft window light, film grain, analog color science
 ```
 
 <a id="illustration-3d-27"></a>
-### 240. 과슈 그림책 펼침면, 강한 키 라이트
+### 259. 과슈 그림책 펼침면, 강한 키 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-27#illustration-3d-27)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-136)
 
@@ -433,7 +434,7 @@ gouache children book spread, hard directional key light with subtle fill, wide 
 ```
 
 <a id="illustration-3d-28"></a>
-### 241. 레트로 만화 컷, 골든아워 역광
+### 260. 레트로 만화 컷, 골든아워 역광
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-28#illustration-3d-28)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-137)
 
@@ -446,7 +447,7 @@ retro manga panel, golden hour backlight, film grain, analog color science, 3:4 
 ```
 
 <a id="illustration-3d-29"></a>
-### 242. 비 오는 창가 애니 장면, 무디한 로우키 조명
+### 261. 비 오는 창가 애니 장면, 무디한 로우키 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-29#illustration-3d-29)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-138)
 
@@ -459,7 +460,7 @@ anime rainy window scene, moody low-key lighting, wide angle, architectural comp
 ```
 
 <a id="illustration-3d-30"></a>
-### 243. 수채 식물 연구, 균일한 스튜디오 조명
+### 262. 수채 식물 연구, 균일한 스튜디오 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-30#illustration-3d-30)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-139)
 
@@ -472,7 +473,7 @@ watercolor botanical study, even diffused studio light, 85mm lens, shallow depth
 ```
 
 <a id="illustration-3d-31"></a>
-### 244. 종이 공예 마을 풍경, 안개와 림 라이트
+### 263. 종이 공예 마을 풍경, 안개와 림 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-31#illustration-3d-31)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-140)
 
@@ -485,7 +486,7 @@ paper-cut village landscape, volumetric fog with rim light, top-down flat lay, 1
 ```
 
 <a id="illustration-3d-32"></a>
-### 245. 유리 프리즘 정물, 강한 키 라이트
+### 264. 유리 프리즘 정물, 강한 키 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-32#illustration-3d-32)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-141)
 
@@ -498,7 +499,7 @@ glass prism still life, hard directional key light with subtle fill, isometric 3
 ```
 
 <a id="illustration-3d-33"></a>
-### 246. 클레이 캐릭터 흉상, 골든아워 역광
+### 265. 클레이 캐릭터 흉상, 골든아워 역광
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-33#illustration-3d-33)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-142)
 
@@ -511,7 +512,7 @@ clay character bust, golden hour backlight, top-down flat lay, 4:5 composition, 
 ```
 
 <a id="illustration-3d-34"></a>
-### 247. 리퀴드 크롬 레터링, 무디한 로우키 조명
+### 266. 리퀴드 크롬 레터링, 무디한 로우키 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-34#illustration-3d-34)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-143)
 
@@ -524,7 +525,7 @@ liquid chrome lettering, moody low-key lighting, top-down flat lay, 2:3 composit
 ```
 
 <a id="illustration-3d-35"></a>
-### 248. 패브릭 드레이프 연구, 균일한 스튜디오 조명
+### 267. 패브릭 드레이프 연구, 균일한 스튜디오 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-35#illustration-3d-35)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-144)
 
@@ -537,7 +538,7 @@ fabric drape study, even diffused studio light, 85mm lens, shallow depth of fiel
 ```
 
 <a id="illustration-3d-36"></a>
-### 249. 광물 질감 근접, 안개와 림 라이트
+### 268. 광물 질감 근접, 안개와 림 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-36#illustration-3d-36)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-145)
 
@@ -550,7 +551,7 @@ macro mineral texture, volumetric fog with rim light, film grain, analog color s
 ```
 
 <a id="illustration-3d-37"></a>
-### 250. 유리 프리즘 정물, 부드러운 창문 빛
+### 269. 유리 프리즘 정물, 부드러운 창문 빛
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-37#illustration-3d-37)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-146)
 
@@ -563,7 +564,7 @@ glass prism still life, soft window light, wide angle, architectural composition
 ```
 
 <a id="illustration-3d-38"></a>
-### 251. 클레이 캐릭터 흉상, 강한 키 라이트
+### 270. 클레이 캐릭터 흉상, 강한 키 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-38#illustration-3d-38)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-147)
 
@@ -576,7 +577,7 @@ clay character bust, hard directional key light with subtle fill, 100mm macro, c
 ```
 
 <a id="illustration-3d-39"></a>
-### 252. 리퀴드 크롬 레터링, 골든아워 역광
+### 271. 리퀴드 크롬 레터링, 골든아워 역광
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-39#illustration-3d-39)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-148)
 
@@ -589,7 +590,7 @@ liquid chrome lettering, golden hour backlight, 100mm macro, commercial product 
 ```
 
 <a id="illustration-3d-40"></a>
-### 253. 패브릭 드레이프 연구, 무디한 로우키 조명
+### 272. 패브릭 드레이프 연구, 무디한 로우키 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-40#illustration-3d-40)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-149)
 
@@ -602,7 +603,7 @@ fabric drape study, moody low-key lighting, isometric 3D render look, 2:3 compos
 ```
 
 <a id="illustration-3d-41"></a>
-### 254. 광물 질감 근접, 균일한 스튜디오 조명
+### 273. 광물 질감 근접, 균일한 스튜디오 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-41#illustration-3d-41)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-150)
 
@@ -615,7 +616,7 @@ macro mineral texture, even diffused studio light, top-down flat lay, 16:9 compo
 ```
 
 <a id="illustration-3d-42"></a>
-### 255. 유리 프리즘 정물, 안개와 림 라이트
+### 274. 유리 프리즘 정물, 안개와 림 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-42#illustration-3d-42)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-151)
 
@@ -628,7 +629,7 @@ glass prism still life, volumetric fog with rim light, 85mm lens, shallow depth 
 ```
 
 <a id="illustration-3d-43"></a>
-### 256. 클레이 캐릭터 흉상, 부드러운 창문 빛
+### 275. 클레이 캐릭터 흉상, 부드러운 창문 빛
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-43#illustration-3d-43)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-152)
 
@@ -641,7 +642,7 @@ clay character bust, soft window light, film grain, analog color science, 1:1 co
 ```
 
 <a id="illustration-3d-44"></a>
-### 257. 리퀴드 크롬 레터링, 강한 키 라이트
+### 276. 리퀴드 크롬 레터링, 강한 키 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-44#illustration-3d-44)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-153)
 
@@ -654,7 +655,7 @@ liquid chrome lettering, hard directional key light with subtle fill, film grain
 ```
 
 <a id="illustration-3d-45"></a>
-### 258. 패브릭 드레이프 연구, 골든아워 역광
+### 277. 패브릭 드레이프 연구, 골든아워 역광
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-45#illustration-3d-45)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-154)
 
@@ -667,7 +668,7 @@ fabric drape study, golden hour backlight, wide angle, architectural composition
 ```
 
 <a id="illustration-3d-46"></a>
-### 259. 광물 질감 근접, 무디한 로우키 조명
+### 278. 광물 질감 근접, 무디한 로우키 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-46#illustration-3d-46)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-155)
 
@@ -680,7 +681,7 @@ macro mineral texture, moody low-key lighting, 100mm macro, commercial product p
 ```
 
 <a id="illustration-3d-47"></a>
-### 260. 유리 프리즘 정물, 균일한 스튜디오 조명
+### 279. 유리 프리즘 정물, 균일한 스튜디오 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-47#illustration-3d-47)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-156)
 
@@ -693,7 +694,7 @@ glass prism still life, even diffused studio light, isometric 3D render look, 16
 ```
 
 <a id="illustration-3d-48"></a>
-### 261. 클레이 캐릭터 흉상, 안개와 림 라이트
+### 280. 클레이 캐릭터 흉상, 안개와 림 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-48#illustration-3d-48)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-157)
 
@@ -706,7 +707,7 @@ clay character bust, volumetric fog with rim light, top-down flat lay, 4:3 compo
 ```
 
 <a id="illustration-3d-49"></a>
-### 262. 리퀴드 크롬 레터링, 부드러운 창문 빛
+### 281. 리퀴드 크롬 레터링, 부드러운 창문 빛
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-49#illustration-3d-49)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-158)
 
@@ -719,7 +720,7 @@ liquid chrome lettering, soft window light, top-down flat lay, 1:1 composition, 
 ```
 
 <a id="illustration-3d-50"></a>
-### 263. 패브릭 드레이프 연구, 강한 키 라이트
+### 282. 패브릭 드레이프 연구, 강한 키 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-50#illustration-3d-50)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-159)
 
@@ -732,7 +733,7 @@ fabric drape study, hard directional key light with subtle fill, 85mm lens, shal
 ```
 
 <a id="illustration-3d-51"></a>
-### 264. 광물 질감 근접, 골든아워 역광
+### 283. 광물 질감 근접, 골든아워 역광
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-51#illustration-3d-51)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-160)
 
@@ -745,7 +746,7 @@ macro mineral texture, golden hour backlight, film grain, analog color science, 
 ```
 
 <a id="illustration-3d-52"></a>
-### 265. 유리 프리즘 정물, 무디한 로우키 조명
+### 284. 유리 프리즘 정물, 무디한 로우키 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-52#illustration-3d-52)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-161)
 
@@ -758,7 +759,7 @@ glass prism still life, moody low-key lighting, wide angle, architectural compos
 ```
 
 <a id="illustration-3d-53"></a>
-### 266. 클레이 캐릭터 흉상, 균일한 스튜디오 조명
+### 285. 클레이 캐릭터 흉상, 균일한 스튜디오 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-53#illustration-3d-53)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-162)
 
@@ -771,7 +772,7 @@ clay character bust, even diffused studio light, 100mm macro, commercial product
 ```
 
 <a id="illustration-3d-54"></a>
-### 267. 리퀴드 크롬 레터링, 안개와 림 라이트
+### 286. 리퀴드 크롬 레터링, 안개와 림 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-54#illustration-3d-54)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-163)
 
@@ -784,7 +785,7 @@ liquid chrome lettering, volumetric fog with rim light, 100mm macro, commercial 
 ```
 
 <a id="illustration-3d-55"></a>
-### 268. 패브릭 드레이프 연구, 부드러운 창문 빛
+### 287. 패브릭 드레이프 연구, 부드러운 창문 빛
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-55#illustration-3d-55)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-164)
 
@@ -797,7 +798,7 @@ fabric drape study, soft window light, isometric 3D render look, 1:1 composition
 ```
 
 <a id="illustration-3d-56"></a>
-### 269. 광물 질감 근접, 강한 키 라이트
+### 288. 광물 질감 근접, 강한 키 라이트
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-56#illustration-3d-56)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-165)
 
@@ -810,7 +811,7 @@ macro mineral texture, hard directional key light with subtle fill, top-down fla
 ```
 
 <a id="illustration-3d-57"></a>
-### 270. 유리 프리즘 정물, 골든아워 역광
+### 289. 유리 프리즘 정물, 골든아워 역광
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-57#illustration-3d-57)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-166)
 
@@ -823,7 +824,7 @@ glass prism still life, golden hour backlight, 85mm lens, shallow depth of field
 ```
 
 <a id="illustration-3d-58"></a>
-### 271. 클레이 캐릭터 흉상, 무디한 로우키 조명
+### 290. 클레이 캐릭터 흉상, 무디한 로우키 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-58#illustration-3d-58)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-167)
 
@@ -836,7 +837,7 @@ clay character bust, moody low-key lighting, film grain, analog color science, 2
 ```
 
 <a id="illustration-3d-59"></a>
-### 272. 리퀴드 크롬 레터링, 균일한 스튜디오 조명
+### 291. 리퀴드 크롬 레터링, 균일한 스튜디오 조명
 
 작성자 [@fujc683](https://github.com/fujc683/awesome-gpt-image-2-6-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-59#illustration-3d-59)** · [원본 게시물](https://github.com/fujc683/awesome-gpt-image-2-6-prompts#no-168)
 
@@ -849,7 +850,7 @@ liquid chrome lettering, even diffused studio light, film grain, analog color sc
 ```
 
 <a id="illustration-3d-60"></a>
-### 273. 사진과 일본 레트로 플랫 일러스트 포스터
+### 292. 사진과 일본 레트로 플랫 일러스트 포스터
 
 작성자 [@Just_sharon7](https://x.com/Just_sharon7) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-60#illustration-3d-60)** · [원본 게시물](https://x.com/Just_sharon7/status/2125896985832288732)
 
@@ -882,7 +883,7 @@ Avoid: Award logos, gradients, 3D effects, excessive decoration, and generic tem
 ```
 
 <a id="illustration-3d-61"></a>
-### 274. 참고 이미지 기반 일본 에디토리얼 수채화
+### 293. 참고 이미지 기반 일본 에디토리얼 수채화
 
 작성자 [@Maercihh](https://x.com/Maercihh) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-61#illustration-3d-61)** · [원본 게시물](https://x.com/Maercihh/status/2124501062627598678)
 
@@ -987,7 +988,7 @@ Avoid: Award logos, gradients, 3D effects, excessive decoration, and generic tem
 ```
 
 <a id="illustration-3d-63"></a>
-### 275. 19세기 박물학 화풍 용과 식물 세밀화 도판
+### 294. 19세기 박물학 화풍 용과 식물 세밀화 도판
 
 작성자 [@sipteaandcoffee](https://x.com/sipteaandcoffee) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-63#illustration-3d-63)** · [원본 게시물](https://x.com/sipteaandcoffee/status/2123882892279349442)
 
@@ -1000,7 +1001,7 @@ A highly detailed scientific botanical study of dragon fruit (Selenicereus undat
 ```
 
 <a id="illustration-3d-64"></a>
-### 276. 스톱모션 수제 미니어처 도시 모형과 잉크 드로잉
+### 295. 스톱모션 수제 미니어처 도시 모형과 잉크 드로잉
 
 작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-64#illustration-3d-64)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2120887954801635549)
 
@@ -1027,7 +1028,7 @@ IMPORTANT: Every generation should feature architecture, landmarks, transport, a
 ```
 
 <a id="illustration-3d-65"></a>
-### 277. 실사 사진이 손그림 스케치북 세계로 이어지는 연출
+### 296. 실사 사진이 손그림 스케치북 세계로 이어지는 연출
 
 작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-65#illustration-3d-65)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2122379105413013674)
 
@@ -1069,7 +1070,7 @@ Ultra-detailed, artistic, visually intelligent, photorealistic, minimalist, surr
 ```
 
 <a id="illustration-3d-66"></a>
-### 278. 큰 색면으로 단순화한 캐릭터 아이콘
+### 297. 큰 색면으로 단순화한 캐릭터 아이콘
 
 작성자 [@moltikuji](https://x.com/moltikuji) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-66#illustration-3d-66)** · [원본 게시물](https://x.com/moltikuji/status/2118154925654131146)
 
@@ -1096,7 +1097,7 @@ Ultra-detailed, artistic, visually intelligent, photorealistic, minimalist, surr
 ```
 
 <a id="illustration-3d-67"></a>
-### 279. 20mm 초광각 하이앵글 침실 POV 셀피
+### 298. 20mm 초광각 하이앵글 침실 POV 셀피
 
 작성자 [@johnAGI168](https://x.com/johnAGI168) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-67#illustration-3d-67)** · [원본 게시물](https://x.com/johnAGI168/status/2118247837683044650)
 
@@ -1117,7 +1118,7 @@ Captured with natural wide-angle perspective stretching height from head to feet
 ```
 
 <a id="illustration-3d-68"></a>
-### 280. 모던 숏 치파오 스냅과 미니멀 매거진 타이포
+### 299. 모던 숏 치파오 스냅과 미니멀 매거진 타이포
 
 작성자 [@DeepBlueX0](https://x.com/DeepBlueX0) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-68#illustration-3d-68)** · [원본 게시물](https://x.com/DeepBlueX0/status/2128883527047688598)
 
@@ -1142,7 +1143,7 @@ Captured with natural wide-angle perspective stretching height from head to feet
 ```
 
 <a id="illustration-3d-69"></a>
-### 281. 인물을 비껴가는 역동적 페인트 스플래시 배경
+### 300. 인물을 비껴가는 역동적 페인트 스플래시 배경
 
 작성자 [@glum_ai](https://x.com/glum_ai) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-69#illustration-3d-69)** · [원본 게시물](https://x.com/glum_ai/status/2126242376851300706)
 
@@ -1157,7 +1158,7 @@ Captured with natural wide-angle perspective stretching height from head to feet
 ```
 
 <a id="illustration-3d-70"></a>
-### 282. 35mm 필름 감성 실내 커플 무등 포트레이트
+### 301. 35mm 필름 감성 실내 커플 무등 포트레이트
 
 작성자 [@johnAGI168](https://x.com/johnAGI168) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-70#illustration-3d-70)** · [원본 게시물](https://x.com/johnAGI168/status/2125994239326830643)
 
@@ -1180,7 +1181,7 @@ Captured on an 85mm prime lens at f/2.2. Real human skin with fine visible pores
 ```
 
 <a id="illustration-3d-71"></a>
-### 283. 고층 발코니 야경 속 히메 울프컷 35mm 영화 스틸
+### 302. 고층 발코니 야경 속 히메 울프컷 35mm 영화 스틸
 
 작성자 [@johnAGI168](https://x.com/johnAGI168) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-71#illustration-3d-71)** · [원본 게시물](https://x.com/johnAGI168/status/2125792403743297654)
 
@@ -1203,7 +1204,7 @@ Captured on an 85mm cinema prime lens at f/1.8 for rich night bokeh. Real human 
 ```
 
 <a id="illustration-3d-72"></a>
-### 284. 9단계 스타일 변화 스냅 그리드
+### 303. 9단계 스타일 변화 스냅 그리드
 
 작성자 [@DeepBlueX0](https://x.com/DeepBlueX0) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-72#illustration-3d-72)** · [원본 게시물](https://x.com/DeepBlueX0/status/2119420417505120765)
 
@@ -1239,7 +1240,7 @@ n=5，單獨出5圖，不拼圖
 ```
 
 <a id="illustration-3d-73"></a>
-### 285. 액자 밖 3D 트롱프뢰유 사진
+### 304. 액자 밖 3D 트롱프뢰유 사진
 
 작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-73#illustration-3d-73)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2122284153567924407)
 
@@ -1272,7 +1273,7 @@ IMPORTANT: The artwork must look like a real photograph physically escaping its 
 ```
 
 <a id="illustration-3d-74"></a>
-### 286. 아침 햇살 첫사랑 필름 스틸
+### 305. 아침 햇살 첫사랑 필름 스틸
 
 작성자 [@johnAGI168](https://x.com/johnAGI168) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-74#illustration-3d-74)** · [원본 게시물](https://x.com/johnAGI168/status/2119277962939818026)
 
@@ -1293,7 +1294,7 @@ Captured on a 50mm portrait prime at f/1.8 with light diffusion bloom, creamy bo
 ```
 
 <a id="illustration-3d-75"></a>
-### 287. 아침 햇살 피지컬 차이 커플
+### 306. 아침 햇살 피지컬 차이 커플
 
 작성자 [@johnAGI168](https://x.com/johnAGI168) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-75#illustration-3d-75)** · [원본 게시물](https://x.com/johnAGI168/status/2119424566023827509)
 
@@ -1314,7 +1315,7 @@ Captured on a 50mm portrait prime at f/2.2 with creamy optical falloff and fine 
 ```
 
 <a id="illustration-3d-76"></a>
-### 288. 고층 노을 창가 커플 시네마 스틸
+### 307. 고층 노을 창가 커플 시네마 스틸
 
 작성자 [@johnAGI168](https://x.com/johnAGI168) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-76#illustration-3d-76)** · [원본 게시물](https://x.com/johnAGI168/status/2118908691311112213)
 
@@ -1335,7 +1336,7 @@ Captured on a 50mm cinema prime at f/1.8 with gentle highlight halation, creamy 
 ```
 
 <a id="illustration-3d-77"></a>
-### 289. 빈티지 기차 드레스 질주 스냅
+### 308. 빈티지 기차 드레스 질주 스냅
 
 작성자 [@alanblogsooo](https://x.com/alanblogsooo) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-77#illustration-3d-77)** · [원본 게시물](https://x.com/alanblogsooo/status/2120885067438497997)
 
@@ -1350,7 +1351,7 @@ Captured on a 50mm cinema prime at f/1.8 with gentle highlight halation, creamy 
 ```
 
 <a id="illustration-3d-78"></a>
-### 290. 비 오는 저녁 부엌 요리 스냅
+### 309. 비 오는 저녁 부엌 요리 스냅
 
 작성자 [@Andy4aicreate](https://x.com/Andy4aicreate) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-78#illustration-3d-78)** · [원본 게시물](https://x.com/Andy4aicreate/status/2122211200599793843)
 
@@ -1375,7 +1376,7 @@ John
 ```
 
 <a id="illustration-3d-79"></a>
-### 291. 은발 나비 날개 판타지 검희
+### 310. 은발 나비 날개 판타지 검희
 
 작성자 [@taoartc](https://x.com/taoartc) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-79#illustration-3d-79)** · [원본 게시물](https://x.com/taoartc/status/2120765908125876695)
 
@@ -1390,7 +1391,7 @@ An elaborate full-body anime fantasy illustration of an adult woman in a three-q
 ```
 
 <a id="illustration-3d-80"></a>
-### 292. 진홍빛 드레스 35mm 영화 스틸
+### 311. 진홍빛 드레스 35mm 영화 스틸
 
 작성자 [@johnAGI168](https://x.com/johnAGI168) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-80#illustration-3d-80)** · [원본 게시물](https://x.com/johnAGI168/status/2123635139473199611)
 
@@ -1413,7 +1414,7 @@ Captured on an 85mm prime lens at f/1.6 for intense subject separation. Real hum
 ```
 
 <a id="illustration-3d-81"></a>
-### 293. 보랏빛 바니 판타지 애니 일러스트
+### 312. 보랏빛 바니 판타지 애니 일러스트
 
 작성자 [@taoartc](https://x.com/taoartc) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-81#illustration-3d-81)** · [원본 게시물](https://x.com/taoartc/status/2123062919835603378)
 
@@ -1429,6 +1430,23 @@ A polished anime fantasy illustration in a vertical composition, showing an adul
 A pair of tall black rabbit ears rises above a miniature tilted purple top hat decorated with clusters of glossy dark-purple and bright green grapes. She wears pink gemstone drop earrings and a dark violet lace choker with an ornate gold setting and a large magenta jewel. Her outfit is a revealing, strapless deep-purple fantasy dress: sculpted corset cups with scalloped edges, delicate gold vine and leaf ornaments crossing the bodice, a translucent dark mesh panel over her midriff, and a short, asymmetrical skirt with layered purple fabric and small green leaf motifs. Fine ribbons, dangling gold charms, glossy satin highlights, and carefully drawn seams add intricate costume detail.
 
 Behind her, a dark luxurious setting is filled with vertical golden strands, hanging crystal drops, floating warm light particles, grape clusters, and reflective purple spheres. Strong warm light enters from the upper left, creating bright highlights across her hair, shoulders, chest, and thighs; golden reflections scatter over the platform and the folds of her skirt. Rich violet, plum, black, and champagne-gold palette, crisp expressive anime linework, smooth luminous skin shading, detailed hair strands, sparkling jewelry, layered fabric texture, and an elegant, playful fantasy mood.
+```
+
+<a id="illustration-3d-82"></a>
+### 313. 글로시 3D 디자이너 토이 헤드
+
+작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-82#illustration-3d-82)** · [원본 게시물](https://x.com/Naiknelofar788/status/2125826260169642035)
+
+참고 사진을 바탕으로 매끄러운 광택과 복고풍 선글라스를 갖춘 3D 비닐 디자이너 토이 헤드로 재해석한 렌더입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.6-prompts&utm_content=illustration-3d-82#illustration-3d-82"><img src="https://media.apiko.app/prompts/gpt-image-2-6-prompts/illustration-3d-82.webp" width="480" alt="글로시 3D 디자이너 토이 헤드 – GPT Image 2.6"></a>
+
+> 📎 이 예시는 참조 이미지를 직접 올려야 합니다.
+
+**프롬프트:**
+
+```text
+Create a premium glossy 3D "designer toy" render of the subject(s) using the uploaded image as the only reference. Render one floating head per person (no duplication), cropped cleanly below the jaw with a visible neck and full head comfortably framed. Style: high-quality vinyl figure with ultra-smooth, simplified forms, rounded volumes, and strong glossy reflections across key facial areas. Hair should be sculpted, glossy, and stylized, with embedded playful accessories. Include oversized retro wraparound sunglasses with vibrant, matching frame/lens colors. Use strong studio lighting with pronounced highlights. Background: blue sky with soft clouds.
 ```
 
 [← README로 돌아가기](../README_ko.md)
